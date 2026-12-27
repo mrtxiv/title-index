@@ -1,0 +1,4686 @@
+{
+ "key": "y",
+ "count": 312,
+ "entries": [
+  {
+   "slug": "Yahoo_Yodel_-_2009",
+   "title": "Yahoo Yodel - 2009",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yahoo%20Yodel%20-%202009.mp3",
+     "page": "https://televisiontunes.com/Yahoo_Yodel_-_2009.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yahoo_Yodel_-_Original",
+   "title": "Yahoo Yodel - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yahoo%20Yodel%20-%20Original.mp3",
+     "page": "https://televisiontunes.com/Yahoo_Yodel_-_Original.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yahtzee",
+   "title": "Yahtzee - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yahtzee.mp3",
+     "page": "https://televisiontunes.com/Yahtzee.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yahtzee_-_Ending",
+   "title": "Yahtzee - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yahtzee%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Yahtzee_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yakkity_Yak",
+   "title": "Yakkity Yak - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yakkity%20Yak.mp3",
+     "page": "https://televisiontunes.com/Yakkity_Yak.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yakky",
+   "title": "Yakky Doodle - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yakky.mp3",
+     "page": "https://televisiontunes.com/Yakky.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yami_no_Matsuei",
+   "title": "Yami no Matsuei - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yami%20no%20Matsuei.mp3",
+     "page": "https://televisiontunes.com/Yami_no_Matsuei.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yancy_Derranger_-_LP",
+   "title": "Yancy Derringer - LP",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yancy%20Derranger%20-%20LP.mp3",
+     "page": "https://televisiontunes.com/Yancy_Derranger_-_LP.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yancy_Derringer",
+   "title": "Yancy Derringer - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yancy%20Derringer.mp3",
+     "page": "https://televisiontunes.com/Yancy_Derringer.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yancy_Derringer_-_1958-1959",
+   "title": "Yancy Derringer - 1958-1959",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yancy%20Derringer%20-%201958-1959.mp3",
+     "page": "https://televisiontunes.com/Yancy_Derringer_-_1958-1959.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yancy_Derringer_-_2",
+   "title": "Yancy Derringer - 2",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yancy%20Derringer%20-%202.mp3",
+     "page": "https://televisiontunes.com/Yancy_Derringer_-_2.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yancy_Derringer_-_3",
+   "title": "Yancy Derringer - 3",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yancy%20Derringer%20-%203.mp3",
+     "page": "https://televisiontunes.com/Yancy_Derringer_-_3.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yancy_Derringer_-_Ballad",
+   "title": "Yancy Derringer - Ballad",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yancy%20Derringer%20-%20Ballad.mp3",
+     "page": "https://televisiontunes.com/Yancy_Derringer_-_Ballad.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yancy_Derringer_-_Ending",
+   "title": "Yancy Derringer - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yancy%20Derringer%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Yancy_Derringer_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yancy_Derringer_-_Long",
+   "title": "Yancy Derringer - Long",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yancy%20Derringer%20-%20Long.mp3",
+     "page": "https://televisiontunes.com/Yancy_Derringer_-_Long.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yankee_Doodle_Mouse_-_Ending",
+   "title": "The Yankee Doodle Mouse - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yankee%20Doodle%20Mouse%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Yankee_Doodle_Mouse_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yatterman_-_1977",
+   "title": "Yatterman - 1977",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yatterman%20-%201977.mp3",
+     "page": "https://televisiontunes.com/Yatterman_-_1977.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Year_in_the_Life_(A)",
+   "title": "A Year in the Life - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/A%20Year%20in%20the%20Life.mp3",
+     "page": "https://televisiontunes.com/Year_in_the_Life_(A).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Year_Without_a_Santa_Claus_-_Heat_Miser_(The)",
+   "title": "The Year Without a Santa Claus - Heat Miser",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20Year%20Without%20a%20Santa%20Claus%20-%20Heat%20Miser.mp3",
+     "page": "https://televisiontunes.com/Year_Without_a_Santa_Claus_-_Heat_Miser_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Year_Without_A_Santa_Claus_-_I_Believe_In_Santa_Claus_(The)",
+   "title": "The Year Without a Santa Claus - I Believe In Santa Claus",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20Year%20Without%20A%20Santa%20Claus%20-%20I%20Believe%20In%20Santa%20Claus.mp3",
+     "page": "https://televisiontunes.com/Year_Without_A_Santa_Claus_-_I_Believe_In_Santa_Claus_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Year_Without_a_Santa_Claus_-_Snow_Miser_(The)",
+   "title": "The Year Without a Santa Claus - Snow Miser",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20Year%20Without%20a%20Santa%20Claus%20-%20Snow%20Miser.mp3",
+     "page": "https://televisiontunes.com/Year_Without_a_Santa_Claus_-_Snow_Miser_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yellow_Rose_(The)",
+   "title": "The Yellow Rose - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20Yellow%20Rose.mp3",
+     "page": "https://televisiontunes.com/Yellow_Rose_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yellowjackets_-_Opening_Theme",
+   "title": "Yellowjackets - Opening Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yellowjackets_-_Opening_Theme.mp3",
+     "page": "https://televisiontunes.com/Yellowjackets_-_Opening_Theme.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yellowstone_-_Opening_Theme",
+   "title": "Yellowstone - Opening Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yellowstone_-_Opening_Theme.mp3",
+     "page": "https://televisiontunes.com/Yellowstone_-_Opening_Theme.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yellowthread_Street",
+   "title": "Yellowthread Street - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yellowthread%20Street.mp3",
+     "page": "https://televisiontunes.com/Yellowthread_Street.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yellowthread_Street_-_Intro",
+   "title": "Yellowthread Street - Opening Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yellowthread%20Street%20-%20Intro.mp3",
+     "page": "https://televisiontunes.com/Yellowthread_Street_-_Intro.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yes_-_Starship_Trooper",
+   "title": "Yes Minister - Starship Trooper",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yes%20-%20Starship%20Trooper.mp3",
+     "page": "https://televisiontunes.com/Yes_-_Starship_Trooper.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "YES_-_Yankees_Baseball",
+   "title": "Yes Minister - Yankees Baseball",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/YES%20-%20Yankees%20Baseball.mp3",
+     "page": "https://televisiontunes.com/YES_-_Yankees_Baseball.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yes_Dear",
+   "title": "Yes, Dear - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yes%20Dear.mp3",
+     "page": "https://televisiontunes.com/Yes_Dear.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yes_Dear_-_2003_Version",
+   "title": "Yes, Dear - 2003 Version",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yes%20Dear%20-%202003%20Version.mp3",
+     "page": "https://televisiontunes.com/Yes_Dear_-_2003_Version.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yes_Dear_-_Ending",
+   "title": "Yes, Dear - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yes%20Dear%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Yes_Dear_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yes_Minister_Intro",
+   "title": "Yes Minister - Opening Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yes%20Minister%20Intro.mp3",
+     "page": "https://televisiontunes.com/Yes_Minister_Intro.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yes_Precure_5_-_Opening",
+   "title": "Yes! Precure 5 - Opening Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yes%20Precure%205%20-%20Opening.mp3",
+     "page": "https://televisiontunes.com/Yes_Precure_5_-_Opening.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yes_Prime_Minister",
+   "title": "Yes, Prime Minister - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yes%20Prime%20Minister.mp3",
+     "page": "https://televisiontunes.com/Yes_Prime_Minister.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Ying_Yang_and_Yo",
+   "title": "Ying Yang and Yo - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Ying%20Yang%20and%20Yo.mp3",
+     "page": "https://televisiontunes.com/Ying_Yang_and_Yo.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yippee_Yappee_and_Yahooey",
+   "title": "Yippee, Yappee and Yahooey - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yippee%20Yappee%20and%20Yahooey.mp3",
+     "page": "https://televisiontunes.com/Yippee_Yappee_and_Yahooey.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yo_Gabba_Gabba",
+   "title": "Yo Gabba Gabba! - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yo%20Gabba%20Gabba.mp3",
+     "page": "https://televisiontunes.com/Yo_Gabba_Gabba.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yo_Gabba_Gabba___Dreams",
+   "title": "Yo Gabba Gabba! - Dreams",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yo%20Gabba%20Gabba%20-%20Dreams.mp3",
+     "page": "https://televisiontunes.com/Yo_Gabba_Gabba___Dreams.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yo_Gabba_Gabba___Hold_Still",
+   "title": "Yo Gabba Gabba! - Hold Still",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yo%20Gabba%20Gabba%20-%20Hold%20Still.mp3",
+     "page": "https://televisiontunes.com/Yo_Gabba_Gabba___Hold_Still.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yo_Gabba_Gabba___Its_Summertime",
+   "title": "Yo Gabba Gabba! - Its Summertime",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yo%20Gabba%20Gabba%20-%20Its%20Summertime.mp3",
+     "page": "https://televisiontunes.com/Yo_Gabba_Gabba___Its_Summertime.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yo_Gabba_Gabba___Party_in_My_Tummy",
+   "title": "Yo Gabba Gabba! - Party in My Tummy",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yo%20Gabba%20Gabba%20-%20Party%20in%20My%20Tummy.mp3",
+     "page": "https://televisiontunes.com/Yo_Gabba_Gabba___Party_in_My_Tummy.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yo_Gabba_Gabba___Too_Much_Candy",
+   "title": "Yo Gabba Gabba! - Too Much Candy",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yo%20Gabba%20Gabba%20-%20Too%20Much%20Candy.mp3",
+     "page": "https://televisiontunes.com/Yo_Gabba_Gabba___Too_Much_Candy.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yo_Gabba_Gabba___Trick_or_Treat",
+   "title": "Yo Gabba Gabba! - Trick or Treat",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yo%20Gabba%20Gabba%20-%20Trick%20or%20Treat.mp3",
+     "page": "https://televisiontunes.com/Yo_Gabba_Gabba___Trick_or_Treat.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yo_Yogi",
+   "title": "Yo Yogi! - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yo%20Yogi.mp3",
+     "page": "https://televisiontunes.com/Yo_Yogi.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yogi",
+   "title": "Yo Yogi! - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yogi.mp3",
+     "page": "https://televisiontunes.com/Yogi.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yogi_Bear",
+   "title": "The Yogi Bear Show - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yogi%20Bear.mp3",
+     "page": "https://televisiontunes.com/Yogi_Bear.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yogi_Bear_-_1958",
+   "title": "The Yogi Bear Show - 1958",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yogi%20Bear%20-%201958.mp3",
+     "page": "https://televisiontunes.com/Yogi_Bear_-_1958.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yogi_Bear_-_CD_Version",
+   "title": "The Yogi Bear Show - CD Version",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yogi%20Bear%20-%20CD%20Version.mp3",
+     "page": "https://televisiontunes.com/Yogi_Bear_-_CD_Version.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yogi_Bear_-_Closing",
+   "title": "The Yogi Bear Show - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yogi%20Bear%20-%20Closing.mp3",
+     "page": "https://televisiontunes.com/Yogi_Bear_-_Closing.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yogi_Bear_-_Hoyt_Curtain",
+   "title": "The Yogi Bear Show - Hoyt Curtain",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yogi%20Bear%20-%20Hoyt%20Curtain.mp3",
+     "page": "https://televisiontunes.com/Yogi_Bear_-_Hoyt_Curtain.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yogi_Bear_and_the_Magical_Flight_of_the_Spruce_Goose",
+   "title": "Yogi Bear and the Magical Flight of the Spruce Goose - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yogi%20Bear%20and%20the%20Magical%20Flight%20of%20the%20Spruce%20Goose.mp3",
+     "page": "https://televisiontunes.com/Yogi_Bear_and_the_Magical_Flight_of_the_Spruce_Goose.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yogi_Bear_and_the_Magical_Flight_of_the_Spruce_Goose___Ending",
+   "title": "Yogi Bear and the Magical Flight of the Spruce Goose - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yogi%20Bear%20and%20the%20Magical%20Flight%20of%20the%20Spruce%20Goose%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Yogi_Bear_and_the_Magical_Flight_of_the_Spruce_Goose___Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yogi_Bear_Show_-_Ending_(The_New)",
+   "title": "The New Yogi Bear Show - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20New%20Yogi%20Bear%20Show%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Yogi_Bear_Show_-_Ending_(The_New).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yogis_First_Christmas_-_Cindy_Bear_-_It_Takes_Two_to_Fall_in_Love",
+   "title": "Yogis First Christmas - Cindy Bear - It Takes Two to Fall in Love",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yogis%20First%20Christmas%20-%20Cindy%20Bear%20-%20It%20Takes%20Two%20to%20Fall%20in%20Love.mp3",
+     "page": "https://televisiontunes.com/Yogis_First_Christmas_-_Cindy_Bear_-_It_Takes_Two_to_Fall_in_Love.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yogis_First_Christmas_-_Cindy_Bear_-_Misletoe",
+   "title": "Yogis First Christmas - Cindy Bear - Misletoe",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yogis%20First%20Christmas%20-%20Cindy%20Bear%20-%20Misletoe.mp3",
+     "page": "https://televisiontunes.com/Yogis_First_Christmas_-_Cindy_Bear_-_Misletoe.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yogis_Gang",
+   "title": "Yogi's Gang - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yogis%20Gang.mp3",
+     "page": "https://televisiontunes.com/Yogis_Gang.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yogis_Space_Race",
+   "title": "Yogi's Space Race - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yogis%20Space%20Race.mp3",
+     "page": "https://televisiontunes.com/Yogis_Space_Race.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yogis_Treasure_Hunt",
+   "title": "Yogi's Treasure Hunt - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yogis%20Treasure%20Hunt.mp3",
+     "page": "https://televisiontunes.com/Yogis_Treasure_Hunt.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yogis_Treasure_Hunt_-_Ending",
+   "title": "Yogi's Treasure Hunt - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yogis%20Treasure%20Hunt%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Yogis_Treasure_Hunt_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yoko_Jakamoko_Toto",
+   "title": "Yoko! Jakamoko! Toto! - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yoko%20Jakamoko%20Toto.mp3",
+     "page": "https://televisiontunes.com/Yoko_Jakamoko_Toto.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yondemasu_yo__Azazel_san",
+   "title": "Yondemasu yo, Azazel-san. - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yondemasu%20yo%2C%20Azazel-san.mp3",
+     "page": "https://televisiontunes.com/Yondemasu_yo__Azazel_san.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yong_Doctors_(The)",
+   "title": "The Young Doctors - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20Yong%20Doctors.mp3",
+     "page": "https://televisiontunes.com/Yong_Doctors_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yoohoo_and_Friends",
+   "title": "YooHoo & Friends - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yoohoo%20and%20Friends.mp3",
+     "page": "https://televisiontunes.com/Yoohoo_and_Friends.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "YooHoo_and_Friends_-_2",
+   "title": "YooHoo & Friends - 2",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/YooHoo%20and%20Friends%20-%202.mp3",
+     "page": "https://televisiontunes.com/YooHoo_and_Friends_-_2.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "YooHoo_and_Friends_-_English",
+   "title": "YooHoo & Friends - English",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/YooHoo%20and%20Friends%20-%20English.mp3",
+     "page": "https://televisiontunes.com/YooHoo_and_Friends_-_English.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yoohoo_y_sus_amigos",
+   "title": "Yoohoo y sus amigos - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yoohoo%20y%20sus%20amigos.mp3",
+     "page": "https://televisiontunes.com/Yoohoo_y_sus_amigos.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yorkshire_Television",
+   "title": "ITV Yorkshire - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yorkshire%20Television.mp3",
+     "page": "https://televisiontunes.com/Yorkshire_Television.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yorkshire_Television_-_Ident_-_1968",
+   "title": "ITV Yorkshire - Ident - 1968",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yorkshire%20Television%20-%20Ident%20-%201968.mp3",
+     "page": "https://televisiontunes.com/Yorkshire_Television_-_Ident_-_1968.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yorkshire_Television_-_Ident_-_1988_-_Christmas_Ident",
+   "title": "ITV Yorkshire - Ident - 1988 - Christmas Ident",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yorkshire%20Television%20-%20Ident%20-%201988%20-%20Christmas%20Ident.mp3",
+     "page": "https://televisiontunes.com/Yorkshire_Television_-_Ident_-_1988_-_Christmas_Ident.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yorkshire_Television_-_Ident_-_Liquid_Gold",
+   "title": "ITV Yorkshire - Ident - Liquid Gold",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yorkshire%20Television%20-%20Ident%20-%20Liquid%20Gold.mp3",
+     "page": "https://televisiontunes.com/Yorkshire_Television_-_Ident_-_Liquid_Gold.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yorkshire_Television_-_Ident_-_Liquid_Gold_-_Variant_2",
+   "title": "ITV Yorkshire - Ident - Liquid Gold - Variant 2",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yorkshire%20Television%20-%20Ident%20-%20Liquid%20Gold%20-%20Variant%202.mp3",
+     "page": "https://televisiontunes.com/Yorkshire_Television_-_Ident_-_Liquid_Gold_-_Variant_2.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yorkshire_TV_-_Ident_Megamix",
+   "title": "ITV Yorkshire - Ident Megamix",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yorkshire%20TV%20-%20Ident%20Megamix.mp3",
+     "page": "https://televisiontunes.com/Yorkshire_TV_-_Ident_Megamix.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_-_Opening_-_Extended",
+   "title": "You - Opening - Extended",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You_-_Opening_-_Extended.mp3",
+     "page": "https://televisiontunes.com/You_-_Opening_-_Extended.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_-_Opening_Theme",
+   "title": "You - Opening Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You_-_Opening_Theme.mp3",
+     "page": "https://televisiontunes.com/You_-_Opening_Theme.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Again___1986",
+   "title": "You Again? - 1986",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Again%20-%201986.mp3",
+     "page": "https://televisiontunes.com/You_Again___1986.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_and_Me",
+   "title": "You and Me - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20and%20Me.mp3",
+     "page": "https://televisiontunes.com/You_and_Me.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_and_Me_(Cosmo_and_Dibbs)",
+   "title": "You and Me - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20and%20Me%20(Cosmo%20and%20Dibbs).mp3",
+     "page": "https://televisiontunes.com/You_and_Me_(Cosmo_and_Dibbs).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_and_Me_-_UB40",
+   "title": "You and Me - UB40",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20and%20Me%20-%20UB40.mp3",
+     "page": "https://televisiontunes.com/You_and_Me_-_UB40.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_and_Me_Kid",
+   "title": "You and Me Kid - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20and%20Me%20Kid.mp3",
+     "page": "https://televisiontunes.com/You_and_Me_Kid.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_and_Me_Kid___Loving_Together",
+   "title": "You and Me Kid - Loving Together",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20and%20Me%20Kid%20-%20Loving%20Together.mp3",
+     "page": "https://televisiontunes.com/You_and_Me_Kid___Loving_Together.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Are_What_You_Eat",
+   "title": "You Are What You Eat - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Are%20What%20You%20Eat.mp3",
+     "page": "https://televisiontunes.com/You_Are_What_You_Eat.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Asked_For_It",
+   "title": "You Asked for It - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Asked%20For%20It.mp3",
+     "page": "https://televisiontunes.com/You_Asked_For_It.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Asked_For_It_-_Ending",
+   "title": "You Asked for It - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Asked%20For%20It%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/You_Asked_For_It_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Bet",
+   "title": "You Bet! - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Bet.mp3",
+     "page": "https://televisiontunes.com/You_Bet.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Bet_-_1993",
+   "title": "You Bet! - 1993",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Bet%20-%201993.mp3",
+     "page": "https://televisiontunes.com/You_Bet_-_1993.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Bet_-_1993_-_Ending",
+   "title": "You Bet! - 1993 - Ending",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Bet%20-%201993%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/You_Bet_-_1993_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Bet_-_Closing",
+   "title": "You Bet! - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Bet%20-%20Closing.mp3",
+     "page": "https://televisiontunes.com/You_Bet_-_Closing.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Bet_-_Commercial_Outro",
+   "title": "You Bet! - Commercial Ending",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Bet%20-%20Commercial%20Outro.mp3",
+     "page": "https://televisiontunes.com/You_Bet_-_Commercial_Outro.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Bet_-_Full",
+   "title": "You Bet! - Full",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Bet%20-%20Full.mp3",
+     "page": "https://televisiontunes.com/You_Bet_-_Full.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Bet_Your_Life",
+   "title": "You Bet Your Life - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Bet%20Your%20Life.mp3",
+     "page": "https://televisiontunes.com/You_Bet_Your_Life.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Bet_Your_Life_-_1950s",
+   "title": "You Bet Your Life - 1950s",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Bet%20Your%20Life%20-%201950s.mp3",
+     "page": "https://televisiontunes.com/You_Bet_Your_Life_-_1950s.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Bet_Your_Life_-_1950s_-_Syndicated",
+   "title": "You Bet Your Life - 1950s - Syndicated",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Bet%20Your%20Life%20-%201950s%20-%20Syndicated.mp3",
+     "page": "https://televisiontunes.com/You_Bet_Your_Life_-_1950s_-_Syndicated.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Bet_Your_Life_-_1950s_-_Syndicated_-_Ending",
+   "title": "You Bet Your Life - 1950s - Syndicated - Ending",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Bet%20Your%20Life%20-%201950s%20-%20Syndicated%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/You_Bet_Your_Life_-_1950s_-_Syndicated_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Bet_Your_Life_-_1950s_-_Syndicated_-_Ending_2",
+   "title": "You Bet Your Life - 1950s - Syndicated - Ending 2",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Bet%20Your%20Life%20-%201950s%20-%20Syndicated%20-%20Ending%202.mp3",
+     "page": "https://televisiontunes.com/You_Bet_Your_Life_-_1950s_-_Syndicated_-_Ending_2.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Bet_Your_Life_-_1950s_-_Syndicated_-_Ending_3",
+   "title": "You Bet Your Life - 1950s - Syndicated - Ending 3",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Bet%20Your%20Life%20-%201950s%20-%20Syndicated%20-%20Ending%203.mp3",
+     "page": "https://televisiontunes.com/You_Bet_Your_Life_-_1950s_-_Syndicated_-_Ending_3.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Bet_Your_Life_-_1952",
+   "title": "You Bet Your Life - 1952",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Bet%20Your%20Life%20-%201952.mp3",
+     "page": "https://televisiontunes.com/You_Bet_Your_Life_-_1952.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Bet_Your_Life_-_1952_-_Ending",
+   "title": "You Bet Your Life - 1952 - Ending",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Bet%20Your%20Life%20-%201952%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/You_Bet_Your_Life_-_1952_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Bet_Your_Life_-_1952_-_Ending_2",
+   "title": "You Bet Your Life - 1952 - Ending 2",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Bet%20Your%20Life%20-%201952%20-%20Ending%202.mp3",
+     "page": "https://televisiontunes.com/You_Bet_Your_Life_-_1952_-_Ending_2.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Bet_Your_Life_-_1954",
+   "title": "You Bet Your Life - 1954",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Bet%20Your%20Life%20-%201954.mp3",
+     "page": "https://televisiontunes.com/You_Bet_Your_Life_-_1954.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Bet_Your_Life_-_1954_-_Ending",
+   "title": "You Bet Your Life - 1954 - Ending",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Bet%20Your%20Life%20-%201954%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/You_Bet_Your_Life_-_1954_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Bet_Your_Life_-_CD_Version",
+   "title": "You Bet Your Life - CD Version",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Bet%20Your%20Life%20-%20CD%20Version.mp3",
+     "page": "https://televisiontunes.com/You_Bet_Your_Life_-_CD_Version.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Bet_Your_Life_-_Ending",
+   "title": "You Bet Your Life - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Bet%20Your%20Life%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/You_Bet_Your_Life_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Bet_Your_Life_-_Groucho_-_Ending",
+   "title": "You Bet Your Life - Groucho - Ending",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Bet%20Your%20Life%20-%20Groucho%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/You_Bet_Your_Life_-_Groucho_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Bet_Your_Life_-_Groucho_Marx",
+   "title": "You Bet Your Life - Groucho Marx",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Bet%20Your%20Life%20-%20Groucho%20Marx.mp3",
+     "page": "https://televisiontunes.com/You_Bet_Your_Life_-_Groucho_Marx.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Cant_Do_That_on_Television",
+   "title": "You Can't Do That on Television - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Cant%20Do%20That%20on%20Television.mp3",
+     "page": "https://televisiontunes.com/You_Cant_Do_That_on_Television.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Cant_Do_That_on_Television_-_Ending",
+   "title": "You Can't Do That on Television - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Cant%20Do%20That%20on%20Television%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/You_Cant_Do_That_on_Television_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Cant_See_Round_Corners___1967",
+   "title": "You Cant See Round Corners - 1967",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Cant%20See%20Round%20Corners%20-%201967.mp3",
+     "page": "https://televisiontunes.com/You_Cant_See_Round_Corners___1967.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Dont_Know_Jack",
+   "title": "You Don't Know Jack - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Dont%20Know%20Jack.mp3",
+     "page": "https://televisiontunes.com/You_Dont_Know_Jack.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Dont_Say",
+   "title": "Don't Quit Your Gay Job - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Dont%20Say.mp3",
+     "page": "https://televisiontunes.com/You_Dont_Say.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Dont_Say_-_Bonus_Round_Win_Cue",
+   "title": "Don't Quit Your Gay Job - Bonus Round Win Cue",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Dont%20Say%20-%20Bonus%20Round%20Win%20Cue.mp3",
+     "page": "https://televisiontunes.com/You_Dont_Say_-_Bonus_Round_Win_Cue.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Dont_Say_-_Ending",
+   "title": "Don't Quit Your Gay Job - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Dont%20Say%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/You_Dont_Say_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Dont_Say_-_Intro",
+   "title": "Don't Quit Your Gay Job - Opening Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Dont%20Say%20-%20Intro.mp3",
+     "page": "https://televisiontunes.com/You_Dont_Say_-_Intro.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Dont_Say_-_Win_Cue",
+   "title": "Don't Quit Your Gay Job - Win Cue",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Dont%20Say%20-%20Win%20Cue.mp3",
+     "page": "https://televisiontunes.com/You_Dont_Say_-_Win_Cue.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Only_Live_Twice_-_Nancy_Sinatra",
+   "title": "Welcome 2 Life - Nancy Sinatra",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Only%20Live%20Twice%20-%20Nancy%20Sinatra.mp3",
+     "page": "https://televisiontunes.com/You_Only_Live_Twice_-_Nancy_Sinatra.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Rang_M_Lord",
+   "title": "You Rang M Lord - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Rang%20M%20Lord.mp3",
+     "page": "https://televisiontunes.com/You_Rang_M_Lord.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "You_Rang_M_Lord_-_Full",
+   "title": "You Rang M Lord - Full",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/You%20Rang%20M%20Lord%20-%20Full.mp3",
+     "page": "https://televisiontunes.com/You_Rang_M_Lord_-_Full.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Americans_(The)",
+   "title": "The Young Americans - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20Young%20Americans.mp3",
+     "page": "https://televisiontunes.com/Young_Americans_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Americans_-_Full",
+   "title": "The Young Americans - Full",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20Americans%20-%20Full.mp3",
+     "page": "https://televisiontunes.com/Young_Americans_-_Full.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_Hungry",
+   "title": "Young & Hungry - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20Hungry.mp3",
+     "page": "https://televisiontunes.com/Young_and_Hungry.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_1974_-_Ending",
+   "title": "The Young and the Restless - 1974 - Ending",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%201974%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_1974_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_1974_-_Ending_2",
+   "title": "The Young and the Restless - 1974 - Ending 2",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%201974%20-%20Ending%202.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_1974_-_Ending_2.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_1976",
+   "title": "The Young and the Restless - 1976",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%201976.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_1976.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_1982",
+   "title": "The Young and the Restless - 1982",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%201982.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_1982.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_1982_-_Ending",
+   "title": "The Young and the Restless - 1982 - Ending",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%201982%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_1982_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_1983",
+   "title": "The Young and the Restless - 1983",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%201983.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_1983.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_1983_-_Ending",
+   "title": "The Young and the Restless - 1983 - Ending",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%201983%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_1983_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_1984",
+   "title": "The Young and the Restless - 1984",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%201984.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_1984.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_1984_-_Ending",
+   "title": "The Young and the Restless - 1984 - Ending",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%201984%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_1984_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_1984_-_Version_2",
+   "title": "The Young and the Restless - 1984 - Version 2",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%201984%20-%20Version%202.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_1984_-_Version_2.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_1985",
+   "title": "The Young and the Restless - 1985",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%201985.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_1985.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_1985_-_Ending",
+   "title": "The Young and the Restless - 1985 - Ending",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%201985%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_1985_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_1987",
+   "title": "The Young and the Restless - 1987",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%201987.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_1987.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_1988_-_Ending",
+   "title": "The Young and the Restless - 1988 - Ending",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%201988%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_1988_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_1989",
+   "title": "The Young and the Restless - 1989",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%201989.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_1989.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_1990",
+   "title": "The Young and the Restless - 1990",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%201990.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_1990.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_1991",
+   "title": "The Young and the Restless - 1991",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%201991.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_1991.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_1998",
+   "title": "The Young and the Restless - 1998",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%201998.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_1998.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_1999",
+   "title": "The Young and the Restless - 1999",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%201999.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_1999.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_2000",
+   "title": "The Young and the Restless - 2000",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%202000.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_2000.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_2000_-_Ending",
+   "title": "The Young and the Restless - 2000 - Ending",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%202000%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_2000_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_2003",
+   "title": "The Young and the Restless - 2003",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%202003.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_2003.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_2004",
+   "title": "The Young and the Restless - 2004",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%202004.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_2004.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_2006",
+   "title": "The Young and the Restless - 2006",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%202006.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_2006.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_the_Restless_-_CD_Version",
+   "title": "The Young and the Restless - CD Version",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20and%20the%20Restless%20-%20CD%20Version.mp3",
+     "page": "https://televisiontunes.com/Young_and_the_Restless_-_CD_Version.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_The_Restless_-_Full",
+   "title": "The Young and the Restless - Full",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20Young%20and%20The%20Restless%20-%20Full.mp3",
+     "page": "https://televisiontunes.com/Young_and_The_Restless_-_Full.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_The_Restless_-_Full_(The)",
+   "title": "The Young and the Restless - Full",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20Young%20and%20The%20Restless%20-%20Full.mp3",
+     "page": "https://televisiontunes.com/Young_and_The_Restless_-_Full_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_and_The_Restless_-_Short_(The)",
+   "title": "The Young and the Restless - Short",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20Young%20and%20The%20Restless%20-%20Short.mp3",
+     "page": "https://televisiontunes.com/Young_and_The_Restless_-_Short_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Danl_Boone",
+   "title": "Young Dan'l Boone - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20Danl%20Boone.mp3",
+     "page": "https://televisiontunes.com/Young_Danl_Boone.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Dracula",
+   "title": "Young Dracula - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20Dracula.mp3",
+     "page": "https://televisiontunes.com/Young_Dracula.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Dracula_-_Ending",
+   "title": "Young Dracula - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20Dracula%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Young_Dracula_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Drunk_Punk",
+   "title": "Young Drunk Punk - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20Drunk%20Punk.mp3",
+     "page": "https://televisiontunes.com/Young_Drunk_Punk.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Hercules",
+   "title": "Young Hercules - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20Hercules.mp3",
+     "page": "https://televisiontunes.com/Young_Hercules.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Indiana_Jones_Chronicles",
+   "title": "The Young Indiana Jones Chronicles - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20Young%20Indiana%20Jones%20Chronicles.mp3",
+     "page": "https://televisiontunes.com/Young_Indiana_Jones_Chronicles.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Justice",
+   "title": "Young Justice - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20Justice.mp3",
+     "page": "https://televisiontunes.com/Young_Justice.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Justice_-_Extended",
+   "title": "Young Justice - Extended",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20Justice%20-%20Extended.mp3",
+     "page": "https://televisiontunes.com/Young_Justice_-_Extended.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Lawyers_(The)",
+   "title": "The Young Lawyers - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20Young%20Lawyers.mp3",
+     "page": "https://televisiontunes.com/Young_Lawyers_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Lawyers_-_Ending_(The)",
+   "title": "The Young Lawyers - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20Young%20Lawyers%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Young_Lawyers_-_Ending_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Lawyers_-_Intro_(The)",
+   "title": "The Young Lawyers - Opening Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20Young%20Lawyers%20-%20Intro.mp3",
+     "page": "https://televisiontunes.com/Young_Lawyers_-_Intro_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_MacGyver",
+   "title": "MacGyver - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20MacGyver.mp3",
+     "page": "https://televisiontunes.com/Young_MacGyver.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Maverick",
+   "title": "Young Maverick - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20Maverick.mp3",
+     "page": "https://televisiontunes.com/Young_Maverick.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Ones",
+   "title": "The Young Ones - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20Ones.mp3",
+     "page": "https://televisiontunes.com/Young_Ones.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Ones_(The)",
+   "title": "The Young Ones - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20Young%20Ones.mp3",
+     "page": "https://televisiontunes.com/Young_Ones_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Ones_-_Ending_-_Alt_(The)",
+   "title": "The Young Ones - Ending - Alt",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20Young%20Ones%20-%20Ending%20-%20Alt.mp3",
+     "page": "https://televisiontunes.com/Young_Ones_-_Ending_-_Alt_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Ones_-_Ending_-_Instrumental_(The)",
+   "title": "The Young Ones - Ending - Instrumental",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20Young%20Ones%20-%20Ending%20-%20Instrumental.mp3",
+     "page": "https://televisiontunes.com/Young_Ones_-_Ending_-_Instrumental_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Ones_-_Series_Finale_-_Ending_(The)",
+   "title": "The Young Ones - Series Finale - Ending",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20Young%20Ones%20-%20Series%20Finale%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Young_Ones_-_Series_Finale_-_Ending_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Rebels",
+   "title": "The Young Rebels - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20Rebels.mp3",
+     "page": "https://televisiontunes.com/Young_Rebels.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Rebels_-_Ending_(The)",
+   "title": "The Young Rebels - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20Young%20Rebels%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Young_Rebels_-_Ending_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Robin_Hood",
+   "title": "Young Robin Hood - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20Robin%20Hood.mp3",
+     "page": "https://televisiontunes.com/Young_Robin_Hood.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Robin_Hood_-_Ending",
+   "title": "Young Robin Hood - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20Robin%20Hood%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Young_Robin_Hood_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Robin_Hood_-_Long",
+   "title": "Young Robin Hood - Long",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20Robin%20Hood%20-%20Long.mp3",
+     "page": "https://televisiontunes.com/Young_Robin_Hood_-_Long.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Samson_and_Goliath",
+   "title": "Young Samson - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20Samson%20and%20Goliath.mp3",
+     "page": "https://televisiontunes.com/Young_Samson_and_Goliath.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Samson_and_Goliath_-_1967",
+   "title": "Young Samson - 1967",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20Samson%20and%20Goliath%20-%201967.mp3",
+     "page": "https://televisiontunes.com/Young_Samson_and_Goliath_-_1967.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Talent_Time",
+   "title": "Young Talent Time - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20Talent%20Time.mp3",
+     "page": "https://televisiontunes.com/Young_Talent_Time.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Young_Talent_Time_-_Ending",
+   "title": "Young Talent Time - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Young%20Talent%20Time%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Young_Talent_Time_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Your_Big_Break",
+   "title": "Your Big Break - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Your%20Big%20Break.mp3",
+     "page": "https://televisiontunes.com/Your_Big_Break.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Your_Family_or_Mine",
+   "title": "Your Family or Mine - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Your%20Family%20or%20Mine.mp3",
+     "page": "https://televisiontunes.com/Your_Family_or_Mine.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Your_Friendly_Neighborhood_Spider-Man_-_Opening_Theme",
+   "title": "Your Friendly Neighborhood Spider-Man - Opening Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Your_Friendly_Neighborhood_Spider-Man_-_Opening_Theme.mp3",
+     "page": "https://televisiontunes.com/Your_Friendly_Neighborhood_Spider-Man_-_Opening_Theme.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Your_Hit_Parade_-_1950",
+   "title": "Your Hit Parade - 1950",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Your%20Hit%20Parade%20-%201950.mp3",
+     "page": "https://televisiontunes.com/Your_Hit_Parade_-_1950.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Your_Hit_Parade_-_1955",
+   "title": "Your Hit Parade - 1955",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Your%20Hit%20Parade%20-%201955.mp3",
+     "page": "https://televisiontunes.com/Your_Hit_Parade_-_1955.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Your_Hit_Parade_-_1955_-_2nd_Version",
+   "title": "Your Hit Parade - 1955 - 2nd Version",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Your%20Hit%20Parade%20-%201955%20-%202nd%20Version.mp3",
+     "page": "https://televisiontunes.com/Your_Hit_Parade_-_1955_-_2nd_Version.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Your_Hit_Parade_-_1955_-_Ending",
+   "title": "Your Hit Parade - 1955 - Ending",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Your%20Hit%20Parade%20-%201955%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Your_Hit_Parade_-_1955_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Your_Mama_Dont_Dance_-_Ending",
+   "title": "Your Mama Don't Dance - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Your%20Mama%20Dont%20Dance%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Your_Mama_Dont_Dance_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Your_Numbers_Up",
+   "title": "Your Number's Up - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Your%20Numbers%20Up.mp3",
+     "page": "https://televisiontunes.com/Your_Numbers_Up.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Youre_Back_in_the_Room",
+   "title": "You're Back in the Room - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Youre%20Back%20in%20the%20Room.mp3",
+     "page": "https://televisiontunes.com/Youre_Back_in_the_Room.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Youre_the_Worst_-_Pilot",
+   "title": "You're the Worst - Pilot",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Youre%20the%20Worst%20-%20Pilot.mp3",
+     "page": "https://televisiontunes.com/Youre_the_Worst_-_Pilot.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "YouTube_-_twelthofadime",
+   "title": "Mischievous Kiss: YouTube Edition - twelthofadime",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/YouTube%20-%20twelthofadime.mp3",
+     "page": "https://televisiontunes.com/YouTube_-_twelthofadime.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Youtube_Poop",
+   "title": "YouTube Poop - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Youtube%20Poop.mp3",
+     "page": "https://televisiontunes.com/Youtube_Poop.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Youve_Been_Framed",
+   "title": "You've Been Framed! - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Youve%20Been%20Framed.mp3",
+     "page": "https://televisiontunes.com/Youve_Been_Framed.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yowamushi_Pedal",
+   "title": "Yowamushi Pedal - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yowamushi%20Pedal.mp3",
+     "page": "https://televisiontunes.com/Yowamushi_Pedal.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yowamushi_Pedal___Opening_2_Full",
+   "title": "Yowamushi Pedal - Opening 2 Full",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yowamushi%20Pedal%20-%20Opening%202%20Full.mp3",
+     "page": "https://televisiontunes.com/Yowamushi_Pedal___Opening_2_Full.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yowamushi_Pedal___Opening_3_Full",
+   "title": "Yowamushi Pedal - Opening 3 Full",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yowamushi%20Pedal%20-%20Opening%203%20Full.mp3",
+     "page": "https://televisiontunes.com/Yowamushi_Pedal___Opening_3_Full.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yowamushi_Pedal___Opening_4_Full",
+   "title": "Yowamushi Pedal - Opening 4 Full",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yowamushi%20Pedal%20-%20Opening%204%20Full.mp3",
+     "page": "https://televisiontunes.com/Yowamushi_Pedal___Opening_4_Full.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh",
+   "title": "Yu-Gi-Oh! - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh!GX_-_Japanese_Opening_1",
+   "title": "Yu-Gi-Oh! GX - Japanese Opening 1",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh!GX%20-%20Japanese%20Opening%201.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh!GX_-_Japanese_Opening_1.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-gi-oh_-_5ds_English",
+   "title": "Yu-Gi-Oh! - 5ds English",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-gi-oh%20-%205ds%20English.mp3",
+     "page": "https://televisiontunes.com/Yu-gi-oh_-_5ds_English.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Battle",
+   "title": "Yu-Gi-Oh! - Battle",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Battle.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Battle.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Better_Be_Best_Than_Best",
+   "title": "Yu-Gi-Oh! - Better Be Best Than Best",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Better%20Be%20Best%20Than%20Best.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Better_Be_Best_Than_Best.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_English",
+   "title": "Yu-Gi-Oh! - English",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20English.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_English.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_English_2",
+   "title": "Yu-Gi-Oh! - English 2",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20English%202.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_English_2.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Forbidden_Memories_-_Card_Shop",
+   "title": "Yu-Gi-Oh! - Forbidden Memories - Card Shop",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Forbidden%20Memories%20-%20Card%20Shop.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Forbidden_Memories_-_Card_Shop.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Forbidden_Memories_-_Egyptian_Duel",
+   "title": "Yu-Gi-Oh! - Forbidden Memories - Egyptian Duel",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Forbidden%20Memories%20-%20Egyptian%20Duel.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Forbidden_Memories_-_Egyptian_Duel.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Forbidden_Memories_-_Forest_Shrine",
+   "title": "Yu-Gi-Oh! - Forbidden Memories - Forest Shrine",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Forbidden%20Memories%20-%20Forest%20Shrine.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Forbidden_Memories_-_Forest_Shrine.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Forbidden_Memories_-_Sea_Shrine",
+   "title": "Yu-Gi-Oh! - Forbidden Memories - Sea Shrine",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Forbidden%20Memories%20-%20Sea%20Shrine.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Forbidden_Memories_-_Sea_Shrine.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_German",
+   "title": "Yu-Gi-Oh! - German",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20German.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_German.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Japanese_-_Movie_-_Fire",
+   "title": "Yu-Gi-Oh! - Japanese - Movie - Fire",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Japanese%20-%20Movie%20-%20Fire.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Japanese_-_Movie_-_Fire.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Japanese_-_Season_0_-_Ashita_Moshi_Kimi_Ga_Kowaretemo",
+   "title": "Yu-Gi-Oh! - Japanese - Season 0 - Ashita Moshi Kimi Ga Kowaretemo",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Japanese%20-%20Season%200%20-%20Ashita%20Moshi%20Kimi%20Ga%20Kowaretemo.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Japanese_-_Season_0_-_Ashita_Moshi_Kimi_Ga_Kowaretemo.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Japanese_-_Season_0_-_Kawaita_Sakebi",
+   "title": "Yu-Gi-Oh! - Japanese - Season 0 - Kawaita Sakebi",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Japanese%20-%20Season%200%20-%20Kawaita%20Sakebi.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Japanese_-_Season_0_-_Kawaita_Sakebi.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Japanese_-_Season_1_-_Genki_no_Shower",
+   "title": "Yu-Gi-Oh! - Japanese - Season 1 - Genki no Shower",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Japanese%20-%20Season%201%20-%20Genki%20no%20Shower.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Japanese_-_Season_1_-_Genki_no_Shower.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Japanese_-_Season_1_-_Voice",
+   "title": "Yu-Gi-Oh! - Japanese - Season 1 - Voice",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Japanese%20-%20Season%201%20-%20Voice.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Japanese_-_Season_1_-_Voice.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Japanese_-_Season_2_-_Anohi",
+   "title": "Yu-Gi-Oh! - Japanese - Season 2 - Anohi",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Japanese%20-%20Season%202%20-%20Anohi.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Japanese_-_Season_2_-_Anohi.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Japanese_-_Season_2_-_Shuffle",
+   "title": "Yu-Gi-Oh! - Japanese - Season 2 - Shuffle",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Japanese%20-%20Season%202%20-%20Shuffle.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Japanese_-_Season_2_-_Shuffle.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Japanese_-_Season_3_-_Rakuen",
+   "title": "Yu-Gi-Oh! - Japanese - Season 3 - Rakuen",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Japanese%20-%20Season%203%20-%20Rakuen.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Japanese_-_Season_3_-_Rakuen.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Japanese_-_Season_3_-_Wild_Drive",
+   "title": "Yu-Gi-Oh! - Japanese - Season 3 - Wild Drive",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Japanese%20-%20Season%203%20-%20Wild%20Drive.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Japanese_-_Season_3_-_Wild_Drive.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Japanese_-_Season_4_-_Aufureru",
+   "title": "Yu-Gi-Oh! - Japanese - Season 4 - Aufureru",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Japanese%20-%20Season%204%20-%20Aufureru.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Japanese_-_Season_4_-_Aufureru.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Japanese_-_Season_4_-_Warriors",
+   "title": "Yu-Gi-Oh! - Japanese - Season 4 - Warriors",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Japanese%20-%20Season%204%20-%20Warriors.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Japanese_-_Season_4_-_Warriors.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Japanese_-_Season_5_-_EYEs",
+   "title": "Yu-Gi-Oh! - Japanese - Season 5 - EYEs",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Japanese%20-%20Season%205%20-%20EYEs.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Japanese_-_Season_5_-_EYEs.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Japanese_-_Season_5_-_Overlap",
+   "title": "Yu-Gi-Oh! - Japanese - Season 5 - Overlap",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Japanese%20-%20Season%205%20-%20Overlap.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Japanese_-_Season_5_-_Overlap.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Lets_Ride_Lets_GO",
+   "title": "Yu-Gi-Oh! - Lets Ride Lets GO",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Lets%20Ride%20Lets%20GO.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Lets_Ride_Lets_GO.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Makemagic",
+   "title": "Yu-Gi-Oh! - Makemagic",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Makemagic.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Makemagic.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Need_for_Speed",
+   "title": "Yu-Gi-Oh! - Need for Speed",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Need%20for%20Speed.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Need_for_Speed.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_No_Matter_what",
+   "title": "Yu-Gi-Oh! - No Matter what",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20No%20Matter%20what.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_No_Matter_what.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Orichalcos_-_Full",
+   "title": "Yu-Gi-Oh! - Orichalcos - Full",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Orichalcos%20-%20Full.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Orichalcos_-_Full.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Panic",
+   "title": "Yu-Gi-Oh! - Panic",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Panic.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Panic.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Rev_It_Up",
+   "title": "Yu-Gi-Oh! - Rev It Up",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Rev%20It%20Up.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Rev_It_Up.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Secret_of_Five",
+   "title": "Yu-Gi-Oh! - Secret of Five",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Secret%20of%20Five.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Secret_of_Five.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Shadow_Games",
+   "title": "Yu-Gi-Oh! - Shadow Games",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Shadow%20Games.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Shadow_Games.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_1_-_Awakening_of_Darkness",
+   "title": "Yu-Gi-Oh! - Sound Duel 1 - Awakening of Darkness",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%201%20-%20Awakening%20of%20Darkness.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_1_-_Awakening_of_Darkness.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_1_-_Battle_City",
+   "title": "Yu-Gi-Oh! - Sound Duel 1 - Battle City",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%201%20-%20Battle%20City.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_1_-_Battle_City.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_1_-_Curse_of_Darkness",
+   "title": "Yu-Gi-Oh! - Sound Duel 1 - Curse of Darkness",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%201%20-%20Curse%20of%20Darkness.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_1_-_Curse_of_Darkness.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_1_-_Dark_Magician",
+   "title": "Yu-Gi-Oh! - Sound Duel 1 - Dark Magician",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%201%20-%20Dark%20Magician.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_1_-_Dark_Magician.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_1_-_Dark_Magician_Girl",
+   "title": "Yu-Gi-Oh! - Sound Duel 1 - Dark Magician Girl",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%201%20-%20Dark%20Magician%20Girl.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_1_-_Dark_Magician_Girl.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_1_-_Millennium_Power",
+   "title": "Yu-Gi-Oh! - Sound Duel 1 - Millennium Power",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%201%20-%20Millennium%20Power.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_1_-_Millennium_Power.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_1_-_Mystery_of_the_Millennium_Ring",
+   "title": "Yu-Gi-Oh! - Sound Duel 1 - Mystery of the Millennium Ring",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%201%20-%20Mystery%20of%20the%20Millennium%20Ring.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_1_-_Mystery_of_the_Millennium_Ring.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_1_-_Passionate_Duelist",
+   "title": "Yu-Gi-Oh! - Sound Duel 1 - Passionate Duelist",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%201%20-%20Passionate%20Duelist.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_1_-_Passionate_Duelist.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_2_-_Anger_of_God",
+   "title": "Yu-Gi-Oh! - Sound Duel 2 - Anger of God",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%202%20-%20Anger%20of%20God.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_2_-_Anger_of_God.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_2_-_Bond_of_Friendship",
+   "title": "Yu-Gi-Oh! - Sound Duel 2 - Bond of Friendship",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%202%20-%20Bond%20of%20Friendship.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_2_-_Bond_of_Friendship.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_2_-_Duel_of_Friendship",
+   "title": "Yu-Gi-Oh! - Sound Duel 2 - Duel of Friendship",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%202%20-%20Duel%20of%20Friendship.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_2_-_Duel_of_Friendship.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_2_-_Gozaburo_Kaiba",
+   "title": "Yu-Gi-Oh! - Sound Duel 2 - Gozaburo Kaiba",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%202%20-%20Gozaburo%20Kaiba.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_2_-_Gozaburo_Kaiba.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_2_-_Wail",
+   "title": "Yu-Gi-Oh! - Sound Duel 2 - Wail",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%202%20-%20Wail.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_2_-_Wail.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_3_-_Action",
+   "title": "Yu-Gi-Oh! - Sound Duel 3 - Action",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%203%20-%20Action.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_3_-_Action.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_3_-_Battle_of_God",
+   "title": "Yu-Gi-Oh! - Sound Duel 3 - Battle of God",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%203%20-%20Battle%20of%20God.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_3_-_Battle_of_God.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_3_-_Claw_of_Helmos",
+   "title": "Yu-Gi-Oh! - Sound Duel 3 - Claw of Helmos",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%203%20-%20Claw%20of%20Helmos.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_3_-_Claw_of_Helmos.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_3_-_Deep_Breathing",
+   "title": "Yu-Gi-Oh! - Sound Duel 3 - Deep Breathing",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%203%20-%20Deep%20Breathing.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_3_-_Deep_Breathing.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_3_-_Duel_Monsters",
+   "title": "Yu-Gi-Oh! - Sound Duel 3 - Duel Monsters",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%203%20-%20Duel%20Monsters.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_3_-_Duel_Monsters.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_3_-_Eye_of_Timaeus",
+   "title": "Yu-Gi-Oh! - Sound Duel 3 - Eye of Timaeus",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%203%20-%20Eye%20of%20Timaeus.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_3_-_Eye_of_Timaeus.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_3_-_Fang_of_Critias",
+   "title": "Yu-Gi-Oh! - Sound Duel 3 - Fang of Critias",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%203%20-%20Fang%20of%20Critias.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_3_-_Fang_of_Critias.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_3_-_Movement_of_Doma",
+   "title": "Yu-Gi-Oh! - Sound Duel 3 - Movement of Doma",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%203%20-%20Movement%20of%20Doma.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_3_-_Movement_of_Doma.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_3_-_Mysterious",
+   "title": "Yu-Gi-Oh! - Sound Duel 3 - Mysterious",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%203%20-%20Mysterious.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_3_-_Mysterious.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_3_-_Revival_of_Dark_God",
+   "title": "Yu-Gi-Oh! - Sound Duel 3 - Revival of Dark God",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%203%20-%20Revival%20of%20Dark%20God.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_3_-_Revival_of_Dark_God.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_3_-_Seal_of_Orichalcos",
+   "title": "Yu-Gi-Oh! - Sound Duel 3 - Seal of Orichalcos",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%203%20-%20Seal%20of%20Orichalcos.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_3_-_Seal_of_Orichalcos.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_3_-_Slapstick_Duo",
+   "title": "Yu-Gi-Oh! - Sound Duel 3 - Slapstick Duo",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%203%20-%20Slapstick%20Duo.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_3_-_Slapstick_Duo.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_3_-_Theme_of_Dartz",
+   "title": "Yu-Gi-Oh! - Sound Duel 3 - Theme of Dartz",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%203%20-%20Theme%20of%20Dartz.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_3_-_Theme_of_Dartz.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_3_-_Theme_of_Valon",
+   "title": "Yu-Gi-Oh! - Sound Duel 3 - Theme of Valon",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%203%20-%20Theme%20of%20Valon.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_3_-_Theme_of_Valon.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_4_-_Companions",
+   "title": "Yu-Gi-Oh! - Sound Duel 4 - Companions",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%204%20-%20Companions.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_4_-_Companions.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_4_-_Diabound._the_Spirit_of_Death",
+   "title": "Yu-Gi-Oh! - Sound Duel 4 - Diabound. the Spirit of Death",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%204%20-%20Diabound.%20the%20Spirit%20of%20Death.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_4_-_Diabound._the_Spirit_of_Death.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_4_-_Kisara",
+   "title": "Yu-Gi-Oh! - Sound Duel 4 - Kisara",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%204%20-%20Kisara.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_4_-_Kisara.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_4_-_Mahado_and_Mana",
+   "title": "Yu-Gi-Oh! - Sound Duel 4 - Mahado and Mana",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%204%20-%20Mahado%20and%20Mana.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_4_-_Mahado_and_Mana.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_4_-_One_Card_for_Reversal",
+   "title": "Yu-Gi-Oh! - Sound Duel 4 - One Card for Reversal",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%204%20-%20One%20Card%20for%20Reversal.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_4_-_One_Card_for_Reversal.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_4_-_Priest_Seto",
+   "title": "Yu-Gi-Oh! - Sound Duel 4 - Priest Seto",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%204%20-%20Priest%20Seto.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_4_-_Priest_Seto.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_4_-_The_Nameless_Pharaoh",
+   "title": "Yu-Gi-Oh! - Sound Duel 4 - The Nameless Pharaoh",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%204%20-%20The%20Nameless%20Pharaoh.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_4_-_The_Nameless_Pharaoh.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_4_-_The_Priests",
+   "title": "Yu-Gi-Oh! - Sound Duel 4 - The Priests",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%204%20-%20The%20Priests.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_4_-_The_Priests.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_4_-_Yugi",
+   "title": "Yu-Gi-Oh! - Sound Duel 4 - Yugi",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%204%20-%20Yugi.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_4_-_Yugi.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Sound_Duel_4_-_Zorc_Necrophades",
+   "title": "Yu-Gi-Oh! - Sound Duel 4 - Zorc Necrophades",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Sound%20Duel%204%20-%20Zorc%20Necrophades.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Sound_Duel_4_-_Zorc_Necrophades.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Step_Up",
+   "title": "Yu-Gi-Oh! - Step Up",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Step%20Up.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Step_Up.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_The_Claw_of_Hermos",
+   "title": "Yu-Gi-Oh! - The Claw of Hermos",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20The%20Claw%20of%20Hermos.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_The_Claw_of_Hermos.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_The_Egyptian_Gods_-_Slifer_and_Obelisk",
+   "title": "Yu-Gi-Oh! - The Egyptian Gods - Slifer and Obelisk",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20The%20Egyptian%20Gods%20-%20Slifer%20and%20Obelisk.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_The_Egyptian_Gods_-_Slifer_and_Obelisk.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_The_Eye_of_Timaeus",
+   "title": "Yu-Gi-Oh! - The Eye of Timaeus",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20The%20Eye%20of%20Timaeus.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_The_Eye_of_Timaeus.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_The_Fang_of_Critias",
+   "title": "Yu-Gi-Oh! - The Fang of Critias",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20The%20Fang%20of%20Critias.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_The_Fang_of_Critias.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_The_Seal_of_Orichalcos",
+   "title": "Yu-Gi-Oh! - The Seal of Orichalcos",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20The%20Seal%20of%20Orichalcos.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_The_Seal_of_Orichalcos.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_The_Winged_Dragon_of_Ra",
+   "title": "Yu-Gi-Oh! - The Winged Dragon of Ra",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20The%20Winged%20Dragon%20of%20Ra.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_The_Winged_Dragon_of_Ra.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_We_Are_the_Ones",
+   "title": "Yu-Gi-Oh! - We Are the Ones",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20We%20Are%20the%20Ones.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_We_Are_the_Ones.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_We_Ride_to_Survive",
+   "title": "Yu-Gi-Oh! - We Ride to Survive",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20We%20Ride%20to%20Survive.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_We_Ride_to_Survive.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Well_Be_There",
+   "title": "Yu-Gi-Oh! - Well Be There",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Well%20Be%20There.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Well_Be_There.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Were_Yu-Gi-Oh",
+   "title": "Yu-Gi-Oh! - Were Yu-Gi-Oh",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Were%20Yu-Gi-Oh.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Were_Yu-Gi-Oh.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_Will_You_Be_There",
+   "title": "Yu-Gi-Oh! - Will You Be There",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20Will%20You%20Be%20There.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_Will_You_Be_There.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_-_ZEXAL_-_English",
+   "title": "Yu-Gi-Oh! - ZEXAL - English",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20-%20ZEXAL%20-%20English.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_-_ZEXAL_-_English.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_5d_-_Believe_in_Us",
+   "title": "Yu Gi Oh 5d - Believe in Us",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%205d%20-%20Believe%20in%20Us.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_5d_-_Believe_in_Us.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_5d_-_Opening_2",
+   "title": "Yu Gi Oh 5d - Opening 2",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%205d%20-%20Opening%202.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_5d_-_Opening_2.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_5d_-_Original_-_Full",
+   "title": "Yu Gi Oh 5d - Original - Full",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%205d%20-%20Original%20-%20Full.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_5d_-_Original_-_Full.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_5Ds_-_Full",
+   "title": "Yu-Gi-Oh! 5D's - Full",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%205Ds%20-%20Full.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_5Ds_-_Full.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_5Ds_-_Japanese_-_Ending_1",
+   "title": "Yu-Gi-Oh! 5D's - Japanese - Ending 1",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%205Ds%20-%20Japanese%20-%20Ending%201.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_5Ds_-_Japanese_-_Ending_1.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_5Ds_-_Japanese_-_Opening_1",
+   "title": "Yu-Gi-Oh! 5D's - Japanese - Opening 1",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%205Ds%20-%20Japanese%20-%20Opening%201.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_5Ds_-_Japanese_-_Opening_1.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_5Ds_-_Japanese_-_Opening_1_-_Full",
+   "title": "Yu-Gi-Oh! 5D's - Japanese - Opening 1 - Full",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%205Ds%20-%20Japanese%20-%20Opening%201%20-%20Full.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_5Ds_-_Japanese_-_Opening_1_-_Full.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_5Ds_-_Japanese_-_Opening_2_-_Full",
+   "title": "Yu-Gi-Oh! 5D's - Japanese - Opening 2 - Full",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%205Ds%20-%20Japanese%20-%20Opening%202%20-%20Full.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_5Ds_-_Japanese_-_Opening_2_-_Full.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_5Ds_-_Secret_of_Five",
+   "title": "Yu-Gi-Oh! 5D's - Secret of Five",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%205Ds%20-%20Secret%20of%20Five.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_5Ds_-_Secret_of_Five.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_5Ds_-_Version_2_-_Full",
+   "title": "Yu-Gi-Oh! 5D's - Version 2 - Full",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%205Ds%20-%20Version%202%20-%20Full.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_5Ds_-_Version_2_-_Full.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_Abridged_-_Jadens_Rap",
+   "title": "Yu Gi Oh Abridged - Jadens Rap",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20Abridged%20-%20Jadens%20Rap.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_Abridged_-_Jadens_Rap.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_Abridged_-_Stronger",
+   "title": "Yu Gi Oh Abridged - Stronger",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20Abridged%20-%20Stronger.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_Abridged_-_Stronger.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_GX",
+   "title": "Yu-Gi-Oh! GX - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20GX.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_GX.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_GX_-_French",
+   "title": "Yu-Gi-Oh! GX - French",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20GX%20-%20French.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_GX_-_French.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_GX_-_Japanese_-_Opening_4_-_Precious_Time_Glory_Days",
+   "title": "Yu-Gi-Oh! GX - Japanese - Opening 4 - Precious Time Glory Days",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20GX%20-%20Japanese%20-%20Opening%204%20-%20Precious%20Time%20Glory%20Days.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_GX_-_Japanese_-_Opening_4_-_Precious_Time_Glory_Days.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_GX_-_Opening_1_-_English",
+   "title": "Yu-Gi-Oh! GX - Opening 1 - English",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20GX%20-%20Opening%201%20-%20English.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_GX_-_Opening_1_-_English.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_Gx_-_Theme_Song_Creation",
+   "title": "Yu-Gi-Oh! GX - Theme Song Creation",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20Gx%20-%20Theme%20Song%20Creation.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_Gx_-_Theme_Song_Creation.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_GX_Tag_Force",
+   "title": "Yu Gi Oh GX Tag Force - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20GX%20Tag%20Force.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_GX_Tag_Force.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu-Gi-Oh_GX_Tag_Force_-_Opening_2",
+   "title": "Yu Gi Oh GX Tag Force - Opening 2",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20GX%20Tag%20Force%20-%20Opening%202.mp3",
+     "page": "https://televisiontunes.com/Yu-Gi-Oh_GX_Tag_Force_-_Opening_2.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu_Gi_Oh_GX_-_Season_1",
+   "title": "Yu-Gi-Oh! GX - Season 1",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu%20Gi%20Oh%20GX%20-%20Season%201.mp3",
+     "page": "https://televisiontunes.com/Yu_Gi_Oh_GX_-_Season_1.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu_Gi_Oh_GX_-_Season_2",
+   "title": "Yu-Gi-Oh! GX - Season 2",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu%20Gi%20Oh%20GX%20-%20Season%202.mp3",
+     "page": "https://televisiontunes.com/Yu_Gi_Oh_GX_-_Season_2.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu_Gi_Oh_ZeXal",
+   "title": "Yu-Gi-Oh! Zexal - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu-Gi-Oh%20ZeXal.mp3",
+     "page": "https://televisiontunes.com/Yu_Gi_Oh_ZeXal.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu_Yu_Hakusho",
+   "title": "Yu Yu Hakusho - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu%20Yu%20Hakusho.mp3",
+     "page": "https://televisiontunes.com/Yu_Yu_Hakusho.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yu_Yu_Hakusho_-_Ending",
+   "title": "Yu Yu Hakusho - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yu%20Yu%20Hakusho%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Yu_Yu_Hakusho_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "YuGiOh_-_Full_Version",
+   "title": "Yu-Gi-Oh! - Full Version",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/YuGiOh%20-%20Full%20Version.mp3",
+     "page": "https://televisiontunes.com/YuGiOh_-_Full_Version.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yugioh_5Ds_-_Hyper_Drive",
+   "title": "Yu-Gi-Oh! 5D's - Hyper Drive",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yugioh%205Ds%20-%20Hyper%20Drive.mp3",
+     "page": "https://televisiontunes.com/Yugioh_5Ds_-_Hyper_Drive.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yugioh_5ds_-_Season_1_-_Japanese",
+   "title": "Yu-Gi-Oh! 5D's - Season 1 - Japanese",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yugioh%205ds%20-%20Season%201%20-%20Japanese.mp3",
+     "page": "https://televisiontunes.com/Yugioh_5ds_-_Season_1_-_Japanese.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yugioh_GX_-_Season_2_-_Japanese",
+   "title": "Yu-Gi-Oh! GX - Season 2 - Japanese",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yugioh%20GX%20-%20Season%202%20-%20Japanese.mp3",
+     "page": "https://televisiontunes.com/Yugioh_GX_-_Season_2_-_Japanese.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yugioh_GX_-_Season_2_-_Japanese_-_Ending",
+   "title": "Yu-Gi-Oh! GX - Season 2 - Japanese - Ending",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yugioh%20GX%20-%20Season%202%20-%20Japanese%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Yugioh_GX_-_Season_2_-_Japanese_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yugioh_GX_-_Season_3_-_Japanese",
+   "title": "Yu-Gi-Oh! GX - Season 3 - Japanese",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yugioh%20GX%20-%20Season%203%20-%20Japanese.mp3",
+     "page": "https://televisiontunes.com/Yugioh_GX_-_Season_3_-_Japanese.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yugioh_GX_-_Season_4_-_Keep_Holding_On",
+   "title": "Yu-Gi-Oh! GX - Season 4 - Keep Holding On",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yugioh%20GX%20-%20Season%204%20-%20Keep%20Holding%20On.mp3",
+     "page": "https://televisiontunes.com/Yugioh_GX_-_Season_4_-_Keep_Holding_On.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yukon_Men",
+   "title": "Yukon Men - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yukon%20Men.mp3",
+     "page": "https://televisiontunes.com/Yukon_Men.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yumeiro_Patissiere_Professional_-_Ending",
+   "title": "Yumeiro Patissiere - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yumeiro%20Patissiere%20Professional%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/Yumeiro_Patissiere_Professional_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yumeiro_Patissiere_Professional_-_Home_Made_Happy",
+   "title": "Yumeiro Patissiere - Home Made Happy",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yumeiro%20Patissiere%20Professional%20-%20Home%20Made%20Happy.mp3",
+     "page": "https://televisiontunes.com/Yumeiro_Patissiere_Professional_-_Home_Made_Happy.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yumeiro_Patissiere_Professional_-_Opening",
+   "title": "Yumeiro Patissiere - Opening Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yumeiro%20Patissiere%20Professional%20-%20Opening.mp3",
+     "page": "https://televisiontunes.com/Yumeiro_Patissiere_Professional_-_Opening.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "Yvon_of_the_Yukon",
+   "title": "Yvon of the Yukon - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/Yvon%20of%20the%20Yukon.mp3",
+     "page": "https://televisiontunes.com/Yvon_of_the_Yukon.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  }
+ ]
+}

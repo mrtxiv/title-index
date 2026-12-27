@@ -1,0 +1,4266 @@
+{
+ "key": "0-9",
+ "count": 284,
+ "entries": [
+  {
+   "slug": "$10000_Pyramid",
+   "title": "The $10,000 Pyramid - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/%2410000%20Pyramid.mp3",
+     "page": "https://televisiontunes.com/%2410000_Pyramid.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "$10000_Pyramid_-_2",
+   "title": "The $10,000 Pyramid - 2",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/%2410000%20Pyramid%20-%202.mp3",
+     "page": "https://televisiontunes.com/%2410000_Pyramid_-_2.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "$25000_Pyramid_(extended)",
+   "title": "The $25,000 Pyramid - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/%2425000%20Pyramid%20(extended).mp3",
+     "page": "https://televisiontunes.com/%2425000_Pyramid_(extended).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "$25000_Pyramid_-_1",
+   "title": "The $25,000 Pyramid - 1",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/%2425000%20Pyramid%20-%201.mp3",
+     "page": "https://televisiontunes.com/%2425000_Pyramid_-_1.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "$25000_Pyramid_-_2",
+   "title": "The $25,000 Pyramid - 2",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/%2425000%20Pyramid%20-%202.mp3",
+     "page": "https://televisiontunes.com/%2425000_Pyramid_-_2.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "$25000_Pyramid_-_3",
+   "title": "The $25,000 Pyramid - 3",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/%2425000%20Pyramid%20-%203.mp3",
+     "page": "https://televisiontunes.com/%2425000_Pyramid_-_3.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "$64000_Question-_Bob_Monkhouse",
+   "title": "$64000 Question Bob Monkhouse - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/%2464000%20Question-%20Bob%20Monkhouse.mp3",
+     "page": "https://televisiontunes.com/%2464000_Question-_Bob_Monkhouse.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "$64000_Question_(The)",
+   "title": "The $64,000 Question - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20%2464000%20Question.mp3",
+     "page": "https://televisiontunes.com/%2464000_Question_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "009-1",
+   "title": "009-1 - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/009-1.mp3",
+     "page": "https://televisiontunes.com/009-1.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "009-1_-_Closing_Mix",
+   "title": "009-1 - Closing Mix",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/009-1%20-%20Closing%20Mix.mp3",
+     "page": "https://televisiontunes.com/009-1_-_Closing_Mix.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "009-1_-_Suddenly_Last_Night",
+   "title": "009-1 - Suddenly Last Night",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/009-1%20-%20Suddenly%20Last%20Night.mp3",
+     "page": "https://televisiontunes.com/009-1_-_Suddenly_Last_Night.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "07_Ghost",
+   "title": "07-Ghost - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/07%20Ghost.mp3",
+     "page": "https://televisiontunes.com/07_Ghost.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1.98_Beauty_Show_(The)",
+   "title": "The 1.98 Beauty Show - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%201.98%20Beauty%20Show.mp3",
+     "page": "https://televisiontunes.com/1.98_Beauty_Show_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "10-8",
+   "title": "10-8 - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/10-8.mp3",
+     "page": "https://televisiontunes.com/10-8.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "10-8_-_Ending",
+   "title": "10-8 - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/10-8%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/10-8_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1000000_Chance_Of_A_Lifetime",
+   "title": "1000000 Chance Of A Lifetime - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1000000%20Chance%20Of%20A%20Lifetime.mp3",
+     "page": "https://televisiontunes.com/1000000_Chance_Of_A_Lifetime.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "10000_Pyramid_(The)",
+   "title": "The $10,000 Pyramid - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%2010000%20Pyramid.mp3",
+     "page": "https://televisiontunes.com/10000_Pyramid_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "10000_Pyramid_-_Long",
+   "title": "The $10,000 Pyramid - Long",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/10000%20Pyramid%20-%20Long.mp3",
+     "page": "https://televisiontunes.com/10000_Pyramid_-_Long.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "10000_Sweep_(The)",
+   "title": "The 10000 Sweep - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%2010000%20Sweep.mp3",
+     "page": "https://televisiontunes.com/10000_Sweep_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1000_Heartbeats",
+   "title": "1000 Heartbeats - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1000%20Heartbeats.mp3",
+     "page": "https://televisiontunes.com/1000_Heartbeats.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1000_Sparking_-_Version_1",
+   "title": "1000 Sparking - Version 1",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1000%20Sparking%20-%20Version%201.mp3",
+     "page": "https://televisiontunes.com/1000_Sparking_-_Version_1.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1000_Sparking_-_Version_2",
+   "title": "1000 Sparking - Version 2",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1000%20Sparking%20-%20Version%202.mp3",
+     "page": "https://televisiontunes.com/1000_Sparking_-_Version_2.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1000_Sparking_-_Version_3",
+   "title": "1000 Sparking - Version 3",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1000%20Sparking%20-%20Version%203.mp3",
+     "page": "https://televisiontunes.com/1000_Sparking_-_Version_3.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1000_Sparking_-_Version_4",
+   "title": "1000 Sparking - Version 4",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1000%20Sparking%20-%20Version%204.mp3",
+     "page": "https://televisiontunes.com/1000_Sparking_-_Version_4.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1000_Sparking_-_Version_5",
+   "title": "1000 Sparking - Version 5",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1000%20Sparking%20-%20Version%205.mp3",
+     "page": "https://televisiontunes.com/1000_Sparking_-_Version_5.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1000_Sparking_-_Version_6",
+   "title": "1000 Sparking - Version 6",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1000%20Sparking%20-%20Version%206.mp3",
+     "page": "https://televisiontunes.com/1000_Sparking_-_Version_6.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1000_Sparking_-_Version_7",
+   "title": "1000 Sparking - Version 7",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1000%20Sparking%20-%20Version%207.mp3",
+     "page": "https://televisiontunes.com/1000_Sparking_-_Version_7.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1000_Sparking_-_Version_8",
+   "title": "1000 Sparking - Version 8",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1000%20Sparking%20-%20Version%208.mp3",
+     "page": "https://televisiontunes.com/1000_Sparking_-_Version_8.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1000_Sparking_-_Version_9",
+   "title": "1000 Sparking - Version 9",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1000%20Sparking%20-%20Version%209.mp3",
+     "page": "https://televisiontunes.com/1000_Sparking_-_Version_9.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1000_Ways_To_Die",
+   "title": "1000 Ways to Die - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1000%20Ways%20To%20Die.mp3",
+     "page": "https://televisiontunes.com/1000_Ways_To_Die.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "100_(The)",
+   "title": "The 100 - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20100.mp3",
+     "page": "https://televisiontunes.com/100_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "100_-_All_The_Pretty_Horses_(The)",
+   "title": "The 100 - All The Pretty Horses",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20100%20-%20All%20The%20Pretty%20Horses.mp3",
+     "page": "https://televisiontunes.com/100_-_All_The_Pretty_Horses_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "100_-_Exit_Music_(The)",
+   "title": "The 100 - Exit Music",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20100%20-%20Exit%20Music.mp3",
+     "page": "https://televisiontunes.com/100_-_Exit_Music_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "100_-_For_My_Help_(The)",
+   "title": "The 100 - For My Help",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20100%20-%20For%20My%20Help.mp3",
+     "page": "https://televisiontunes.com/100_-_For_My_Help_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "100_-_I_Cant_Pretend_(The)",
+   "title": "The 100 - I Cant Pretend",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20100%20-%20I%20Cant%20Pretend.mp3",
+     "page": "https://televisiontunes.com/100_-_I_Cant_Pretend_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "100_-_Kettering_(The)",
+   "title": "The 100 - Kettering",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20100%20-%20Kettering.mp3",
+     "page": "https://televisiontunes.com/100_-_Kettering_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "100_-_Promise_(The)",
+   "title": "The 100 - Promise",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20100%20-%20Promise.mp3",
+     "page": "https://televisiontunes.com/100_-_Promise_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "100_-_The_Other_Side_(The)",
+   "title": "The 100 - The Other Side",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20100%20-%20The%20Other%20Side.mp3",
+     "page": "https://televisiontunes.com/100_-_The_Other_Side_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "100_-_The_Waves_Have_Come_(The)",
+   "title": "The 100 - The Waves Have Come",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20100%20-%20The%20Waves%20Have%20Come.mp3",
+     "page": "https://televisiontunes.com/100_-_The_Waves_Have_Come_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "100_-_When_A_Fire_Starts_To_Burn_(The)",
+   "title": "The 100 - When A Fire Starts To Burn",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20100%20-%20When%20A%20Fire%20Starts%20To%20Burn.mp3",
+     "page": "https://televisiontunes.com/100_-_When_A_Fire_Starts_To_Burn_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "100__-_We_Come_Running_(The)",
+   "title": "The 100 - We Come Running",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20100%20%20-%20We%20Come%20Running.mp3",
+     "page": "https://televisiontunes.com/100__-_We_Come_Running_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "100_Code",
+   "title": "100 Code - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/100%20Code.mp3",
+     "page": "https://televisiontunes.com/100_Code.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "100_Questions",
+   "title": "100 Questions - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/100%20Questions.mp3",
+     "page": "https://televisiontunes.com/100_Questions.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "101_Dalmatians_The_Series",
+   "title": "101 Dalmatians: The Series - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/101%20Dalmatians%20The%20Series.mp3",
+     "page": "https://televisiontunes.com/101_Dalmatians_The_Series.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "101_Dalmations_-_TV_Series",
+   "title": "101 Dalmatians: The Series - TV Series",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/101%20Dalmations%20-%20TV%20Series.mp3",
+     "page": "https://televisiontunes.com/101_Dalmations_-_TV_Series.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "101_Ways_To_Leave_A_Gameshow",
+   "title": "101 Ways to Leave a Gameshow - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/101%20Ways%20To%20Leave%20A%20Gameshow.mp3",
+     "page": "https://televisiontunes.com/101_Ways_To_Leave_A_Gameshow.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "101_Ways_To_Leave_a_Gameshow_-_Short",
+   "title": "101 Ways to Leave a Gameshow - Short",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/101%20Ways%20To%20Leave%20a%20Gameshow%20-%20Short.mp3",
+     "page": "https://televisiontunes.com/101_Ways_To_Leave_a_Gameshow_-_Short.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "10_Items_or_Less_-_2006",
+   "title": "10 Items or Less - 2006",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/10%20Items%20or%20Less%20-%202006.mp3",
+     "page": "https://televisiontunes.com/10_Items_or_Less_-_2006.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "10_Items_or_Less_-_2008",
+   "title": "10 Items or Less - 2008",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/10%20Items%20or%20Less%20-%202008.mp3",
+     "page": "https://televisiontunes.com/10_Items_or_Less_-_2008.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "10_Minute_Tales",
+   "title": "10 Minute Tales - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/10%20Minute%20Tales.mp3",
+     "page": "https://televisiontunes.com/10_Minute_Tales.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "10_News_First___2018",
+   "title": "10 News First - 2018",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/10%20News%20First%20-%202018.mp3",
+     "page": "https://televisiontunes.com/10_News_First___2018.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "118_247_Directory_Heaven_-_Commercial",
+   "title": "118 247 Directory Heaven - Commercial",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/118%20247%20Directory%20Heaven%20-%20Commercial.mp3",
+     "page": "https://televisiontunes.com/118_247_Directory_Heaven_-_Commercial.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "118_247_Directory_Heaven_-_Commercial_-_Short",
+   "title": "118 247 Directory Heaven - Commercial - Short",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/118%20247%20Directory%20Heaven%20-%20Commercial%20-%20Short.mp3",
+     "page": "https://televisiontunes.com/118_247_Directory_Heaven_-_Commercial_-_Short.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "11_22_63",
+   "title": "11.22.63 - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/11%2022%2063.mp3",
+     "page": "https://televisiontunes.com/11_22_63.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "11_22_63___Full",
+   "title": "11.22.63 - Full",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/11%2022%2063%20-%20Full.mp3",
+     "page": "https://televisiontunes.com/11_22_63___Full.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "11_Eyes",
+   "title": "11eyes: Tsumi to Batsu to Aganai no Shōjo - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/11%20Eyes.mp3",
+     "page": "https://televisiontunes.com/11_Eyes.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "128000_Question_(The)",
+   "title": "The 128000 Question - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20128000%20Question.mp3",
+     "page": "https://televisiontunes.com/128000_Question_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "12_Monkeys___The_Series",
+   "title": "12 Monkeys - The Series",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/12%20Monkeys%20-%20The%20Series.mp3",
+     "page": "https://televisiontunes.com/12_Monkeys___The_Series.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "12_O_Clock_High_-_1957_-_Ending",
+   "title": "12 O'Clock High - 1957 - Ending",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/12%20O%20Clock%20High%20-%201957%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/12_O_Clock_High_-_1957_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "12_Ounce_Mouse_-_Ending",
+   "title": "12 Ounce Mouse - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/12%20Ounce%20Mouse%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/12_Ounce_Mouse_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "13_East",
+   "title": "13 East - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/13%20East.mp3",
+     "page": "https://televisiontunes.com/13_East.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "13_Ghosts",
+   "title": "The 13 Ghosts of Scooby-Doo - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/13%20Ghosts.mp3",
+     "page": "https://televisiontunes.com/13_Ghosts.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "13_Ghosts___End_Theme",
+   "title": "The 13 Ghosts of Scooby-Doo - End Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/13%20Ghosts%20-%20End%20Theme.mp3",
+     "page": "https://televisiontunes.com/13_Ghosts___End_Theme.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "15-to-1",
+   "title": "15 to 1 - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/15-to-1.mp3",
+     "page": "https://televisiontunes.com/15-to-1.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "15_Love",
+   "title": "15/Love - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/15%20Love.mp3",
+     "page": "https://televisiontunes.com/15_Love.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "15_to_1_-_Outro",
+   "title": "15 to 1 - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/15%20to%201%20-%20Outro.mp3",
+     "page": "https://televisiontunes.com/15_to_1_-_Outro.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1600_Penn",
+   "title": "1600 Penn - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1600%20Penn.mp3",
+     "page": "https://televisiontunes.com/1600_Penn.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "16_Wishes_-_Open_Eyes",
+   "title": "16 Wishes - Open Eyes",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/16%20Wishes%20-%20Open%20Eyes.mp3",
+     "page": "https://televisiontunes.com/16_Wishes_-_Open_Eyes.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1883_-_Opening_Theme",
+   "title": "1883 - Opening Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1883_-_Opening_Theme.mp3",
+     "page": "https://televisiontunes.com/1883_-_Opening_Theme.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "18_to_Life",
+   "title": "18 to Life - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/18%20to%20Life.mp3",
+     "page": "https://televisiontunes.com/18_to_Life.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "18_Wheels_of_Justice",
+   "title": "18 Wheels of Justice - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/18%20Wheels%20of%20Justice.mp3",
+     "page": "https://televisiontunes.com/18_Wheels_of_Justice.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "18_Wheels_of_Justice_-_Ending",
+   "title": "18 Wheels of Justice - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/18%20Wheels%20of%20Justice%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/18_Wheels_of_Justice_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "19-2",
+   "title": "19-2 - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/19-2.mp3",
+     "page": "https://televisiontunes.com/19-2.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "19-2_-_Ending",
+   "title": "19-2 - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/19-2%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/19-2_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "19-2_-_Opening_Theme",
+   "title": "19-2 - Opening Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/19-2_-_Opening_Theme.mp3",
+     "page": "https://televisiontunes.com/19-2_-_Opening_Theme.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1923_-_Opening_Theme",
+   "title": "1923 - Opening Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1923_-_Opening_Theme.mp3",
+     "page": "https://televisiontunes.com/1923_-_Opening_Theme.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1941_-_March_From_1941",
+   "title": "1944 - March From 1941",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1941%20-%20March%20From%201941.mp3",
+     "page": "https://televisiontunes.com/1941_-_March_From_1941.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1984_-_Main",
+   "title": "Galactica 1980 - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1984%20-%20Main.mp3",
+     "page": "https://televisiontunes.com/1984_-_Main.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1984_-_Paddington_Station_-_Hiking",
+   "title": "Galactica 1980 - Paddington Station - Hiking",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1984%20-%20Paddington%20Station%20-%20Hiking.mp3",
+     "page": "https://televisiontunes.com/1984_-_Paddington_Station_-_Hiking.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1990_-_Ending",
+   "title": "1990 - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1990%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/1990_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1992_-_Italian_-_Pilot",
+   "title": "1992 - Italian - Pilot",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1992%20-%20Italian%20-%20Pilot.mp3",
+     "page": "https://televisiontunes.com/1992_-_Italian_-_Pilot.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1_Vs._100_-_Main",
+   "title": "1 vs. 100 - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1%20Vs.%20100%20-%20Main.mp3",
+     "page": "https://televisiontunes.com/1_Vs._100_-_Main.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1_VS_100_-_Full",
+   "title": "1 vs. 100 - Full",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1%20VS%20100%20-%20Full.mp3",
+     "page": "https://televisiontunes.com/1_VS_100_-_Full.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1_vs_100_-_Main",
+   "title": "1 vs. 100 - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1%20vs%20100%20-%20Main.mp3",
+     "page": "https://televisiontunes.com/1_vs_100_-_Main.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1_vs_100_-_Mob_Lock-in_Cue",
+   "title": "1 vs. 100 - Mob Lock-in Cue",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1%20vs%20100%20-%20Mob%20Lock-in%20Cue.mp3",
+     "page": "https://televisiontunes.com/1_vs_100_-_Mob_Lock-in_Cue.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "1_vs_100_-_Unknown_Cue",
+   "title": "1 vs. 100 - Unknown Cue",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/1%20vs%20100%20-%20Unknown%20Cue.mp3",
+     "page": "https://televisiontunes.com/1_vs_100_-_Unknown_Cue.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20-20",
+   "title": "20/20 - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20-20.mp3",
+     "page": "https://televisiontunes.com/20-20.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20-20_-_1979",
+   "title": "20/20 - 1979",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20-20%20-%201979.mp3",
+     "page": "https://televisiontunes.com/20-20_-_1979.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20-20_-_1997",
+   "title": "20/20 Downtown - 1997",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20-20%20-%201997.mp3",
+     "page": "https://televisiontunes.com/20-20_-_1997.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20-20_-_2000",
+   "title": "20/20 - 2000",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20-20%20-%202000.mp3",
+     "page": "https://televisiontunes.com/20-20_-_2000.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20-20_-_2001",
+   "title": "20/20 - 2001",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20-20%20-%202001.mp3",
+     "page": "https://televisiontunes.com/20-20_-_2001.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20-20_-_Downtown",
+   "title": "20/20 - Downtown",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20-20%20-%20Downtown.mp3",
+     "page": "https://televisiontunes.com/20-20_-_Downtown.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20-20_-_Stossel_and_Vargas",
+   "title": "20/20 - Stossel and Vargas",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20-20%20-%20Stossel%20and%20Vargas.mp3",
+     "page": "https://televisiontunes.com/20-20_-_Stossel_and_Vargas.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20000_Pyramid",
+   "title": "The $20,000 Pyramid - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20000%20Pyramid.mp3",
+     "page": "https://televisiontunes.com/20000_Pyramid.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "2000_Malibu_Road",
+   "title": "2000 Malibu Road - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/2000%20Malibu%20Road.mp3",
+     "page": "https://televisiontunes.com/2000_Malibu_Road.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "2001_A_Space_Odyssey",
+   "title": "2001: A Space Odyssey - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/2001%20A%20Space%20Odyssey.mp3",
+     "page": "https://televisiontunes.com/2001_A_Space_Odyssey.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20_20_-_1979-1990",
+   "title": "20/20 - 1979-1990",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20%2020%20-%201979-1990.mp3",
+     "page": "https://televisiontunes.com/20_20_-_1979-1990.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20_20_-_1990-1995",
+   "title": "20/20 - 1990-1995",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20%2020%20-%201990-1995.mp3",
+     "page": "https://televisiontunes.com/20_20_-_1990-1995.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20_20_-_2009-2010",
+   "title": "20/20 - 2009-2010",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20%2020%20-%202009-2010.mp3",
+     "page": "https://televisiontunes.com/20_20_-_2009-2010.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20_20_-_2014",
+   "title": "20/20 Crime on CMT - 2014",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20%2020%20-%202014.mp3",
+     "page": "https://televisiontunes.com/20_20_-_2014.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20_Minute_Workout",
+   "title": "20 Minute Workout - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20%20Minute%20Workout.mp3",
+     "page": "https://televisiontunes.com/20_Minute_Workout.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20th_Century_(The)",
+   "title": "Mark Lamarr Leaving the 20th Century - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%2020th%20Century.mp3",
+     "page": "https://televisiontunes.com/20th_Century_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20th_Century_-_Ending_(The)",
+   "title": "Mark Lamarr Leaving the 20th Century - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%2020th%20Century%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/20th_Century_-_Ending_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20th_Century_Fox",
+   "title": "The 20th Century-Fox Hour - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20th%20Century%20Fox.mp3",
+     "page": "https://televisiontunes.com/20th_Century_Fox.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20th_Century_Fox_-_1960s",
+   "title": "The 20th Century-Fox Hour - 1960s",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20th%20Century%20Fox%20-%201960s.mp3",
+     "page": "https://televisiontunes.com/20th_Century_Fox_-_1960s.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20th_Century_Fox_-_1978",
+   "title": "The 20th Century-Fox Hour - 1978",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20th%20Century%20Fox%20-%201978.mp3",
+     "page": "https://televisiontunes.com/20th_Century_Fox_-_1978.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20th_Century_Fox_Home_Entertainment_-_1995",
+   "title": "20th Century Home Entertainment - 1995",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20th%20Century%20Fox%20Home%20Entertainment%20-%201995.mp3",
+     "page": "https://televisiontunes.com/20th_Century_Fox_Home_Entertainment_-_1995.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20th_Century_Fox_Television_-_1961",
+   "title": "20th Television - 1961",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20th%20Century%20Fox%20Television%20-%201961.mp3",
+     "page": "https://televisiontunes.com/20th_Century_Fox_Television_-_1961.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20th_Century_Fox_Television_-_1965",
+   "title": "20th Television - 1965",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20th%20Century%20Fox%20Television%20-%201965.mp3",
+     "page": "https://televisiontunes.com/20th_Century_Fox_Television_-_1965.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20th_Century_Fox_Television_-_1982",
+   "title": "20th Television - 1982",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20th%20Century%20Fox%20Television%20-%201982.mp3",
+     "page": "https://televisiontunes.com/20th_Century_Fox_Television_-_1982.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20th_Century_Fox_Television_-_1988",
+   "title": "20th Television - 1988",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20th%20Century%20Fox%20Television%20-%201988.mp3",
+     "page": "https://televisiontunes.com/20th_Century_Fox_Television_-_1988.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20th_Century_Fox_Television_-_1990",
+   "title": "20th Television - 1990",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20th%20Century%20Fox%20Television%20-%201990.mp3",
+     "page": "https://televisiontunes.com/20th_Century_Fox_Television_-_1990.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20th_Century_Fox_Television_-_1995",
+   "title": "20th Television - 1995",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20th%20Century%20Fox%20Television%20-%201995.mp3",
+     "page": "https://televisiontunes.com/20th_Century_Fox_Television_-_1995.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20th_Century_Fox_Television_-_1995_-_2",
+   "title": "20th Television - 1995 - 2",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20th%20Century%20Fox%20Television%20-%201995%20-%202.mp3",
+     "page": "https://televisiontunes.com/20th_Century_Fox_Television_-_1995_-_2.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20th_Century_Fox_Television_-_1997",
+   "title": "20th Television - 1997",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20th%20Century%20Fox%20Television%20-%201997.mp3",
+     "page": "https://televisiontunes.com/20th_Century_Fox_Television_-_1997.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20th_Century_Fox_Television_-_1997_-_High_Pitched",
+   "title": "20th Television - 1997 - High Pitched",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20th%20Century%20Fox%20Television%20-%201997%20-%20High%20Pitched.mp3",
+     "page": "https://televisiontunes.com/20th_Century_Fox_Television_-_1997_-_High_Pitched.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20th_Century_Fox_Television_-_2007_-_Short",
+   "title": "20th Television - 2007 - Short",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20th%20Century%20Fox%20Television%20-%202007%20-%20Short.mp3",
+     "page": "https://televisiontunes.com/20th_Century_Fox_Television_-_2007_-_Short.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20th_Century_Fox_Television_-_2008",
+   "title": "20th Television - 2008",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20th%20Century%20Fox%20Television%20-%202008.mp3",
+     "page": "https://televisiontunes.com/20th_Century_Fox_Television_-_2008.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20th_Century_Fox_Television_-_2009",
+   "title": "20th Television - 2009",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20th%20Century%20Fox%20Television%20-%202009.mp3",
+     "page": "https://televisiontunes.com/20th_Century_Fox_Television_-_2009.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20th_Century_Fox_Television_-_Widescreen",
+   "title": "20th Television - Widescreen",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20th%20Century%20Fox%20Television%20-%20Widescreen.mp3",
+     "page": "https://televisiontunes.com/20th_Century_Fox_Television_-_Widescreen.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "20th_Television_-_1994",
+   "title": "20th Television - 1994",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/20th%20Television%20-%201994.mp3",
+     "page": "https://televisiontunes.com/20th_Television_-_1994.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "21_Jump_Street",
+   "title": "21 Jump Street - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/21%20Jump%20Street.mp3",
+     "page": "https://televisiontunes.com/21_Jump_Street.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "21_Jump_Street_-_CD_Version",
+   "title": "21 Jump Street - CD Version",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/21%20Jump%20Street%20-%20CD%20Version.mp3",
+     "page": "https://televisiontunes.com/21_Jump_Street_-_CD_Version.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "21_Jump_Street_-_Version_1",
+   "title": "21 Jump Street - Version 1",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/21%20Jump%20Street%20-%20Version%201.mp3",
+     "page": "https://televisiontunes.com/21_Jump_Street_-_Version_1.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "21_Jump_Street_-_Version_1_-_Closing",
+   "title": "21 Jump Street - Version 1 - Closing",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/21%20Jump%20Street%20-%20Version%201%20-%20Closing.mp3",
+     "page": "https://televisiontunes.com/21_Jump_Street_-_Version_1_-_Closing.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "21_Jump_Street_-_Version_2",
+   "title": "21 Jump Street - Version 2",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/21%20Jump%20Street%20-%20Version%202.mp3",
+     "page": "https://televisiontunes.com/21_Jump_Street_-_Version_2.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "21_Jump_Street_-_Version_2_-_Closing",
+   "title": "21 Jump Street - Version 2 - Closing",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/21%20Jump%20Street%20-%20Version%202%20-%20Closing.mp3",
+     "page": "https://televisiontunes.com/21_Jump_Street_-_Version_2_-_Closing.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "21st_Century",
+   "title": "Love in the 21st Century - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/21st%20Century.mp3",
+     "page": "https://televisiontunes.com/21st_Century.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "21st_Century_Fox",
+   "title": "21st Century Fox - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/21st%20Century%20Fox.mp3",
+     "page": "https://televisiontunes.com/21st_Century_Fox.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "227",
+   "title": "227 - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/227.mp3",
+     "page": "https://televisiontunes.com/227.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "227_-_Ending",
+   "title": "227 - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/227%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/227_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "24",
+   "title": "24 - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/24.mp3",
+     "page": "https://televisiontunes.com/24.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "240_Robert",
+   "title": "240-Robert - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/240%20Robert.mp3",
+     "page": "https://televisiontunes.com/240_Robert.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "240_Robert_-_Ending",
+   "title": "240-Robert - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/240%20Robert%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/240_Robert_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "24_(Premiere_Episode)",
+   "title": "24 - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/24%20(Premiere%20Episode).mp3",
+     "page": "https://televisiontunes.com/24_(Premiere_Episode).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "24_-_Clock_Effect",
+   "title": "24 - Clock Effect",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/24%20-%20Clock%20Effect.mp3",
+     "page": "https://televisiontunes.com/24_-_Clock_Effect.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "24_-_Collettes_Arrest",
+   "title": "24 - Collettes Arrest",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/24%20-%20Collettes%20Arrest.mp3",
+     "page": "https://televisiontunes.com/24_-_Collettes_Arrest.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "24_-_CTU_Phone_Ring",
+   "title": "24 - CTU Phone Ring",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/24%20-%20CTU%20Phone%20Ring.mp3",
+     "page": "https://televisiontunes.com/24_-_CTU_Phone_Ring.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "24_-_Ending",
+   "title": "24 - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/24%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/24_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "24_-_Extended_Version",
+   "title": "24 - Extended Version",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/24%20-%20Extended%20Version.mp3",
+     "page": "https://televisiontunes.com/24_-_Extended_Version.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "24_-_Full_Orchestra",
+   "title": "24 - Full Orchestra",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/24%20-%20Full%20Orchestra.mp3",
+     "page": "https://televisiontunes.com/24_-_Full_Orchestra.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "24_-_Jacks_Humanity",
+   "title": "24 - Jacks Humanity",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/24%20-%20Jacks%20Humanity.mp3",
+     "page": "https://televisiontunes.com/24_-_Jacks_Humanity.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "24_-_The_Following_Takes_Place_Between",
+   "title": "24 - The Following Takes Place Between",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/24%20-%20The%20Following%20Takes%20Place%20Between.mp3",
+     "page": "https://televisiontunes.com/24_-_The_Following_Takes_Place_Between.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "24_-_Version_2",
+   "title": "24 - Version 2",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/24%20-%20Version%202.mp3",
+     "page": "https://televisiontunes.com/24_-_Version_2.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "24_7_-_HBO_Boxing",
+   "title": "24/7 - HBO Boxing",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/24%207%20-%20HBO%20Boxing.mp3",
+     "page": "https://televisiontunes.com/24_7_-_HBO_Boxing.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "24_Hour_Quiz_-_Daytime",
+   "title": "24 Hour Quiz - Daytime",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/24%20Hour%20Quiz%20-%20Daytime.mp3",
+     "page": "https://televisiontunes.com/24_Hour_Quiz_-_Daytime.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "25000_Pyramid_(The)",
+   "title": "The $25,000 Pyramid - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%2025000%20Pyramid.mp3",
+     "page": "https://televisiontunes.com/25000_Pyramid_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "25000_Pyramid___Clock_Cue",
+   "title": "The $25,000 Pyramid - Clock Cue",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/25000%20Pyramid%20-%20Clock%20Cue.mp3",
+     "page": "https://televisiontunes.com/25000_Pyramid___Clock_Cue.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "25000_Pyramid___Winners_Circle_Music_Concept",
+   "title": "The $25,000 Pyramid - Winners Circle Music Concept",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/25000%20Pyramid%20-%20Winners%20Circle%20Music%20Concept.mp3",
+     "page": "https://televisiontunes.com/25000_Pyramid___Winners_Circle_Music_Concept.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "2613",
+   "title": "School 2013 - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/2613.mp3",
+     "page": "https://televisiontunes.com/2613.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "26_Men",
+   "title": "26 Men - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/26%20Men.mp3",
+     "page": "https://televisiontunes.com/26_Men.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "26_Men_-_CD_Version",
+   "title": "26 Men - CD Version",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/26%20Men%20-%20CD%20Version.mp3",
+     "page": "https://televisiontunes.com/26_Men_-_CD_Version.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "26_Men_-_Ending",
+   "title": "26 Men - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/26%20Men%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/26_Men_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "28_Days_Later",
+   "title": "28 Days Later - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/28%20Days%20Later.mp3",
+     "page": "https://televisiontunes.com/28_Days_Later.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "2_Broke_Girls",
+   "title": "2 Broke Girls - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/2%20Broke%20Girls.mp3",
+     "page": "https://televisiontunes.com/2_Broke_Girls.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "2_Broke_Girls_-_Full",
+   "title": "2 Broke Girls - Full",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/2%20Broke%20Girls%20-%20Full.mp3",
+     "page": "https://televisiontunes.com/2_Broke_Girls_-_Full.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "2_Broke_Girls__-_Full",
+   "title": "2 Broke Girls - Full",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/2%20Broke%20Girls%20%20-%20Full.mp3",
+     "page": "https://televisiontunes.com/2_Broke_Girls__-_Full.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "2_Minute_Drill",
+   "title": "Hurry-up offense - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/2%20Minute%20Drill.mp3",
+     "page": "https://televisiontunes.com/2_Minute_Drill.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "2_Point_4_Children",
+   "title": "2point4 Children - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/2%20Point%204%20Children.mp3",
+     "page": "https://televisiontunes.com/2_Point_4_Children.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "2_Point_4_Children_-_Intro",
+   "title": "2point4 Children - Opening Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/2%20Point%204%20Children%20-%20Intro.mp3",
+     "page": "https://televisiontunes.com/2_Point_4_Children_-_Intro.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "2_Point_4_Children_-_Titles",
+   "title": "2point4 Children - Opening Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/2%20Point%204%20Children%20-%20Titles.mp3",
+     "page": "https://televisiontunes.com/2_Point_4_Children_-_Titles.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "2_Stupid_Dogs",
+   "title": "2 Stupid Dogs - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/2%20Stupid%20Dogs.mp3",
+     "page": "https://televisiontunes.com/2_Stupid_Dogs.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "2_Stupid_Dogs_-_Ending",
+   "title": "2 Stupid Dogs - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/2%20Stupid%20Dogs%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/2_Stupid_Dogs_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "2_Stupid_Dogs_-_Outro",
+   "title": "2 Stupid Dogs - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/2%20Stupid%20Dogs%20-%20Outro.mp3",
+     "page": "https://televisiontunes.com/2_Stupid_Dogs_-_Outro.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "2DTV_-_Series_3-5",
+   "title": "2DTV - Series 3-5",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/2DTV%20-%20Series%203-5.mp3",
+     "page": "https://televisiontunes.com/2DTV_-_Series_3-5.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "2point4_Children",
+   "title": "2point4 Children - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/2point4%20Children.mp3",
+     "page": "https://televisiontunes.com/2point4_Children.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3-10_to_Yuma_-_Credits",
+   "title": "3 10 to Yuma - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3-10%20to%20Yuma%20-%20Credits.mp3",
+     "page": "https://televisiontunes.com/3-10_to_Yuma_-_Credits.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3-10_to_Yuma_-_Main",
+   "title": "3 10 to Yuma - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3-10%20to%20Yuma%20-%20Main.mp3",
+     "page": "https://televisiontunes.com/3-10_to_Yuma_-_Main.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3-2-1",
+   "title": "3-2-1 - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3-2-1.mp3",
+     "page": "https://televisiontunes.com/3-2-1.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3-2-1_Contact",
+   "title": "3-2-1 Contact - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3-2-1%20Contact.mp3",
+     "page": "https://televisiontunes.com/3-2-1_Contact.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3-2-1_Contact_-_1980",
+   "title": "3-2-1 Contact - 1980",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3-2-1%20Contact%20-%201980.mp3",
+     "page": "https://televisiontunes.com/3-2-1_Contact_-_1980.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3-2-1_Contact_-_1983-1986",
+   "title": "3-2-1 Contact - 1983-1986",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3-2-1%20Contact%20-%201983-1986.mp3",
+     "page": "https://televisiontunes.com/3-2-1_Contact_-_1983-1986.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3-2-1_Contact_-_1983-1986_-_Extended",
+   "title": "3-2-1 Contact - 1983-1986 - Exteneded",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3-2-1%20Contact%20-%201983-1986%20-%20Exteneded.mp3",
+     "page": "https://televisiontunes.com/3-2-1_Contact_-_1983-1986_-_Extended.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3-2-1_Contact_-_1983-1986_-_Exteneded",
+   "title": "3-2-1 Contact - 1983-1986 - Exteneded",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3-2-1%20Contact%20-%201983-1986%20-%20Exteneded.mp3",
+     "page": "https://televisiontunes.com/3-2-1_Contact_-_1983-1986_-_Exteneded.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3-2-1_Contact_-_1987-1988",
+   "title": "3-2-1 Contact - 1987-1988",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3-2-1%20Contact%20-%201987-1988.mp3",
+     "page": "https://televisiontunes.com/3-2-1_Contact_-_1987-1988.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3-2-1_Contact_-_1987_Version",
+   "title": "3-2-1 Contact - 1987 Version",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3-2-1%20Contact%20-%201987%20Version.mp3",
+     "page": "https://televisiontunes.com/3-2-1_Contact_-_1987_Version.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3-2-1_Penguins_and_LarryBoy_Stories",
+   "title": "3 2 1 Penguins and LarryBoy Stories - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3-2-1%20Penguins%20and%20LarryBoy%20Stories.mp3",
+     "page": "https://televisiontunes.com/3-2-1_Penguins_and_LarryBoy_Stories.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "30_Minute_Meals",
+   "title": "30 Minute Meals - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/30%20Minute%20Meals.mp3",
+     "page": "https://televisiontunes.com/30_Minute_Meals.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "30_Rock",
+   "title": "30 Rock - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/30%20Rock.mp3",
+     "page": "https://televisiontunes.com/30_Rock.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "30_Something",
+   "title": "30 Something Grandma - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/30%20Something.mp3",
+     "page": "https://televisiontunes.com/30_Something.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "30_Years_of_An_Audience_with",
+   "title": "30 Years of An Audience with - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/30%20Years%20of%20An%20Audience%20with.mp3",
+     "page": "https://televisiontunes.com/30_Years_of_An_Audience_with.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "321-_Original",
+   "title": "321 Original - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/321-%20Original.mp3",
+     "page": "https://televisiontunes.com/321-_Original.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "321_-_UK",
+   "title": "3-2-1 - UK",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/321%20-%20UK.mp3",
+     "page": "https://televisiontunes.com/321_-_UK.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3_Body_Problem_-_Opening_-_Extended",
+   "title": "3 Body Problem - Opening - Extended",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3_Body_Problem_-_Opening_-_Extended.mp3",
+     "page": "https://televisiontunes.com/3_Body_Problem_-_Opening_-_Extended.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3_Body_Problem_-_Opening_Theme",
+   "title": "3 Body Problem - Opening Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3_Body_Problem_-_Opening_Theme.mp3",
+     "page": "https://televisiontunes.com/3_Body_Problem_-_Opening_Theme.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3_LBS",
+   "title": "3 lbs. - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3%20LBS.mp3",
+     "page": "https://televisiontunes.com/3_LBS.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3_Percent",
+   "title": "3% - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3%20Percent.mp3",
+     "page": "https://televisiontunes.com/3_Percent.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3_South",
+   "title": "3-South - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3%20South.mp3",
+     "page": "https://televisiontunes.com/3_South.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3_Stooges",
+   "title": "The Three Stooges - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3%20Stooges.mp3",
+     "page": "https://televisiontunes.com/3_Stooges.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3_Stooges_-_The_Curly_Shuffle",
+   "title": "The Three Stooges - The Curly Shuffle",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3%20Stooges%20-%20The%20Curly%20Shuffle.mp3",
+     "page": "https://televisiontunes.com/3_Stooges_-_The_Curly_Shuffle.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3rd_and_Bird",
+   "title": "3rd & Bird - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3rd%20and%20Bird.mp3",
+     "page": "https://televisiontunes.com/3rd_and_Bird.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3rd_Rock_From_the_Sun",
+   "title": "3rd Rock from the Sun - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3rd%20Rock%20From%20the%20Sun.mp3",
+     "page": "https://televisiontunes.com/3rd_Rock_From_the_Sun.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3rd_Rock_from_the_Sun_-_1st_Version",
+   "title": "3rd Rock from the Sun - 1st Version",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3rd%20Rock%20from%20the%20Sun%20-%201st%20Version.mp3",
+     "page": "https://televisiontunes.com/3rd_Rock_from_the_Sun_-_1st_Version.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3rd_Rock_from_The_Sun_-_2000",
+   "title": "3rd Rock from the Sun - 2000",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3rd%20Rock%20from%20The%20Sun%20-%202000.mp3",
+     "page": "https://televisiontunes.com/3rd_Rock_from_The_Sun_-_2000.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3rd_Rock_From_the_Sun_-_Christmas",
+   "title": "3rd Rock from the Sun - Christmas",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3rd%20Rock%20From%20the%20Sun%20-%20Christmas.mp3",
+     "page": "https://televisiontunes.com/3rd_Rock_From_the_Sun_-_Christmas.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3rd_Rock_from_the_Sun_-_James_Earl_Jones",
+   "title": "3rd Rock from the Sun - James Earl Jones",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3rd%20Rock%20from%20the%20Sun%20-%20James%20Earl%20Jones.mp3",
+     "page": "https://televisiontunes.com/3rd_Rock_from_the_Sun_-_James_Earl_Jones.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "3rd_Rock_from_the_Sun_-_Jazzier_Version",
+   "title": "3rd Rock from the Sun - Jazzier Version",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/3rd%20Rock%20from%20the%20Sun%20-%20Jazzier%20Version.mp3",
+     "page": "https://televisiontunes.com/3rd_Rock_from_the_Sun_-_Jazzier_Version.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "4-Square",
+   "title": "List of programs broadcast by Treehouse TV - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/4-Square.mp3",
+     "page": "https://televisiontunes.com/4-Square.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "4400_(The)",
+   "title": "The 4400 - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%204400.mp3",
+     "page": "https://televisiontunes.com/4400_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "4400_-_3rd_Season_(The)",
+   "title": "The 4400 - 3rd Season",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%204400%20-%203rd%20Season.mp3",
+     "page": "https://televisiontunes.com/4400_-_3rd_Season_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "4400_-_Full_(The)",
+   "title": "The 4400 - Full",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%204400%20-%20Full.mp3",
+     "page": "https://televisiontunes.com/4400_-_Full_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "4400_-_John_Van_Tongeren_(The)",
+   "title": "The 4400 - John Van Tongeren",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%204400%20-%20John%20Van%20Tongeren.mp3",
+     "page": "https://televisiontunes.com/4400_-_John_Van_Tongeren_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "48_Hours",
+   "title": "Travel Man: 48 Hours in... - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/48%20Hours.mp3",
+     "page": "https://televisiontunes.com/48_Hours.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "48_Hours_-_2014",
+   "title": "Travel Man: 48 Hours in... - 2014",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/48%20Hours%20-%202014.mp3",
+     "page": "https://televisiontunes.com/48_Hours_-_2014.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "48_Hours_Mysteries",
+   "title": "48 Hours Mysteries - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/48%20Hours%20Mysteries.mp3",
+     "page": "https://televisiontunes.com/48_Hours_Mysteries.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "48_Hours_Mysteries_-_Full",
+   "title": "48 Hours Mysteries - Full",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/48%20Hours%20Mysteries%20-%20Full.mp3",
+     "page": "https://televisiontunes.com/48_Hours_Mysteries_-_Full.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "50-50",
+   "title": "50/50 - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/50-50.mp3",
+     "page": "https://televisiontunes.com/50-50.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "50-50_-_Africa_-_Old",
+   "title": "50/50 - Africa - Old",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/50-50%20-%20Africa%20-%20Old.mp3",
+     "page": "https://televisiontunes.com/50-50_-_Africa_-_Old.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "50-50_-_Human_Nature_-_Africa_-_2010",
+   "title": "50/50 - Human Nature - Africa - 2010",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/50-50%20-%20Human%20Nature%20-%20Africa%20-%202010.mp3",
+     "page": "https://televisiontunes.com/50-50_-_Human_Nature_-_Africa_-_2010.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "50-50_-_Stinger",
+   "title": "50/50 - Stinger",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/50-50%20-%20Stinger.mp3",
+     "page": "https://televisiontunes.com/50-50_-_Stinger.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "500_Bus_Stops",
+   "title": "500 Bus Stops - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/500%20Bus%20Stops.mp3",
+     "page": "https://televisiontunes.com/500_Bus_Stops.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "50_50___CBBC",
+   "title": "50/50 - CBBC",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/50-50%20-%20CBBC.mp3",
+     "page": "https://televisiontunes.com/50_50___CBBC.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "50_Grand_Slam",
+   "title": "50 Grand Slam - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/50%20Grand%20Slam.mp3",
+     "page": "https://televisiontunes.com/50_Grand_Slam.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "50_Most_Outrageous_TV_Moments",
+   "title": "50 Most Outrageous TV Moments - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/50%20Most%20Outrageous%20TV%20Moments.mp3",
+     "page": "https://televisiontunes.com/50_Most_Outrageous_TV_Moments.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "55_Degrees_North",
+   "title": "55 Degrees North - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/55%20Degrees%20North.mp3",
+     "page": "https://televisiontunes.com/55_Degrees_North.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "5_Derniere_Minutes",
+   "title": "5 Derniere Minutes - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/5%20Derniere%20Minutes.mp3",
+     "page": "https://televisiontunes.com/5_Derniere_Minutes.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "5_O_Clock_Show_(The)",
+   "title": "The 5 O Clock Show - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%205%20O%20Clock%20Show.mp3",
+     "page": "https://televisiontunes.com/5_O_Clock_Show_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "5th_Wheel_-_Ending",
+   "title": "5th Wheel - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/5th%20Wheel%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/5th_Wheel_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "60_Minutes_(with_Narration)",
+   "title": "60 Minutes - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/60%20Minutes%20(with%20Narration).mp3",
+     "page": "https://televisiontunes.com/60_Minutes_(with_Narration).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "60_Minutes_-_With_Voice_Intro",
+   "title": "60 Minutes - With Voice Opening",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/60%20Minutes%20-%20With%20Voice%20Intro.mp3",
+     "page": "https://televisiontunes.com/60_Minutes_-_With_Voice_Intro.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "64000_Question_-_Tony_Travis_(The)",
+   "title": "The $64,000 Question - Tony Travis",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%2064000%20Question%20-%20Tony%20Travis.mp3",
+     "page": "https://televisiontunes.com/64000_Question_-_Tony_Travis_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "64_Zoo_Lane",
+   "title": "64 Zoo Lane - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/64%20Zoo%20Lane.mp3",
+     "page": "https://televisiontunes.com/64_Zoo_Lane.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "64_Zoo_Lane_-_Ending",
+   "title": "64 Zoo Lane - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/64%20Zoo%20Lane%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/64_Zoo_Lane_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "666_Park_Avenue",
+   "title": "666 Park Avenue - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/666%20Park%20Avenue.mp3",
+     "page": "https://televisiontunes.com/666_Park_Avenue.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "666_Park_Avenue_-_Season_Premiere",
+   "title": "666 Park Avenue - Season Premiere",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/666%20Park%20Avenue%20-%20Season%20Premiere.mp3",
+     "page": "https://televisiontunes.com/666_Park_Avenue_-_Season_Premiere.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "6teen",
+   "title": "6Teen - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/6teen.mp3",
+     "page": "https://televisiontunes.com/6teen.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "6teen_-_6teen",
+   "title": "6Teen - 6teen",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/6teen%20-%206teen.mp3",
+     "page": "https://televisiontunes.com/6teen_-_6teen.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "6teen_-_Ending",
+   "title": "6Teen - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/6teen%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/6teen_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "6teen_-_Get_Ready",
+   "title": "6Teen - Get Ready",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/6teen%20-%20Get%20Ready.mp3",
+     "page": "https://televisiontunes.com/6teen_-_Get_Ready.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "6teen_-_Impulse",
+   "title": "6Teen - Impulse",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/6teen%20-%20Impulse.mp3",
+     "page": "https://televisiontunes.com/6teen_-_Impulse.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "6teen_-_Instrumental",
+   "title": "6Teen - Instrumental",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/6teen%20-%20Instrumental.mp3",
+     "page": "https://televisiontunes.com/6teen_-_Instrumental.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "6teen_-_Karaoke",
+   "title": "6Teen - Karaoke",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/6teen%20-%20Karaoke.mp3",
+     "page": "https://televisiontunes.com/6teen_-_Karaoke.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "6teen_-_Mastered_-_English",
+   "title": "6Teen - Mastered - English",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/6teen%20-%20Mastered%20-%20English.mp3",
+     "page": "https://televisiontunes.com/6teen_-_Mastered_-_English.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "6teen_-_Mastered_-_French",
+   "title": "6Teen - Mastered - French",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/6teen%20-%20Mastered%20-%20French.mp3",
+     "page": "https://televisiontunes.com/6teen_-_Mastered_-_French.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "6teen_-_My_Everything",
+   "title": "6Teen - My Everything",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/6teen%20-%20My%20Everything.mp3",
+     "page": "https://televisiontunes.com/6teen_-_My_Everything.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "6teen_-_My_Friends",
+   "title": "6Teen - My Friends",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/6teen%20-%20My%20Friends.mp3",
+     "page": "https://televisiontunes.com/6teen_-_My_Friends.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "6teen_-_My_Friends_-_Rock",
+   "title": "6Teen - My Friends - Rock",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/6teen%20-%20My%20Friends%20-%20Rock.mp3",
+     "page": "https://televisiontunes.com/6teen_-_My_Friends_-_Rock.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "6teen_-_The_Interview",
+   "title": "6Teen - The Interview",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/6teen%20-%20The%20Interview.mp3",
+     "page": "https://televisiontunes.com/6teen_-_The_Interview.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "6th_Sense_(The)",
+   "title": "The 6th Sense - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%206th%20Sense.mp3",
+     "page": "https://televisiontunes.com/6th_Sense_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "77_Sunset_Strip",
+   "title": "77 Sunset Strip - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/77%20Sunset%20Strip.mp3",
+     "page": "https://televisiontunes.com/77_Sunset_Strip.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "77_Sunset_Strip_-_5th_Season",
+   "title": "77 Sunset Strip - 5th Season",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/77%20Sunset%20Strip%20-%205th%20Season.mp3",
+     "page": "https://televisiontunes.com/77_Sunset_Strip_-_5th_Season.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "77_Sunset_Strip_-_Another_Version",
+   "title": "77 Sunset Strip - Another Version",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/77%20Sunset%20Strip%20-%20Another%20Version.mp3",
+     "page": "https://televisiontunes.com/77_Sunset_Strip_-_Another_Version.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "77_Sunset_Strip_-_Closing",
+   "title": "77 Sunset Strip - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/77%20Sunset%20Strip%20-%20Closing.mp3",
+     "page": "https://televisiontunes.com/77_Sunset_Strip_-_Closing.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "77_Sunset_Strip_-_Closing_-_Version_2",
+   "title": "77 Sunset Strip - Closing - Version 2",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/77%20Sunset%20Strip%20-%20Closing%20-%20Version%202.mp3",
+     "page": "https://televisiontunes.com/77_Sunset_Strip_-_Closing_-_Version_2.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "77_Sunset_Strip_-_Intro",
+   "title": "77 Sunset Strip - Opening Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/77%20Sunset%20Strip%20-%20Intro.mp3",
+     "page": "https://televisiontunes.com/77_Sunset_Strip_-_Intro.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "77_Sunset_Strip_-_Jack_Halloran",
+   "title": "77 Sunset Strip - Jack Halloran",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/77%20Sunset%20Strip%20-%20Jack%20Halloran.mp3",
+     "page": "https://televisiontunes.com/77_Sunset_Strip_-_Jack_Halloran.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "77_Sunset_Strip_-_Short",
+   "title": "77 Sunset Strip - Short",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/77%20Sunset%20Strip%20-%20Short.mp3",
+     "page": "https://televisiontunes.com/77_Sunset_Strip_-_Short.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "77_Sunset_Strip_-_Theme",
+   "title": "77 Sunset Strip - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/77%20Sunset%20Strip%20-%20Theme.mp3",
+     "page": "https://televisiontunes.com/77_Sunset_Strip_-_Theme.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "77_Sunset_Strip___Season_6___Rare",
+   "title": "77 Sunset Strip - Season 6 - Rare",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/77%20Sunset%20Strip%20-%20Season%206%20-%20Rare.mp3",
+     "page": "https://televisiontunes.com/77_Sunset_Strip___Season_6___Rare.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "77th_Annual_Acadamy_Awards_-_Essential_Guide",
+   "title": "77th Annual Acadamy Awards - Essential Guide",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/77th%20Annual%20Acadamy%20Awards%20-%20Essential%20Guide.mp3",
+     "page": "https://televisiontunes.com/77th_Annual_Acadamy_Awards_-_Essential_Guide.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "77th_Bengal_Lancers",
+   "title": "Tales of the 77th Bengal Lancers - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/77th%20Bengal%20Lancers.mp3",
+     "page": "https://televisiontunes.com/77th_Bengal_Lancers.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "7_News_-_1970s",
+   "title": "News at 7 - 1970s",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/7%20News%20-%201970s.mp3",
+     "page": "https://televisiontunes.com/7_News_-_1970s.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "7_News_-_1983",
+   "title": "News at 7 - 1983",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/7%20News%20-%201983.mp3",
+     "page": "https://televisiontunes.com/7_News_-_1983.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "7D_(The)",
+   "title": "The 7D - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%207D.mp3",
+     "page": "https://televisiontunes.com/7D_(The).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "7de_Laan_-_Afrikaans",
+   "title": "7de Laan - Afrikaans",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/7de%20Laan%20-%20Afrikaans.mp3",
+     "page": "https://televisiontunes.com/7de_Laan_-_Afrikaans.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "7th_Heaven",
+   "title": "7th Heaven - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/7th%20Heaven.mp3",
+     "page": "https://televisiontunes.com/7th_Heaven.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "7th_Heaven_(Closing)",
+   "title": "7th Heaven - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/7th%20Heaven%20(Closing).mp3",
+     "page": "https://televisiontunes.com/7th_Heaven_(Closing).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "7th_Heaven_-_100th_Episode_Vocal",
+   "title": "7th Heaven - 100th Episode Vocal",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/7th%20Heaven%20-%20100th%20Episode%20Vocal.mp3",
+     "page": "https://televisiontunes.com/7th_Heaven_-_100th_Episode_Vocal.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "7th_Heaven_-_Ending",
+   "title": "7th Heaven - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/7th%20Heaven%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/7th_Heaven_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "80s_Show_(That)",
+   "title": "That '80s Show - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/That%2080s%20Show.mp3",
+     "page": "https://televisiontunes.com/80s_Show_(That).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "87th_Precinct",
+   "title": "87th Precinct - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/87th%20Precinct.mp3",
+     "page": "https://televisiontunes.com/87th_Precinct.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "87th_Precinct_-_Ending",
+   "title": "87th Precinct - Ending Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/87th%20Precinct%20-%20Ending.mp3",
+     "page": "https://televisiontunes.com/87th_Precinct_-_Ending.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "8_Crazy_Nights_-_Daveys_Song",
+   "title": "Eight Crazy Nights - Daveys Song",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/8%20Crazy%20Nights%20-%20Daveys%20Song.mp3",
+     "page": "https://televisiontunes.com/8_Crazy_Nights_-_Daveys_Song.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "8_Crazy_Nights_-_Let_it_out_Davey",
+   "title": "Eight Crazy Nights - Let it out Davey",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/8%20Crazy%20Nights%20-%20Let%20it%20out%20Davey.mp3",
+     "page": "https://televisiontunes.com/8_Crazy_Nights_-_Let_it_out_Davey.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "8_Crazy_Nights_-_Long_Ago",
+   "title": "Eight Crazy Nights - Long Ago",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/8%20Crazy%20Nights%20-%20Long%20Ago.mp3",
+     "page": "https://televisiontunes.com/8_Crazy_Nights_-_Long_Ago.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "8_Crazy_Nights_-_Patch_Song",
+   "title": "Eight Crazy Nights - Patch Song",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/8%20Crazy%20Nights%20-%20Patch%20Song.mp3",
+     "page": "https://televisiontunes.com/8_Crazy_Nights_-_Patch_Song.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "8_Crazy_Nights_-_Technical_Foul",
+   "title": "Eight Crazy Nights - Technical Foul",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/8%20Crazy%20Nights%20-%20Technical%20Foul.mp3",
+     "page": "https://televisiontunes.com/8_Crazy_Nights_-_Technical_Foul.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "8_out_of_10_Cats",
+   "title": "8 Out of 10 Cats - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/8%20out%20of%2010%20Cats.mp3",
+     "page": "https://televisiontunes.com/8_out_of_10_Cats.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "8_Simple_Rules_for_Dating_my_Teenage_Daughter",
+   "title": "8 Simple Rules - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/8%20Simple%20Rules%20for%20Dating%20my%20Teenage%20Daughter.mp3",
+     "page": "https://televisiontunes.com/8_Simple_Rules_for_Dating_my_Teenage_Daughter.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "8th_and_Ocean",
+   "title": "8th & Ocean - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/8th%20and%20Ocean.mp3",
+     "page": "https://televisiontunes.com/8th_and_Ocean.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "8th_Man",
+   "title": "8 Man - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/8th%20Man.mp3",
+     "page": "https://televisiontunes.com/8th_Man.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "9-1-1_-_Opening_-_Extended",
+   "title": "9-1-1 - Opening - Extended",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/9-1-1_-_Opening_-_Extended.mp3",
+     "page": "https://televisiontunes.com/9-1-1_-_Opening_-_Extended.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "9-1-1_-_Opening_Theme",
+   "title": "9-1-1 - Opening Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/9-1-1_-_Opening_Theme.mp3",
+     "page": "https://televisiontunes.com/9-1-1_-_Opening_Theme.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "90210_(New)",
+   "title": "90210 - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/90210%20(New).mp3",
+     "page": "https://televisiontunes.com/90210_(New).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "90210_(New)_-_Full",
+   "title": "90210 - Full",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/90210%20(New)%20-%20Full.mp3",
+     "page": "https://televisiontunes.com/90210_(New)_-_Full.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "90210_-_Remix_-_THAT_NOISE",
+   "title": "90210 - Remix - THAT NOISE",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/90210%20-%20Remix%20-%20THAT%20NOISE.mp3",
+     "page": "https://televisiontunes.com/90210_-_Remix_-_THAT_NOISE.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "90210_-_Season_2_-_New",
+   "title": "90210 - Season 2 - New",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/90210%20-%20Season%202%20-%20New.mp3",
+     "page": "https://televisiontunes.com/90210_-_Season_2_-_New.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "90210___New",
+   "title": "90210 - New",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/90210%20-%20New.mp3",
+     "page": "https://televisiontunes.com/90210___New.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "911_-_The_Bronx",
+   "title": "9-1-1 - The Bronx",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/911%20-%20The%20Bronx.mp3",
+     "page": "https://televisiontunes.com/911_-_The_Bronx.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "999",
+   "title": "999 - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/999.mp3",
+     "page": "https://televisiontunes.com/999.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "999_(Extended_Mix)",
+   "title": "999 - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/999%20(Extended%20Mix).mp3",
+     "page": "https://televisiontunes.com/999_(Extended_Mix).html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "9_to_5",
+   "title": "9 to 5 - Main Theme",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/9%20to%205.mp3",
+     "page": "https://televisiontunes.com/9_to_5.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "9_to_5_-_1982_-_Opening",
+   "title": "9 to 5 - 1982 - Opening",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/9%20to%205%20-%201982%20-%20Opening.mp3",
+     "page": "https://televisiontunes.com/9_to_5_-_1982_-_Opening.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "slug": "_(The)Sooty_Show_-_Sooty_and_Sweep",
+   "title": "The Sooty Show - Sooty and Sweep",
+   "year": null,
+   "ids": {},
+   "sources": [
+    {
+     "provider": "televisiontunes",
+     "format": "mp3",
+     "url": "https://televisiontunes.com/uploads/audio/The%20Sooty%20Show%20-%20Sooty%20and%20Sweep.mp3",
+     "page": "https://televisiontunes.com/_(The)Sooty_Show_-_Sooty_and_Sweep.html",
+     "verified_at": "2026-12-27"
+    }
+   ]
+  }
+ ]
+}
