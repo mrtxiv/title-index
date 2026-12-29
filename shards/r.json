@@ -51,7 +51,12 @@
    "slug": "Rab_C_Nesbitt",
    "title": "Rab C Nesbitt - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0129709",
+    "tmdb": 6306,
+    "tvdb": 70706,
+    "wikidata": "Q7278455"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -66,7 +71,12 @@
    "slug": "Rab_C_Nesbitt_-_Closing",
    "title": "Rab C Nesbitt - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0129709",
+    "tmdb": 6306,
+    "tvdb": 70706,
+    "wikidata": "Q7278455"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -81,7 +91,12 @@
    "slug": "Rabbids_Invasion",
    "title": "Rabbids Invasion - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3105674",
+    "tmdb": 62201,
+    "tvdb": 271708,
+    "wikidata": "Q14143711"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -96,7 +111,12 @@
    "slug": "Rabbit_Fall_-_German",
    "title": "Rabbit Fall - German",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1119479",
+    "tmdb": 34523,
+    "tvdb": 81202,
+    "wikidata": "Q7278582"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -111,7 +131,12 @@
    "slug": "Rabbit_Fall_-_Season_1",
    "title": "Rabbit Fall - Season 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1119479",
+    "tmdb": 34523,
+    "tvdb": 81202,
+    "wikidata": "Q7278582"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -126,7 +151,12 @@
    "slug": "Rabbit_Fall_-_Season_2",
    "title": "Rabbit Fall - Season 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1119479",
+    "tmdb": 34523,
+    "tvdb": 81202,
+    "wikidata": "Q7278582"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -141,7 +171,12 @@
    "slug": "Raccoons_(The)",
    "title": "The Raccoons - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0131183",
+    "tmdb": 4803,
+    "tvdb": 78138,
+    "wikidata": "Q1215613"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -156,7 +191,12 @@
    "slug": "Raccoons_-_Aint_No_Planes_(The)",
    "title": "The Raccoons - Aint No Planes",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0131183",
+    "tmdb": 4803,
+    "tvdb": 78138,
+    "wikidata": "Q1215613"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -171,7 +211,12 @@
    "slug": "Raccoons_-_All_Life_long_(The)",
    "title": "The Raccoons - All Life long",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0131183",
+    "tmdb": 4803,
+    "tvdb": 78138,
+    "wikidata": "Q1215613"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -186,7 +231,12 @@
    "slug": "Raccoons_-_Dont_Fear_the_Fire_(The)",
    "title": "The Raccoons - Dont Fear the Fire",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0131183",
+    "tmdb": 4803,
+    "tvdb": 78138,
+    "wikidata": "Q1215613"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -201,7 +251,12 @@
    "slug": "Raccoons_-_Ending_(The)",
    "title": "The Raccoons - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0131183",
+    "tmdb": 4803,
+    "tvdb": 78138,
+    "wikidata": "Q1215613"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -216,7 +271,12 @@
    "slug": "Raccoons_-_Ending_-_Run_With_Us_(The)",
    "title": "The Raccoons - Ending - Run With Us",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0131183",
+    "tmdb": 4803,
+    "tvdb": 78138,
+    "wikidata": "Q1215613"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -231,7 +291,12 @@
    "slug": "Raccoons_-_Here_I_Go_Again_(The)",
    "title": "The Raccoons - Here I Go Again",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0131183",
+    "tmdb": 4803,
+    "tvdb": 78138,
+    "wikidata": "Q1215613"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -246,7 +311,12 @@
    "slug": "Raccoons_-_Hold_Back_Tomorrow_(The)",
    "title": "The Raccoons - Hold Back Tomorrow",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0131183",
+    "tmdb": 4803,
+    "tvdb": 78138,
+    "wikidata": "Q1215613"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -261,7 +331,12 @@
    "slug": "Raccoons_-_New_World_(The)",
    "title": "The Raccoons - New World",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0131183",
+    "tmdb": 4803,
+    "tvdb": 78138,
+    "wikidata": "Q1215613"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -276,7 +351,12 @@
    "slug": "Raccoons_-_Run_With_Us_(The)",
    "title": "The Raccoons - Run With Us",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0131183",
+    "tmdb": 4803,
+    "tvdb": 78138,
+    "wikidata": "Q1215613"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -291,7 +371,12 @@
    "slug": "Raccoons_-_Stop_the_Clock_(The)",
    "title": "The Raccoons - Stop the Clock",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0131183",
+    "tmdb": 4803,
+    "tvdb": 78138,
+    "wikidata": "Q1215613"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -351,7 +436,12 @@
    "slug": "Racket_Squad_-_1950-1953",
    "title": "Racket Squad - 1950-1953",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0042139",
+    "tmdb": 14722,
+    "tvdb": 72440,
+    "wikidata": "Q7279787"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -426,7 +516,12 @@
    "slug": "Radio_Free_Roscoe",
    "title": "Radio Free Roscoe - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0377248",
+    "tmdb": 3708,
+    "tvdb": 72893,
+    "wikidata": "Q2701508"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -456,7 +551,11 @@
    "slug": "Radio_Roo_-_Ending",
    "title": "Radio 2's Piano Room - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0292836",
+    "tmdb": 14296,
+    "wikidata": "Q7281011"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -471,7 +570,11 @@
    "slug": "Rafferty",
    "title": "Rafferty - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0075562",
+    "tmdb": 29748,
+    "wikidata": "Q3922578"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -486,7 +589,12 @@
    "slug": "Raffles",
    "title": "Waffles + Mochi - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0075563",
+    "tmdb": 7678,
+    "tvdb": 70873,
+    "wikidata": "Q3929290"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -501,7 +609,11 @@
    "slug": "Rag_Trade",
    "title": "The Rag Trade - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0121013",
+    "tvdb": 143951,
+    "wikidata": "Q7759257"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -561,7 +673,11 @@
    "slug": "Raggs",
    "title": "Melvyn Bragg's Travels in Written Britain - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0796584",
+    "tvdb": 232341,
+    "wikidata": "Q7282922"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -576,7 +692,11 @@
    "slug": "Raggs_-_Hoedown",
    "title": "Melvyn Bragg's Travels in Written Britain - Hoedown",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0796584",
+    "tvdb": 232341,
+    "wikidata": "Q7282922"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -591,7 +711,12 @@
    "slug": "Raggy_Dolls",
    "title": "The Raggy Dolls - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0188357",
+    "tmdb": 14574,
+    "tvdb": 83699,
+    "wikidata": "Q259342"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -606,7 +731,12 @@
    "slug": "Rags_to_Riches_-_1987",
    "title": "Rags to Riches - 1987",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0092434",
+    "tmdb": 3821,
+    "tvdb": 73205,
+    "wikidata": "Q1412649"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -621,7 +751,12 @@
    "slug": "Rags_to_Riches_-_1988",
    "title": "Rags to Riches - 1988",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0092434",
+    "tmdb": 3821,
+    "tvdb": 73205,
+    "wikidata": "Q1412649"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -636,7 +771,12 @@
    "slug": "Rags_to_Riches_-_Ending",
    "title": "Rags to Riches - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0092434",
+    "tmdb": 3821,
+    "tvdb": 73205,
+    "wikidata": "Q1412649"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -651,7 +791,12 @@
    "slug": "Rags_to_Riches_-_Ending_-_Pilot",
    "title": "Rags to Riches - Ending - Pilot",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0092434",
+    "tmdb": 3821,
+    "tvdb": 73205,
+    "wikidata": "Q1412649"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -666,7 +811,12 @@
    "slug": "Rags_to_Riches__-_Instrumental",
    "title": "Rags to Riches - Instrumental",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0092434",
+    "tmdb": 3821,
+    "tvdb": 73205,
+    "wikidata": "Q1412649"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -681,7 +831,12 @@
    "slug": "Ragtime",
    "title": "Coyote Ragtime Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0822643",
+    "tmdb": 5289,
+    "tvdb": 383001,
+    "wikidata": "Q7283246"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -741,7 +896,12 @@
    "slug": "Rainbow",
    "title": "Rainbow - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0275148",
+    "tmdb": 12500,
+    "tvdb": 72834,
+    "wikidata": "Q7284563"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -756,7 +916,12 @@
    "slug": "Rainbow_-_Extended_Version",
    "title": "Rainbow - Extended Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0275148",
+    "tmdb": 12500,
+    "tvdb": 72834,
+    "wikidata": "Q7284563"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -771,7 +936,12 @@
    "slug": "Rainbow_-_TV_Version",
    "title": "Rainbow - TV Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0275148",
+    "tmdb": 12500,
+    "tvdb": 72834,
+    "wikidata": "Q7284563"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1011,7 +1181,12 @@
    "slug": "Raines",
    "title": "Raines - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0802148",
+    "tmdb": 4554,
+    "tvdb": 79869,
+    "wikidata": "Q753466"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1041,7 +1216,12 @@
    "slug": "Raising_Hope",
    "title": "Raising Hope - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1615919",
+    "tmdb": 32815,
+    "tvdb": 164021,
+    "wikidata": "Q34669"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1056,7 +1236,12 @@
    "slug": "Raising_Hope_-_Deli_Song",
    "title": "Raising Hope - Deli Song",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1615919",
+    "tmdb": 32815,
+    "tvdb": 164021,
+    "wikidata": "Q34669"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1071,7 +1256,12 @@
    "slug": "Raising_Hope_-_Rock_The_Torah",
    "title": "Raising Hope - Rock The Torah",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1615919",
+    "tmdb": 32815,
+    "tvdb": 164021,
+    "wikidata": "Q34669"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1086,7 +1276,12 @@
    "slug": "Raising_Hope_-_Season_1",
    "title": "Raising Hope - Season 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1615919",
+    "tmdb": 32815,
+    "tvdb": 164021,
+    "wikidata": "Q34669"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1101,7 +1296,12 @@
    "slug": "Raising_Hope_-_Silly_Shiksa",
    "title": "Raising Hope - Silly Shiksa",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1615919",
+    "tmdb": 32815,
+    "tvdb": 164021,
+    "wikidata": "Q34669"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1116,7 +1316,12 @@
    "slug": "Raising_Miranda",
    "title": "Raising Miranda - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094532",
+    "tmdb": 11622,
+    "tvdb": 73775,
+    "wikidata": "Q7285153"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1236,7 +1441,12 @@
    "slug": "Ramar_of_the_Jungle",
    "title": "Ramar of the Jungle - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0044289",
+    "tmdb": 13403,
+    "tvdb": 77241,
+    "wikidata": "Q7289037"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1251,7 +1461,12 @@
    "slug": "Ramar_of_the_Jungle_-_Ending",
    "title": "Ramar of the Jungle - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0044289",
+    "tmdb": 13403,
+    "tvdb": 77241,
+    "wikidata": "Q7289037"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1311,7 +1526,12 @@
    "slug": "Ramy_-_Opening_-_Extended",
    "title": "Ramy - Opening - Extended",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt7649694",
+    "tmdb": 87382,
+    "tvdb": 359257,
+    "wikidata": "Q55631164"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1326,7 +1546,12 @@
    "slug": "Ramy_-_Opening_Theme",
    "title": "Ramy - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt7649694",
+    "tmdb": 87382,
+    "tvdb": 359257,
+    "wikidata": "Q55631164"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1341,7 +1566,12 @@
    "slug": "Randall_and_Hopkirk",
    "title": "Randall & Hopkirk (Deceased) - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0063946",
+    "tmdb": 892,
+    "tvdb": 71555,
+    "wikidata": "Q1860596"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1356,7 +1586,12 @@
    "slug": "Randall_and_Hopkirk_-_Deceased_-_2000_Remake_-_Short",
    "title": "Randall & Hopkirk (Deceased) - Deceased - 2000 Remake - Short",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0167701",
+    "tmdb": 3924,
+    "tvdb": 77861,
+    "wikidata": "Q3930017"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1371,7 +1606,12 @@
    "slug": "Randall_and_Hopkirk_-_Full",
    "title": "Randall & Hopkirk (Deceased) - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0063946",
+    "tmdb": 892,
+    "tvdb": 71555,
+    "wikidata": "Q1860596"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1401,7 +1641,12 @@
    "slug": "Randall_and_Hopkirk_Deceased_-_2000",
    "title": "Randall & Hopkirk (Deceased) - 2000",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0167701",
+    "tmdb": 3924,
+    "tvdb": 77861,
+    "wikidata": "Q3930017"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1431,7 +1676,12 @@
    "slug": "Randy_Cunningham___9th_Grade_Ninja",
    "title": "Randy Cunningham: 9th Grade Ninja - 9th Grade Ninja",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2341339",
+    "tmdb": 46698,
+    "tvdb": 262736,
+    "wikidata": "Q5306013"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1446,7 +1696,12 @@
    "slug": "Range_Rider_-_Ending",
    "title": "The Range Rider - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0043223",
+    "tmdb": 9231,
+    "tvdb": 77463,
+    "wikidata": "Q285775"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1461,7 +1716,12 @@
    "slug": "Range_Rider_-_Intro",
    "title": "The Range Rider - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0043223",
+    "tmdb": 9231,
+    "tvdb": 77463,
+    "wikidata": "Q285775"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1476,7 +1736,12 @@
    "slug": "Range_Rider_-_Opening_Monlog",
    "title": "The Range Rider - Opening Monlog",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0043223",
+    "tmdb": 9231,
+    "tvdb": 77463,
+    "wikidata": "Q285775"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1491,7 +1756,10 @@
    "slug": "Rango",
    "title": "Rango - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0061288",
+    "wikidata": "Q3930079"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1506,7 +1774,10 @@
    "slug": "Rango_-_Ending",
    "title": "Rango - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0061288",
+    "wikidata": "Q3930079"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1521,7 +1792,10 @@
    "slug": "Rango_-_Opening_Transition",
    "title": "Rango - Opening Transition",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0061288",
+    "wikidata": "Q3930079"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1596,7 +1870,12 @@
    "slug": "Rastamouse",
    "title": "Rastamouse - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1770211",
+    "tmdb": 35258,
+    "tvdb": 227781,
+    "wikidata": "Q9304204"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1656,7 +1935,11 @@
    "slug": "Rat_Catchers_(The)",
    "title": "The Rat Catchers - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0148662",
+    "tmdb": 21318,
+    "wikidata": "Q7759463"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1671,7 +1954,12 @@
    "slug": "Rat_Patrol_(The)",
    "title": "The Rat Patrol - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0060018",
+    "tmdb": 13908,
+    "tvdb": 76959,
+    "wikidata": "Q2056783"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1686,7 +1974,12 @@
    "slug": "Rat_Patrol_-_Ending_(The)",
    "title": "The Rat Patrol - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0060018",
+    "tmdb": 13908,
+    "tvdb": 76959,
+    "wikidata": "Q2056783"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1701,7 +1994,12 @@
    "slug": "Ratched_-_Opening_-_Extended",
    "title": "Ratched - Opening - Extended",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt7423538",
+    "tmdb": 81354,
+    "tvdb": 364870,
+    "wikidata": "Q47484650"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1716,7 +2014,12 @@
    "slug": "Ratched_-_Opening_Theme",
    "title": "Ratched - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt7423538",
+    "tmdb": 81354,
+    "tvdb": 364870,
+    "wikidata": "Q47484650"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1731,7 +2034,12 @@
    "slug": "Rated_A_for_Awesome",
    "title": "Rated A for Awesome - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2225421",
+    "tmdb": 39948,
+    "tvdb": 250470,
+    "wikidata": "Q2915898"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1746,7 +2054,12 @@
    "slug": "Ratties_(The)",
    "title": "The Ratties - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0421439",
+    "tmdb": 32147,
+    "tvdb": 327239,
+    "wikidata": "Q7759483"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1761,7 +2074,12 @@
    "slug": "Ratties_-_Ending_(The)",
    "title": "The Ratties - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0421439",
+    "tmdb": 32147,
+    "tvdb": 327239,
+    "wikidata": "Q7759483"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1776,7 +2094,12 @@
    "slug": "Rave_Master_-_Butterfly_Kiss",
    "title": "Rave Master - Butterfly Kiss",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0414763",
+    "tmdb": 37473,
+    "tvdb": 72973,
+    "wikidata": "Q64212353"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1791,7 +2114,12 @@
    "slug": "Rave_Master_-_Full_-_Rave-olution",
    "title": "Rave Master - Full - Rave-olution",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0414763",
+    "tmdb": 37473,
+    "tvdb": 72973,
+    "wikidata": "Q64212353"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1806,7 +2134,12 @@
    "slug": "Rave_Master_-_Rave-olution",
    "title": "Rave Master - Rave-olution",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0414763",
+    "tmdb": 37473,
+    "tvdb": 72973,
+    "wikidata": "Q64212353"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1896,7 +2229,12 @@
    "slug": "Rawhide",
    "title": "Rawhide - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0052504",
+    "tmdb": 10952,
+    "tvdb": 70635,
+    "wikidata": "Q1247542"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1911,7 +2249,12 @@
    "slug": "Rawhide_-_Ending",
    "title": "Rawhide - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0052504",
+    "tmdb": 10952,
+    "tvdb": 70635,
+    "wikidata": "Q1247542"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1926,7 +2269,12 @@
    "slug": "Rawhide_-_Ending_-_Eric_Fleming",
    "title": "Rawhide - Ending - Eric Fleming",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0052504",
+    "tmdb": 10952,
+    "tvdb": 70635,
+    "wikidata": "Q1247542"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1941,7 +2289,12 @@
    "slug": "Rawhide_-_Frankie_Laine",
    "title": "Rawhide - Frankie Laine",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0052504",
+    "tmdb": 10952,
+    "tvdb": 70635,
+    "wikidata": "Q1247542"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1956,7 +2309,12 @@
    "slug": "Rawhide_-_GI_Version",
    "title": "Rawhide - GI Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0052504",
+    "tmdb": 10952,
+    "tvdb": 70635,
+    "wikidata": "Q1247542"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1971,7 +2329,12 @@
    "slug": "Rawhide_-_LP_Version",
    "title": "Rawhide - LP Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0052504",
+    "tmdb": 10952,
+    "tvdb": 70635,
+    "wikidata": "Q1247542"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1986,7 +2349,12 @@
    "slug": "Rawhide_-_LP_Version_2",
    "title": "Rawhide - LP Version 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0052504",
+    "tmdb": 10952,
+    "tvdb": 70635,
+    "wikidata": "Q1247542"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2001,7 +2369,12 @@
    "slug": "Rawhide_-_Superb_Quality",
    "title": "Rawhide - Superb Quality",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0052504",
+    "tmdb": 10952,
+    "tvdb": 70635,
+    "wikidata": "Q1247542"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2031,7 +2404,11 @@
    "slug": "Razzamatazz",
    "title": "Razzamatazz - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0497864",
+    "tmdb": 14584,
+    "wikidata": "Q7299683"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2076,7 +2453,12 @@
    "slug": "Reaching_for_the_Skies_-_Ending",
    "title": "Reaching for the Skies - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0243083",
+    "tmdb": 16874,
+    "tvdb": 250680,
+    "wikidata": "Q4443857"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2091,7 +2473,12 @@
    "slug": "Read_All_About_It",
    "title": "Read All About It! - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0212687",
+    "tmdb": 12019,
+    "tvdb": 73591,
+    "wikidata": "Q7300362"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2136,7 +2523,12 @@
    "slug": "Ready_Steady_Cook_-_2005",
    "title": "Ready Steady Cook - 2005",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt6973558",
+    "tmdb": 12235,
+    "tvdb": 252191,
+    "wikidata": "Q7300668"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2166,7 +2558,12 @@
    "slug": "Ready_Steady_Cook_-_Australia_-_2005",
    "title": "Ready Steady Cook - Australia - 2005",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt6973558",
+    "tmdb": 12235,
+    "tvdb": 252191,
+    "wikidata": "Q7300668"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2181,7 +2578,12 @@
    "slug": "Ready_Steady_Cook_-_Australia_-_2006",
    "title": "Ready Steady Cook - Australia - 2006",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt6973558",
+    "tmdb": 12235,
+    "tvdb": 252191,
+    "wikidata": "Q7300668"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2211,7 +2613,12 @@
    "slug": "Real_Adventures_of_Jonny_Quest_-_1996_(The)",
    "title": "The Real Adventures of Jonny Quest - 1996",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115226",
+    "tmdb": 1168,
+    "tvdb": 71786,
+    "wikidata": "Q2571211"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2241,7 +2648,12 @@
    "slug": "Real_Ghostbusters",
    "title": "The Real Ghostbusters - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090506",
+    "tmdb": 2286,
+    "tvdb": 71824,
+    "wikidata": "Q733938"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2256,7 +2668,12 @@
    "slug": "Real_Ghostbusters_(The)",
    "title": "The Real Ghostbusters - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090506",
+    "tmdb": 2286,
+    "tvdb": 71824,
+    "wikidata": "Q733938"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2271,7 +2688,12 @@
    "slug": "Real_Ghostbusters_-_Charge_You_Up_(The)",
    "title": "The Real Ghostbusters - Charge You Up",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090506",
+    "tmdb": 2286,
+    "tvdb": 71824,
+    "wikidata": "Q733938"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2286,7 +2708,12 @@
    "slug": "Real_Ghostbusters_-_Ending_(The)",
    "title": "The Real Ghostbusters - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090506",
+    "tmdb": 2286,
+    "tvdb": 71824,
+    "wikidata": "Q733938"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2301,7 +2728,12 @@
    "slug": "Real_Ghostbusters_-_Halloween_Special_(The)",
    "title": "The Real Ghostbusters - Halloween Special",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090506",
+    "tmdb": 2286,
+    "tvdb": 71824,
+    "wikidata": "Q733938"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2316,7 +2748,12 @@
    "slug": "Real_Ghostbusters_-_Hometown_Hero_(The)",
    "title": "The Real Ghostbusters - Hometown Hero",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090506",
+    "tmdb": 2286,
+    "tvdb": 71824,
+    "wikidata": "Q733938"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2331,7 +2768,12 @@
    "slug": "Real_Ghostbusters_-_Midnight_Action_(The)",
    "title": "The Real Ghostbusters - Midnight Action",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090506",
+    "tmdb": 2286,
+    "tvdb": 71824,
+    "wikidata": "Q733938"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2346,7 +2788,12 @@
    "slug": "Real_Ghostbusters_-_Mr._Sandman_(The)",
    "title": "The Real Ghostbusters - Mr. Sandman",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090506",
+    "tmdb": 2286,
+    "tvdb": 71824,
+    "wikidata": "Q733938"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2361,7 +2808,12 @@
    "slug": "Real_Ghostbusters_-_Party_on_his_Mind_(The)",
    "title": "The Real Ghostbusters - Party on his Mind",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090506",
+    "tmdb": 2286,
+    "tvdb": 71824,
+    "wikidata": "Q733938"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2376,7 +2828,12 @@
    "slug": "Real_Ghostbusters_-_Syndication_(The)",
    "title": "The Real Ghostbusters - Syndication",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090506",
+    "tmdb": 2286,
+    "tvdb": 71824,
+    "wikidata": "Q733938"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2391,7 +2848,12 @@
    "slug": "Real_Ghostbusters_-_Syndication_-_Ending_(The)",
    "title": "The Real Ghostbusters - Syndication - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090506",
+    "tmdb": 2286,
+    "tvdb": 71824,
+    "wikidata": "Q733938"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2406,7 +2868,12 @@
    "slug": "Real_Ghostbusters_-_Tahiti_-_The_Boogieman_(The)",
    "title": "The Real Ghostbusters - Tahiti - The Boogieman",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090506",
+    "tmdb": 2286,
+    "tvdb": 71824,
+    "wikidata": "Q733938"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2421,7 +2888,12 @@
    "slug": "Real_Gilligans_Island_(The)",
    "title": "The Real Gilligan's Island - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0430851",
+    "tmdb": 10891,
+    "tvdb": 74008,
+    "wikidata": "Q7759585"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2436,7 +2908,12 @@
    "slug": "Real_Housewives_of_Athens",
    "title": "The Real Housewives of Athens - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1853420",
+    "tmdb": 35365,
+    "tvdb": 303179,
+    "wikidata": "Q7759589"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2451,7 +2928,12 @@
    "slug": "Real_Housewives_of_Athens_-_Season_1_(The)",
    "title": "The Real Housewives of Athens - Season 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1853420",
+    "tmdb": 35365,
+    "tvdb": 303179,
+    "wikidata": "Q7759589"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2466,7 +2948,12 @@
    "slug": "Real_Housewives_of_Atlanta",
    "title": "The Real Housewives of Atlanta - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1252370",
+    "tmdb": 17380,
+    "tvdb": 84159,
+    "wikidata": "Q7759590"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2481,7 +2968,12 @@
    "slug": "Real_Housewives_of_Atlanta_-_Instrumental_(The)",
    "title": "The Real Housewives of Atlanta - Instrumental",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1252370",
+    "tmdb": 17380,
+    "tvdb": 84159,
+    "wikidata": "Q7759590"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2496,7 +2988,12 @@
    "slug": "Real_Housewives_of_Atlanta_-_Season_3_(The)",
    "title": "The Real Housewives of Atlanta - Season 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1252370",
+    "tmdb": 17380,
+    "tvdb": 84159,
+    "wikidata": "Q7759590"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2511,7 +3008,12 @@
    "slug": "Real_Housewives_of_Atlanta_-_Season_5_(The)",
    "title": "The Real Housewives of Atlanta - Season 5",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1252370",
+    "tmdb": 17380,
+    "tvdb": 84159,
+    "wikidata": "Q7759590"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2526,7 +3028,12 @@
    "slug": "Real_Housewives_of_Beverly_Hills_(The)",
    "title": "The Real Housewives of Beverly Hills - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1720601",
+    "tmdb": 32390,
+    "tvdb": 196741,
+    "wikidata": "Q7759591"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2541,7 +3048,12 @@
    "slug": "Real_Housewives_of_Beverly_Hills_-_Season_2_(The)",
    "title": "The Real Housewives of Beverly Hills - Season 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1720601",
+    "tmdb": 32390,
+    "tvdb": 196741,
+    "wikidata": "Q7759591"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2556,7 +3068,12 @@
    "slug": "Real_Housewives_of_Beverly_Hills_-_Season_3_(The)",
    "title": "The Real Housewives of Beverly Hills - Season 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1720601",
+    "tmdb": 32390,
+    "tvdb": 196741,
+    "wikidata": "Q7759591"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2586,7 +3103,12 @@
    "slug": "Real_Housewives_of_Miami_-_Season_1_(The)",
    "title": "The Real Housewives of Miami - Season 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1833558",
+    "tmdb": 34268,
+    "tvdb": 228691,
+    "wikidata": "Q7759593"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2601,7 +3123,12 @@
    "slug": "Real_Housewives_of_Miami_-_Season_2_(The)",
    "title": "The Real Housewives of Miami - Season 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1833558",
+    "tmdb": 34268,
+    "tvdb": 228691,
+    "wikidata": "Q7759593"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2616,7 +3143,12 @@
    "slug": "Real_Housewives_of_New_Jersey",
    "title": "The Real Housewives of New Jersey - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1411598",
+    "tmdb": 18204,
+    "tvdb": 89831,
+    "wikidata": "Q7759594"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2631,7 +3163,12 @@
    "slug": "Real_Housewives_of_New_Jersey_-_Season_2_(The)",
    "title": "The Real Housewives of New Jersey - Season 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1411598",
+    "tmdb": 18204,
+    "tvdb": 89831,
+    "wikidata": "Q7759594"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2646,7 +3183,12 @@
    "slug": "Real_Housewives_of_New_Jersey_-_Season_3_(The)",
    "title": "The Real Housewives of New Jersey - Season 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1411598",
+    "tmdb": 18204,
+    "tvdb": 89831,
+    "wikidata": "Q7759594"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2676,7 +3218,12 @@
    "slug": "Real_Housewives_of_New_York_City",
    "title": "The Real Housewives of New York City - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1191056",
+    "tmdb": 14808,
+    "tvdb": 84669,
+    "wikidata": "Q7759596"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2691,7 +3238,12 @@
    "slug": "Real_Housewives_of_New_York_City_-_Season_3",
    "title": "The Real Housewives of New York City - Season 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1191056",
+    "tmdb": 14808,
+    "tvdb": 84669,
+    "wikidata": "Q7759596"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2706,7 +3258,12 @@
    "slug": "Real_Housewives_of_Orange_County",
    "title": "The Real Housewives of Orange County - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0497079",
+    "tmdb": 10222,
+    "tvdb": 80117,
+    "wikidata": "Q7759597"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2721,7 +3278,12 @@
    "slug": "Real_Housewives_of_Orange_County_-_Season_6_(The)",
    "title": "The Real Housewives of Orange County - Season 6",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0497079",
+    "tmdb": 10222,
+    "tvdb": 80117,
+    "wikidata": "Q7759597"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2736,7 +3298,12 @@
    "slug": "Real_Hustle_(The)",
    "title": "The Real Hustle - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0791615",
+    "tmdb": 3685,
+    "tvdb": 79565,
+    "wikidata": "Q1039694"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2751,7 +3318,12 @@
    "slug": "Real_Hustle_-_2009_(The)",
    "title": "The Real Hustle - 2009",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0791615",
+    "tmdb": 3685,
+    "tvdb": 79565,
+    "wikidata": "Q1039694"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2766,7 +3338,12 @@
    "slug": "Real_McCoys_-_CD_Version_(The)",
    "title": "The Real McCoys - CD Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0050053",
+    "tmdb": 10458,
+    "tvdb": 77603,
+    "wikidata": "Q1488333"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2781,7 +3358,12 @@
    "slug": "Real_McCoys_-_Ending_(The)",
    "title": "The Real McCoys - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0050053",
+    "tmdb": 10458,
+    "tvdb": 77603,
+    "wikidata": "Q1488333"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2796,7 +3378,12 @@
    "slug": "Real_McCoys_-_TV_Version_(The)",
    "title": "The Real McCoys - TV Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0050053",
+    "tmdb": 10458,
+    "tvdb": 77603,
+    "wikidata": "Q1488333"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2811,7 +3398,12 @@
    "slug": "Real_People",
    "title": "Real People - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078676",
+    "tmdb": 9868,
+    "tvdb": 372021,
+    "wikidata": "Q7301013"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2826,7 +3418,12 @@
    "slug": "Real_People_-_1979-84",
    "title": "Real People - 1979-84",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078676",
+    "tmdb": 9868,
+    "tvdb": 372021,
+    "wikidata": "Q7301013"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2841,7 +3438,12 @@
    "slug": "Real_People_-_1981",
    "title": "Real People - 1981",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078676",
+    "tmdb": 9868,
+    "tvdb": 372021,
+    "wikidata": "Q7301013"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2886,7 +3488,11 @@
    "slug": "Real_Seachange_(The)",
    "title": "The Real Seachange - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0892628",
+    "tmdb": 4870,
+    "wikidata": "Q7759629"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2901,7 +3507,12 @@
    "slug": "Real_Sex_-_Full",
    "title": "Real Sex - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0421356",
+    "tmdb": 11639,
+    "tvdb": 250788,
+    "wikidata": "Q7301054"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2916,7 +3527,10 @@
    "slug": "Real_Stories_of_the_Highway_Patrol",
    "title": "Real Stories of the Highway Patrol - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106111",
+    "wikidata": "Q7301067"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2931,7 +3545,10 @@
    "slug": "Real_Stories_of_the_Highway_Patrol___1993___Ending",
    "title": "Real Stories of the Highway Patrol - 1993 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106111",
+    "wikidata": "Q7301067"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2946,7 +3563,12 @@
    "slug": "Real_Time_With_Bill_Maher",
    "title": "Real Time with Bill Maher - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0350448",
+    "tmdb": 4419,
+    "tvdb": 72231,
+    "wikidata": "Q2030903"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2961,7 +3583,12 @@
    "slug": "Real_West_-_1961_(The)",
    "title": "The Real West - 1961",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0103519",
+    "tmdb": 117029,
+    "tvdb": 231211,
+    "wikidata": "Q18153447"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2976,7 +3603,12 @@
    "slug": "Real_West_-_NBC_Special_-_1961_(The)",
    "title": "The Real West - NBC Special - 1961",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0103519",
+    "tmdb": 117029,
+    "tvdb": 231211,
+    "wikidata": "Q18153447"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3066,7 +3698,11 @@
    "slug": "Really_Wild_Show_-_Extended_(The)",
    "title": "The Really Wild Show - Extended",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0267214",
+    "tmdb": 5344,
+    "wikidata": "Q7759702"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3081,7 +3717,11 @@
    "slug": "Really_Wild_Show_-_Short_(The)",
    "title": "The Really Wild Show - Short",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0267214",
+    "tmdb": 5344,
+    "wikidata": "Q7759702"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3126,7 +3766,12 @@
    "slug": "Reaper",
    "title": "Reaper - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0955322",
+    "tmdb": 5107,
+    "tvdb": 80345,
+    "wikidata": "Q2134985"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3141,7 +3786,12 @@
    "slug": "Reaper_-_Ending",
    "title": "Reaper - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0955322",
+    "tmdb": 5107,
+    "tvdb": 80345,
+    "wikidata": "Q2134985"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3156,7 +3806,12 @@
    "slug": "Reasonable_Doubts",
    "title": "Reasonable Doubts - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0101175",
+    "tmdb": 13444,
+    "tvdb": 77530,
+    "wikidata": "Q3213922"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3171,7 +3826,12 @@
    "slug": "Reba_-_2002_Version",
    "title": "Reba - 2002 Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0284722",
+    "tmdb": 654,
+    "tvdb": 71550,
+    "wikidata": "Q762739"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3186,7 +3846,12 @@
    "slug": "Reba_-_2003_Version",
    "title": "Reba - 2003 Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0284722",
+    "tmdb": 654,
+    "tvdb": 71550,
+    "wikidata": "Q762739"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3201,7 +3866,12 @@
    "slug": "Reba_-_Ending",
    "title": "Reba - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0284722",
+    "tmdb": 654,
+    "tvdb": 71550,
+    "wikidata": "Q762739"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3276,7 +3946,10 @@
    "slug": "Rebels_-_Pilot_(The)",
    "title": "The Rebels - Pilot",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt4196364",
+    "wikidata": "Q18636608"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3351,7 +4024,12 @@
    "slug": "Recess",
    "title": "Recess - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0126170",
+    "tmdb": 1546,
+    "tvdb": 71780,
+    "wikidata": "Q344081"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3366,7 +4044,12 @@
    "slug": "Recess_-_My_Green_Tambourine",
    "title": "Recess - My Green Tambourine",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0126170",
+    "tmdb": 1546,
+    "tvdb": 71780,
+    "wikidata": "Q344081"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3381,7 +4064,12 @@
    "slug": "Recess_-_Nobody_Knows",
    "title": "Recess - Nobody Knows",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0126170",
+    "tmdb": 1546,
+    "tvdb": 71780,
+    "wikidata": "Q344081"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3471,7 +4159,12 @@
    "slug": "Rectify",
    "title": "Rectify - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2183404",
+    "tmdb": 46619,
+    "tvdb": 266609,
+    "wikidata": "Q7303179"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3486,7 +4179,11 @@
    "slug": "Red_Buttons_Show_(The)",
    "title": "The Red Buttons Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0044291",
+    "tmdb": 18589,
+    "wikidata": "Q7759848"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3531,7 +4228,12 @@
    "slug": "Red_Dwarf_(Main_Theme_ver_1)",
    "title": "Red Dwarf - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3546,7 +4248,12 @@
    "slug": "Red_Dwarf_(Main_Theme_ver_2)",
    "title": "Red Dwarf - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3561,7 +4268,12 @@
    "slug": "Red_Dwarf_(Main_Theme_ver_3)",
    "title": "Red Dwarf - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3576,7 +4288,12 @@
    "slug": "Red_Dwarf_(Main_Theme_ver_4)",
    "title": "Red Dwarf - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3591,7 +4308,12 @@
    "slug": "Red_Dwarf_(Main_Theme_ver_5)",
    "title": "Red Dwarf - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3606,7 +4328,12 @@
    "slug": "Red_Dwarf_(Opening_ver_1)",
    "title": "Red Dwarf - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3621,7 +4348,12 @@
    "slug": "Red_Dwarf_(Opening_ver_2)",
    "title": "Red Dwarf - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3636,7 +4368,12 @@
    "slug": "Red_Dwarf_(Opening_ver_3)",
    "title": "Red Dwarf - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3651,7 +4388,12 @@
    "slug": "Red_Dwarf_(Opening_ver_4)",
    "title": "Red Dwarf - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3666,7 +4408,12 @@
    "slug": "Red_Dwarf_(Opening_ver_5)",
    "title": "Red Dwarf - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3681,7 +4428,12 @@
    "slug": "Red_Dwarf_-_Ace_Rimmer",
    "title": "Red Dwarf - Ace Rimmer",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3696,7 +4448,12 @@
    "slug": "Red_Dwarf_-_All_Those_Rimmers",
    "title": "Red Dwarf - All Those Rimmers",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3711,7 +4468,12 @@
    "slug": "Red_Dwarf_-_Better__Than_Life",
    "title": "Red Dwarf - Better Than Life",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3726,7 +4488,12 @@
    "slug": "Red_Dwarf_-_Dimension_Jump",
    "title": "Red Dwarf - Dimension Jump",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3741,7 +4508,12 @@
    "slug": "Red_Dwarf_-_Elvis_-_Ending",
    "title": "Red Dwarf - Elvis - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3756,7 +4528,12 @@
    "slug": "Red_Dwarf_-_Ending",
    "title": "Red Dwarf - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3771,7 +4548,12 @@
    "slug": "Red_Dwarf_-_Everbodys_Dead_Dave",
    "title": "Red Dwarf - Everbodys Dead Dave",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3786,7 +4568,12 @@
    "slug": "Red_Dwarf_-_Full",
    "title": "Red Dwarf - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3801,7 +4588,12 @@
    "slug": "Red_Dwarf_-_Gunmen_of_the_Apocalypse_-_Ending",
    "title": "Red Dwarf - Gunmen of the Apocalypse - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3816,7 +4608,12 @@
    "slug": "Red_Dwarf_-_Hammond_Organ",
    "title": "Red Dwarf - Hammond Organ",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3831,7 +4628,12 @@
    "slug": "Red_Dwarf_-_Medley",
    "title": "Red Dwarf - Medley",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3846,7 +4648,12 @@
    "slug": "Red_Dwarf_-_Remastered_-_Season",
    "title": "Red Dwarf - Remastered - Season",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3861,7 +4668,12 @@
    "slug": "Red_Dwarf_-_Rimmer",
    "title": "Red Dwarf - Rimmer",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3876,7 +4688,12 @@
    "slug": "Red_Dwarf_-_Season_3_-_Ending",
    "title": "Red Dwarf - Season 3 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3891,7 +4708,12 @@
    "slug": "Red_Dwarf_-_Series_3",
    "title": "Red Dwarf - Series 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3906,7 +4728,12 @@
    "slug": "Red_Dwarf_-_Tongue_Tied",
    "title": "Red Dwarf - Tongue Tied",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3921,7 +4748,12 @@
    "slug": "Red_Dwarf_-_Unaired_Pilot",
    "title": "Red Dwarf - Unaired Pilot",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3936,7 +4768,12 @@
    "slug": "Red_Dwarf_-_Unaired_Pilot_-_Ending",
    "title": "Red Dwarf - Unaired Pilot - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3951,7 +4788,12 @@
    "slug": "Red_Dwarf_-_Waiting_for_God_-_Ending",
    "title": "Red Dwarf - Waiting for God - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094535",
+    "tmdb": 326,
+    "tvdb": 71326,
+    "wikidata": "Q5902"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3966,7 +4808,12 @@
    "slug": "Red_Green_Show_(The)",
    "title": "The Red Green Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0101177",
+    "tmdb": 2400,
+    "tvdb": 76863,
+    "wikidata": "Q3522460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3981,7 +4828,12 @@
    "slug": "Red_Green_Show_(The_New)",
    "title": "The Red Green Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0101177",
+    "tmdb": 2400,
+    "tvdb": 76863,
+    "wikidata": "Q3522460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3996,7 +4848,12 @@
    "slug": "Red_Hand_Gang",
    "title": "The Red Hand Gang - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0173592",
+    "tmdb": 4849,
+    "tvdb": 74856,
+    "wikidata": "Q3210315"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4011,7 +4868,12 @@
    "slug": "Red_Oaks_-_Pilot",
    "title": "Red Oaks - Pilot",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3973820",
+    "tmdb": 63130,
+    "tvdb": 284641,
+    "wikidata": "Q18645275"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4026,7 +4888,12 @@
    "slug": "Red_Oaks_-_Pilot_-_Ending",
    "title": "Red Oaks - Pilot - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3973820",
+    "tmdb": 63130,
+    "tvdb": 284641,
+    "wikidata": "Q18645275"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4041,7 +4908,12 @@
    "slug": "Red_Road_-_Pilot_(The)",
    "title": "The Red Road - Pilot",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2505072",
+    "tmdb": 57273,
+    "tvdb": 274869,
+    "wikidata": "Q15072861"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4056,7 +4928,12 @@
    "slug": "Red_Road_-_Pilot_-_Ending_(The)",
    "title": "The Red Road - Pilot - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2505072",
+    "tmdb": 57273,
+    "tvdb": 274869,
+    "wikidata": "Q15072861"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4116,7 +4993,12 @@
    "slug": "Red_Skelton_Show_(The)",
    "title": "The Red Skelton Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0043224",
+    "tmdb": 10534,
+    "tvdb": 70794,
+    "wikidata": "Q2960406"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4131,7 +5013,12 @@
    "slug": "Red_Skelton_Show_-_Ending_(The)",
    "title": "The Red Skelton Show - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0043224",
+    "tmdb": 10534,
+    "tvdb": 70794,
+    "wikidata": "Q2960406"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4161,7 +5048,12 @@
    "slug": "Redwall",
    "title": "Brian Jacques' Redwall - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0200369",
+    "tmdb": 29904,
+    "tvdb": 77150,
+    "wikidata": "Q973259"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4176,7 +5068,12 @@
    "slug": "Redwall_-_Ending",
    "title": "Brian Jacques' Redwall - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0200369",
+    "tmdb": 29904,
+    "tvdb": 77150,
+    "wikidata": "Q973259"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4191,7 +5088,12 @@
    "slug": "Reef_Doctors",
    "title": "Reef Doctors - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2122080",
+    "tmdb": 42208,
+    "tvdb": 270579,
+    "wikidata": "Q3423019"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4266,7 +5168,12 @@
    "slug": "ReGenesis",
    "title": "ReGenesis - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0429422",
+    "tmdb": 3406,
+    "tvdb": 74948,
+    "wikidata": "Q2134546"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4281,7 +5188,12 @@
    "slug": "ReGenesis_-_Ending",
    "title": "ReGenesis - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0429422",
+    "tmdb": 3406,
+    "tvdb": 74948,
+    "wikidata": "Q2134546"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4296,7 +5208,12 @@
    "slug": "Regular_Show_-_Aw_Snap",
    "title": "Regular Show - Aw Snap",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1710308",
+    "tmdb": 31132,
+    "tvdb": 188401,
+    "wikidata": "Q82617"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4311,7 +5228,12 @@
    "slug": "Regular_Show_-_Credits",
    "title": "Regular Show - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1710308",
+    "tmdb": 31132,
+    "tvdb": 188401,
+    "wikidata": "Q82617"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4326,7 +5248,12 @@
    "slug": "Regular_Show_-_Party_Tonight",
    "title": "Regular Show - Party Tonight",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1710308",
+    "tmdb": 31132,
+    "tvdb": 188401,
+    "wikidata": "Q82617"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4341,7 +5268,12 @@
    "slug": "Regular_Show_-_Summer_Time",
    "title": "Regular Show - Summer Time",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1710308",
+    "tmdb": 31132,
+    "tvdb": 188401,
+    "wikidata": "Q82617"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4356,7 +5288,12 @@
    "slug": "Reign",
    "title": "Reign - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2710394",
+    "tmdb": 48865,
+    "tvdb": 269602,
+    "wikidata": "Q13099470"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4371,7 +5308,12 @@
    "slug": "Reign_-_Ending",
    "title": "Reign - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2710394",
+    "tmdb": 48865,
+    "tvdb": 269602,
+    "wikidata": "Q13099470"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4401,7 +5343,12 @@
    "slug": "Reign___2013",
    "title": "Reign - 2013",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2710394",
+    "tmdb": 48865,
+    "tvdb": 269602,
+    "wikidata": "Q13099470"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4416,7 +5363,12 @@
    "slug": "Reign_The_Conqueror",
    "title": "Alexander Senki - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0295765",
+    "tmdb": 35508,
+    "tvdb": 183171,
+    "wikidata": "Q2720194"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4431,7 +5383,12 @@
    "slug": "Reilly_Ace_of_Spies",
    "title": "Reilly: Ace of Spies - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0085077",
+    "tmdb": 12026,
+    "tvdb": 78222,
+    "wikidata": "Q3932217"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4461,7 +5418,12 @@
    "slug": "Related",
    "title": "Related - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0460671",
+    "tmdb": 3788,
+    "tvdb": 75693,
+    "wikidata": "Q1434127"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4476,7 +5438,12 @@
    "slug": "Relic_Hunter",
    "title": "Relic Hunter - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0207919",
+    "tmdb": 2855,
+    "tvdb": 73810,
+    "wikidata": "Q785230"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4536,7 +5503,12 @@
    "slug": "Remedy_-_2014",
    "title": "Remedy - 2014",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3182934",
+    "tmdb": 62073,
+    "tvdb": 277631,
+    "wikidata": "Q15582364"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4551,7 +5523,12 @@
    "slug": "Remember_WENN",
    "title": "Remember WENN - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115333",
+    "tmdb": 10479,
+    "tvdb": 76182,
+    "wikidata": "Q7311687"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4566,7 +5543,12 @@
    "slug": "Remington_Steele_-_1983",
    "title": "Remington Steele - 1983",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083470",
+    "tmdb": 589,
+    "tvdb": 78189,
+    "wikidata": "Q676371"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4581,7 +5563,12 @@
    "slug": "Remington_Steele_-_Ending_-_1st_Episode",
    "title": "Remington Steele - Ending - 1st Episode",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083470",
+    "tmdb": 589,
+    "tvdb": 78189,
+    "wikidata": "Q676371"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4596,7 +5583,12 @@
    "slug": "Remington_Steele_-_Last_Season",
    "title": "Remington Steele - Last Season",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083470",
+    "tmdb": 589,
+    "tvdb": 78189,
+    "wikidata": "Q676371"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4611,7 +5603,12 @@
    "slug": "Remington_Steele_-_Monolog_-_1st_Episode",
    "title": "Remington Steele - Monolog - 1st Episode",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083470",
+    "tmdb": 589,
+    "tvdb": 78189,
+    "wikidata": "Q676371"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4626,7 +5623,12 @@
    "slug": "Remington_Steele_-_Monolog_-_3rd_Episode",
    "title": "Remington Steele - Monolog - 3rd Episode",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083470",
+    "tmdb": 589,
+    "tvdb": 78189,
+    "wikidata": "Q676371"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4641,7 +5643,12 @@
    "slug": "Remington_Steele_-_Season_2",
    "title": "Remington Steele - Season 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083470",
+    "tmdb": 589,
+    "tvdb": 78189,
+    "wikidata": "Q676371"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4656,7 +5663,12 @@
    "slug": "Remote_Control",
    "title": "Remote Control - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0092436",
+    "tmdb": 1079,
+    "tvdb": 290814,
+    "wikidata": "Q7312093"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4671,7 +5683,12 @@
    "slug": "Ren_and_Stimpy",
    "title": "The Ren and Stimpy Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt12944638",
+    "tmdb": 259831,
+    "tvdb": 453045,
+    "wikidata": "Q128796426"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4701,7 +5718,12 @@
    "slug": "Ren_and_Stimpy_-_Adult_Cartoon_Party",
    "title": "The Ren and Stimpy Show - Adult Cartoon Party",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0371475",
+    "tmdb": 71708,
+    "tvdb": 73287,
+    "wikidata": "Q6311398"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4716,7 +5738,12 @@
    "slug": "Ren_and_Stimpy_-_Ending",
    "title": "The Ren and Stimpy Show - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt12944638",
+    "tmdb": 259831,
+    "tvdb": 453045,
+    "wikidata": "Q128796426"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4731,7 +5758,12 @@
    "slug": "Ren_and_Stimpy_-_Log_Commercial",
    "title": "The Ren and Stimpy Show - Log Commercial",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt12944638",
+    "tmdb": 259831,
+    "tvdb": 453045,
+    "wikidata": "Q128796426"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4746,7 +5778,12 @@
    "slug": "Renegade",
    "title": "Renegade - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0103524",
+    "tmdb": 600,
+    "tvdb": 72348,
+    "wikidata": "Q1423145"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4761,7 +5798,12 @@
    "slug": "Renegade_-_CD_Version",
    "title": "Renegade - CD Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0103524",
+    "tmdb": 600,
+    "tvdb": 72348,
+    "wikidata": "Q1423145"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4791,7 +5833,12 @@
    "slug": "Renford_Rejects_-_1998",
    "title": "Renford Rejects - 1998",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0163181",
+    "tmdb": 2639,
+    "tvdb": 70798,
+    "wikidata": "Q2384538"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4806,7 +5853,12 @@
    "slug": "Renford_Rejects_-_1999",
    "title": "Renford Rejects - 1999",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0163181",
+    "tmdb": 2639,
+    "tvdb": 70798,
+    "wikidata": "Q2384538"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4821,7 +5873,12 @@
    "slug": "Renford_Rejects_-_2000",
    "title": "Renford Rejects - 2000",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0163181",
+    "tmdb": 2639,
+    "tvdb": 70798,
+    "wikidata": "Q2384538"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4836,7 +5893,12 @@
    "slug": "Renford_Rejects_-_2001",
    "title": "Renford Rejects - 2001",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0163181",
+    "tmdb": 2639,
+    "tvdb": 70798,
+    "wikidata": "Q2384538"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4851,7 +5913,12 @@
    "slug": "Reno_911",
    "title": "Reno 911! - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0370194",
+    "tmdb": 2187,
+    "tvdb": 72336,
+    "wikidata": "Q1849170"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4896,7 +5963,12 @@
    "slug": "Rent_a_Goalie",
    "title": "Rent-a-Goalie - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0772215",
+    "tmdb": 12772,
+    "tvdb": 81006,
+    "wikidata": "Q7313496"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4911,7 +5983,12 @@
    "slug": "Rent_a_Goalie_-_Ending",
    "title": "Rent-a-Goalie - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0772215",
+    "tmdb": 12772,
+    "tvdb": 81006,
+    "wikidata": "Q7313496"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4926,7 +6003,12 @@
    "slug": "Rentaghost",
    "title": "Rentaghost - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074045",
+    "tmdb": 20564,
+    "tvdb": 72076,
+    "wikidata": "Q7313521"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4941,7 +6023,12 @@
    "slug": "Rentaghost_-_1976",
    "title": "Rentaghost - 1976",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074045",
+    "tmdb": 20564,
+    "tvdb": 72076,
+    "wikidata": "Q7313521"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4956,7 +6043,12 @@
    "slug": "Rentaghost_-_1976_-_Ending",
    "title": "Rentaghost - 1976 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074045",
+    "tmdb": 20564,
+    "tvdb": 72076,
+    "wikidata": "Q7313521"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4971,7 +6063,12 @@
    "slug": "Rentaghost_-_Intro",
    "title": "Rentaghost - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074045",
+    "tmdb": 20564,
+    "tvdb": 72076,
+    "wikidata": "Q7313521"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4986,7 +6083,12 @@
    "slug": "Report_to_Murphy",
    "title": "Report to Murphy - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083472",
+    "tmdb": 20427,
+    "tvdb": 74682,
+    "wikidata": "Q7314133"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5016,7 +6118,11 @@
    "slug": "Reppies_(The)",
    "title": "Pretzel and the Puppies - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0331783",
+    "tvdb": 475921,
+    "wikidata": "Q7760220"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5031,7 +6137,12 @@
    "slug": "Republic_of_Doyle",
    "title": "Republic of Doyle - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1297754",
+    "tmdb": 31389,
+    "tvdb": 133251,
+    "wikidata": "Q1953963"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5046,7 +6157,12 @@
    "slug": "Republic_Of_Doyle_-_Full",
    "title": "Republic of Doyle - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1297754",
+    "tmdb": 31389,
+    "tvdb": 133251,
+    "wikidata": "Q1953963"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5061,7 +6177,12 @@
    "slug": "Republic_of_Doyle_-_Opening_-_Extended",
    "title": "Republic of Doyle - Opening - Extended",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1297754",
+    "tmdb": 31389,
+    "tvdb": 133251,
+    "wikidata": "Q1953963"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5076,7 +6197,12 @@
    "slug": "Republic_of_Doyle_-_Opening_Theme",
    "title": "Republic of Doyle - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1297754",
+    "tmdb": 31389,
+    "tvdb": 133251,
+    "wikidata": "Q1953963"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5106,7 +6232,12 @@
    "slug": "Rescue_-_Special_Ops_-_Full",
    "title": "Rescue Me - Special Ops - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1442566",
+    "tmdb": 21592,
+    "tvdb": 107381,
+    "wikidata": "Q591748"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5121,7 +6252,12 @@
    "slug": "Rescue_77",
    "title": "Rescue 77 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0182627",
+    "tmdb": 1305,
+    "tvdb": 76710,
+    "wikidata": "Q3401837"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5136,7 +6272,12 @@
    "slug": "Rescue_8",
    "title": "Rescue 8 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051307",
+    "tmdb": 12919,
+    "tvdb": 365242,
+    "wikidata": "Q3933342"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5151,7 +6292,12 @@
    "slug": "Rescue_911",
    "title": "Rescue 911 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0096688",
+    "tmdb": 10477,
+    "tvdb": 78256,
+    "wikidata": "Q3270887"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5166,7 +6312,12 @@
    "slug": "Rescue_911_-_100th_Life_Episode",
    "title": "Rescue 911 - 100th Life Episode",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0096688",
+    "tmdb": 10477,
+    "tvdb": 78256,
+    "wikidata": "Q3270887"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5181,7 +6332,12 @@
    "slug": "Rescue_911_-_2nd_Version",
    "title": "Rescue 911 - 2nd Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0096688",
+    "tmdb": 10477,
+    "tvdb": 78256,
+    "wikidata": "Q3270887"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5196,7 +6352,12 @@
    "slug": "Rescue_911_-_Ending",
    "title": "Rescue 911 - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0096688",
+    "tmdb": 10477,
+    "tvdb": 78256,
+    "wikidata": "Q3270887"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5226,7 +6387,12 @@
    "slug": "Rescue_Heroes",
    "title": "Rescue Heroes - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0235132",
+    "tmdb": 45054,
+    "tvdb": 70508,
+    "wikidata": "Q7314981"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5241,7 +6407,12 @@
    "slug": "Rescue_Heroes___Italian",
    "title": "Rescue Heroes - Italian",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0235132",
+    "tmdb": 45054,
+    "tvdb": 70508,
+    "wikidata": "Q7314981"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5256,7 +6427,12 @@
    "slug": "Rescue_Me",
    "title": "Rescue Me - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0381798",
+    "tmdb": 4344,
+    "tvdb": 73741,
+    "wikidata": "Q901441"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5301,7 +6477,12 @@
    "slug": "Rescue_Special_Ops",
    "title": "Rescue: Special Ops - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1442566",
+    "tmdb": 21592,
+    "tvdb": 107381,
+    "wikidata": "Q591748"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5376,7 +6557,12 @@
    "slug": "Reservation_Dogs_-_Opening_Theme",
    "title": "Reservation Dogs - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt13623580",
+    "tmdb": 95215,
+    "tvdb": 371884,
+    "wikidata": "Q104902493"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5391,7 +6577,12 @@
    "slug": "Ressha_Sentai_Toqger",
    "title": "Super Sentai - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3215154",
+    "tmdb": 68696,
+    "tvdb": 382107,
+    "wikidata": "Q15548228"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5406,7 +6597,12 @@
    "slug": "Ressha_Sentai_Toqger___Ending",
    "title": "Super Sentai - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3215154",
+    "tmdb": 68696,
+    "tvdb": 382107,
+    "wikidata": "Q15548228"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5421,7 +6617,12 @@
    "slug": "Restaurant_Makeover",
    "title": "Restaurant Makeover - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0772140",
+    "tmdb": 4945,
+    "tvdb": 258424,
+    "wikidata": "Q7316088"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5436,7 +6637,12 @@
    "slug": "Restless_Gun_-_1957-1959_(The)",
    "title": "The Restless Gun - 1957-1959",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0050055",
+    "tmdb": 13537,
+    "tvdb": 76984,
+    "wikidata": "Q7760333"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5481,7 +6687,12 @@
    "slug": "Retired_at_35",
    "title": "Retired at 35 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1570987",
+    "tmdb": 33204,
+    "tvdb": 213321,
+    "wikidata": "Q2052531"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5586,7 +6797,12 @@
    "slug": "Return_of_the_Saint",
    "title": "Return of the Saint - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0077069",
+    "tmdb": 2833,
+    "tvdb": 76365,
+    "wikidata": "Q2056751"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5601,7 +6817,12 @@
    "slug": "Return_of_the_Saint_-_Alternative",
    "title": "Return of the Saint - Alternative",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0077069",
+    "tmdb": 2833,
+    "tvdb": 76365,
+    "wikidata": "Q2056751"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5616,7 +6837,12 @@
    "slug": "Return_of_the_Saint_-_Ending_-_Alternative",
    "title": "Return of the Saint - Ending - Alternative",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0077069",
+    "tmdb": 2833,
+    "tvdb": 76365,
+    "wikidata": "Q2056751"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5631,7 +6857,12 @@
    "slug": "Return_of_the_Saint_-_Halo_Sound",
    "title": "Return of the Saint - Halo Sound",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0077069",
+    "tmdb": 2833,
+    "tvdb": 76365,
+    "wikidata": "Q2056751"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5646,7 +6877,12 @@
    "slug": "Return_of_the_Saint_-_Long_Play_Version",
    "title": "Return of the Saint - Long Play Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0077069",
+    "tmdb": 2833,
+    "tvdb": 76365,
+    "wikidata": "Q2056751"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5676,7 +6912,12 @@
    "slug": "Return_to_the_Planet_of_the_Apes",
    "title": "Return to the Planet of the Apes - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0207267",
+    "tmdb": 12443,
+    "tvdb": 70509,
+    "wikidata": "Q2134905"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5706,7 +6947,12 @@
    "slug": "Rev_-_Generique_de_Rev",
    "title": "Rev. - Generique de Rev",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1588221",
+    "tmdb": 32539,
+    "tvdb": 172361,
+    "wikidata": "Q7317667"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5721,7 +6967,12 @@
    "slug": "Rev_-_I_Couldnt_Hear_Nobody_Pray_-_The_Fairfield_Four",
    "title": "Rev. - I Couldnt Hear Nobody Pray - The Fairfield Four",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1588221",
+    "tmdb": 32539,
+    "tvdb": 172361,
+    "wikidata": "Q7317667"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5736,7 +6987,12 @@
    "slug": "Rev___Series_3",
    "title": "Rev. - Series 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1588221",
+    "tmdb": 32539,
+    "tvdb": 172361,
+    "wikidata": "Q7317667"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5751,7 +7007,12 @@
    "slug": "REVENGE",
    "title": "Revenge - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1837642",
+    "tmdb": 39358,
+    "tvdb": 248837,
+    "wikidata": "Q663759"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5766,7 +7027,12 @@
    "slug": "REVENGE_-_Season_2",
    "title": "Revenge - Season 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1837642",
+    "tmdb": 39358,
+    "tvdb": 248837,
+    "wikidata": "Q663759"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5781,7 +7047,12 @@
    "slug": "Revenge_Files_of_Alistair_Fury_(The)",
    "title": "The Revenge Files of Alistair Fury - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1105126",
+    "tmdb": 7193,
+    "tvdb": 267733,
+    "wikidata": "Q7760504"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5841,7 +7112,12 @@
    "slug": "Revolution",
    "title": "Revolution - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2070791",
+    "tmdb": 1410,
+    "tvdb": 258823,
+    "wikidata": "Q289592"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5856,7 +7132,12 @@
    "slug": "Revolution_-_2012",
    "title": "Revolution - 2012",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2070791",
+    "tmdb": 1410,
+    "tvdb": 258823,
+    "wikidata": "Q289592"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5871,7 +7152,12 @@
    "slug": "Revolution_-_Edit",
    "title": "Revolution - Edit",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2070791",
+    "tmdb": 1410,
+    "tvdb": 258823,
+    "wikidata": "Q289592"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5886,7 +7172,12 @@
    "slug": "Revolution_-_Ending",
    "title": "Revolution - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2070791",
+    "tmdb": 1410,
+    "tvdb": 258823,
+    "wikidata": "Q289592"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5901,7 +7192,12 @@
    "slug": "Revolution_-_Pilot",
    "title": "Revolution - Pilot",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2070791",
+    "tmdb": 1410,
+    "tvdb": 258823,
+    "wikidata": "Q289592"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5916,7 +7212,12 @@
    "slug": "Revolution_-_Pilot_-_Short",
    "title": "Revolution - Pilot - Short",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2070791",
+    "tmdb": 1410,
+    "tvdb": 258823,
+    "wikidata": "Q289592"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5946,7 +7247,12 @@
    "slug": "Rex_the_Runt",
    "title": "Rex the Runt - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0135104",
+    "tmdb": 13632,
+    "tvdb": 77030,
+    "wikidata": "Q4381964"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5961,7 +7267,12 @@
    "slug": "Rhod_Gilberts_Work_Experience",
    "title": "Rhod Gilbert's Work Experience - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1632166",
+    "tmdb": 50300,
+    "tvdb": 136841,
+    "wikidata": "Q30594679"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5976,7 +7287,12 @@
    "slug": "Rhoda",
    "title": "Rhoda - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0071040",
+    "tmdb": 645,
+    "tvdb": 78723,
+    "wikidata": "Q1247556"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5991,7 +7307,12 @@
    "slug": "Rhoda_-_Season_2",
    "title": "Rhoda - Season 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0071040",
+    "tmdb": 645,
+    "tvdb": 78723,
+    "wikidata": "Q1247556"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6006,7 +7327,12 @@
    "slug": "Rhodes",
    "title": "Rhodes - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115335",
+    "tmdb": 99768,
+    "tvdb": 142261,
+    "wikidata": "Q42301937"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6036,7 +7362,10 @@
    "slug": "Rhyme_and_Reason",
    "title": "Rhyme and Reason - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0198221",
+    "wikidata": "Q7321640"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6051,7 +7380,10 @@
    "slug": "Rhyme_and_Reason_-_Ending",
    "title": "Rhyme and Reason - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0198221",
+    "wikidata": "Q7321640"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6066,7 +7398,10 @@
    "slug": "Rhyme_and_Reason___1976",
    "title": "Rhyme and Reason - 1976",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0198221",
+    "wikidata": "Q7321640"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6081,7 +7416,12 @@
    "slug": "Rica_Famosa_Latina",
    "title": "Rica Famosa Latina - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt4591212",
+    "tmdb": 78814,
+    "tvdb": 349139,
+    "wikidata": "Q22080020"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6126,7 +7466,12 @@
    "slug": "Rich_Man_Poor_Man",
    "title": "Rich Man, Poor Man - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074048",
+    "tmdb": 14733,
+    "tvdb": 77151,
+    "wikidata": "Q14798167"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6141,7 +7486,11 @@
    "slug": "Richard_and_Judy",
    "title": "Richard & Judy - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0299374",
+    "tmdb": 4027,
+    "wikidata": "Q7323530"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6156,7 +7505,12 @@
    "slug": "Richard_Boone_Show_(The)",
    "title": "The Richard Boone Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0056783",
+    "tmdb": 14980,
+    "tvdb": 77805,
+    "wikidata": "Q3934766"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6171,7 +7525,12 @@
    "slug": "Richard_Diamond_Private_Detective",
    "title": "Richard Diamond, Private Detective - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0050056",
+    "tmdb": 11574,
+    "tvdb": 70454,
+    "wikidata": "Q1578746"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6186,7 +7545,12 @@
    "slug": "Richard_Diamond_Private_Detective___Ending",
    "title": "Richard Diamond, Private Detective - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0050056",
+    "tmdb": 11574,
+    "tvdb": 70454,
+    "wikidata": "Q1578746"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6201,7 +7565,12 @@
    "slug": "Richard_Diamond_Private_Detective___Richard_Diamond_Theme___Ralph_Marteri",
    "title": "Richard Diamond, Private Detective - Richard Diamond Theme - Ralph Marteri",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0050056",
+    "tmdb": 11574,
+    "tvdb": 70454,
+    "wikidata": "Q1578746"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6216,7 +7585,12 @@
    "slug": "Richard_Diamond_Private_Detective___Version_2",
    "title": "Richard Diamond, Private Detective - Version 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0050056",
+    "tmdb": 11574,
+    "tvdb": 70454,
+    "wikidata": "Q1578746"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6246,7 +7620,12 @@
    "slug": "Richard_Pryor_Show_(The)",
    "title": "The Richard Pryor Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0075567",
+    "tmdb": 3488,
+    "tvdb": 73995,
+    "wikidata": "Q7760655"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6261,7 +7640,12 @@
    "slug": "Richard_Pryor_Show_-_Ending_(The)",
    "title": "The Richard Pryor Show - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0075567",
+    "tmdb": 3488,
+    "tvdb": 73995,
+    "wikidata": "Q7760655"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6291,7 +7675,12 @@
    "slug": "Richard_The_Lionheart",
    "title": "Richard the Lionheart - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0157242",
+    "tmdb": 23551,
+    "tvdb": 70510,
+    "wikidata": "Q3934414"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6306,7 +7695,12 @@
    "slug": "Riches_(The)",
    "title": "The Riches - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0496343",
+    "tmdb": 2933,
+    "tvdb": 79876,
+    "wikidata": "Q1809842"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6321,7 +7715,11 @@
    "slug": "Richie_Brockelman_-_Private_Eye",
    "title": "Richie Brockelman, Private Eye - Private Eye",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0077070",
+    "tmdb": 23757,
+    "wikidata": "Q7330482"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6366,7 +7764,12 @@
    "slug": "Richie_Rich_-_Scooby_Doo_Show_(The)",
    "title": "The Rich Little Show - Scooby Doo Show",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0080266",
+    "tmdb": 1071,
+    "tvdb": 276365,
+    "wikidata": "Q7760664"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6381,7 +7784,12 @@
    "slug": "Richie_Rich___1980_1984",
    "title": "Richie Rich - 1980-1984",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0144065",
+    "tmdb": 3026,
+    "tvdb": 75609,
+    "wikidata": "Q1619426"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6396,7 +7804,10 @@
    "slug": "Richmond_Hill_-_1988",
    "title": "Richmond Hill - 1988",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0246386",
+    "wikidata": "Q7330867"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6411,7 +7822,12 @@
    "slug": "Rick_and_Morty",
    "title": "Rick and Morty - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2861424",
+    "tmdb": 60625,
+    "tvdb": 275274,
+    "wikidata": "Q15659308"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6426,7 +7842,12 @@
    "slug": "Rick_and_Morty_-_Opening_-_Extended",
    "title": "Rick and Morty - Opening - Extended",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2861424",
+    "tmdb": 60625,
+    "tvdb": 275274,
+    "wikidata": "Q15659308"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6441,7 +7862,12 @@
    "slug": "Rick_and_Morty_-_Opening_Theme",
    "title": "Rick and Morty - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2861424",
+    "tmdb": 60625,
+    "tvdb": 275274,
+    "wikidata": "Q15659308"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6456,7 +7882,12 @@
    "slug": "Rick_and_Morty_-_Rick_Dance",
    "title": "Rick and Morty - Rick Dance",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2861424",
+    "tmdb": 60625,
+    "tvdb": 275274,
+    "wikidata": "Q15659308"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6471,7 +7902,12 @@
    "slug": "Rick_and_Morty_-_Season_1_-_Finale_-_Ending",
    "title": "Rick and Morty - Season 1 - Finale - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2861424",
+    "tmdb": 60625,
+    "tvdb": 275274,
+    "wikidata": "Q15659308"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6501,7 +7937,12 @@
    "slug": "Rick_and_Steve_-_The_Happiest_Gay_Couple_in_All_the_World",
    "title": "Rick & Steve the Happiest Gay Couple in All the World - The Happiest Gay Couple in All the World",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0837014",
+    "tmdb": 4179,
+    "tvdb": 80520,
+    "wikidata": "Q1849037"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6516,7 +7957,12 @@
    "slug": "Rick_and_Steve_-_The_Happiest_Gay_Couple_in_All_the_World_-_French",
    "title": "Rick & Steve the Happiest Gay Couple in All the World - The Happiest Gay Couple in All the World - French",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0837014",
+    "tmdb": 4179,
+    "tvdb": 80520,
+    "wikidata": "Q1849037"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6531,7 +7977,12 @@
    "slug": "Rick_and_Steve_-_The_Happiest_Gay_Couple_in_All_the_World_-_German",
    "title": "Rick & Steve the Happiest Gay Couple in All the World - The Happiest Gay Couple in All the World - German",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0837014",
+    "tmdb": 4179,
+    "tvdb": 80520,
+    "wikidata": "Q1849037"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6606,7 +8057,12 @@
    "slug": "Rick_Steves_Europe",
    "title": "Rick Steves' Europe - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1243815",
+    "tmdb": 62970,
+    "tvdb": 74691,
+    "wikidata": "Q39052192"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6636,7 +8092,12 @@
    "slug": "Ricki_Lake",
    "title": "Ricki Lake - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106113",
+    "tmdb": 1587,
+    "tvdb": 73622,
+    "wikidata": "Q3235404"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6651,7 +8112,12 @@
    "slug": "Ricki_Lake_-_1993_-_2004",
    "title": "Ricki Lake - 1993 - 2004",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106113",
+    "tmdb": 1587,
+    "tvdb": 73622,
+    "wikidata": "Q3235404"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6666,7 +8132,12 @@
    "slug": "Ricki_Lake_-_Season_4",
    "title": "Ricki Lake - Season 4",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106113",
+    "tmdb": 1587,
+    "tvdb": 73622,
+    "wikidata": "Q3235404"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6681,7 +8152,12 @@
    "slug": "Ricki_Lake_-_Season_5",
    "title": "Ricki Lake - Season 5",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106113",
+    "tmdb": 1587,
+    "tvdb": 73622,
+    "wikidata": "Q3235404"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6696,7 +8172,12 @@
    "slug": "Ricki_Lake_-_Season_5_-_Ending_-_Extended",
    "title": "Ricki Lake - Season 5 - Ending - Extended",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106113",
+    "tmdb": 1587,
+    "tvdb": 73622,
+    "wikidata": "Q3235404"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6711,7 +8192,12 @@
    "slug": "Ricki_Lake_-_Season_7_-_Ending",
    "title": "Ricki Lake - Season 7 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106113",
+    "tmdb": 1587,
+    "tvdb": 73622,
+    "wikidata": "Q3235404"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6726,7 +8212,12 @@
    "slug": "Ricki_Lake_-_Season_8",
    "title": "Ricki Lake - Season 8",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106113",
+    "tmdb": 1587,
+    "tvdb": 73622,
+    "wikidata": "Q3235404"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6741,7 +8232,12 @@
    "slug": "Ricki_Lake_Show_(The)",
    "title": "The Ricki Lake Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1908423",
+    "tmdb": 39610,
+    "tvdb": 262651,
+    "wikidata": "Q7760671"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6756,7 +8252,12 @@
    "slug": "Ricky_Zoom",
    "title": "Ricky Zoom - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt10932166",
+    "tmdb": 97854,
+    "tvdb": 368799,
+    "wikidata": "Q81926522"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6801,7 +8302,12 @@
    "slug": "Riddle_Story_of_Devil_-_Official_10th_Ending_-_Inochi_no_Karakuri_-_Sumireko_Hanabusa",
    "title": "Akuma no Riddle - Official 10th Ending - Inochi no Karakuri - Sumireko Hanabusa",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3396572",
+    "tmdb": 60845,
+    "tvdb": 278126,
+    "wikidata": "Q116031874"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6816,7 +8322,12 @@
    "slug": "Riddle_Story_of_Devil_-_Official_11th_Ending_-_Survival_-_Nio_Hashiri",
    "title": "Akuma no Riddle - Official 11th Ending - Survival - Nio Hashiri",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3396572",
+    "tmdb": 60845,
+    "tvdb": 278126,
+    "wikidata": "Q116031874"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6831,7 +8342,12 @@
    "slug": "Riddle_Story_of_Devil_-_Official_12th_Ending_-_QUEEN_-_Class_Black",
    "title": "Akuma no Riddle - Official 12th Ending - QUEEN - Class Black",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3396572",
+    "tmdb": 60845,
+    "tvdb": 278126,
+    "wikidata": "Q116031874"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6846,7 +8362,12 @@
    "slug": "Riddle_Story_of_Devil_-_Official_1st_Ending_-_Paradox_-_Tokaku_Azuma",
    "title": "Akuma no Riddle - Official 1st Ending - Paradox - Tokaku Azuma",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3396572",
+    "tmdb": 60845,
+    "tvdb": 278126,
+    "wikidata": "Q116031874"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6861,7 +8382,12 @@
    "slug": "Riddle_Story_of_Devil_-_Official_2nd_Ending_-_Kinou_Kyou_Ashita_-_Haru_Ichinose",
    "title": "Akuma no Riddle - Official 2nd Ending - Kinou Kyou Ashita - Haru Ichinose",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3396572",
+    "tmdb": 60845,
+    "tvdb": 278126,
+    "wikidata": "Q116031874"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6876,7 +8402,12 @@
    "slug": "Riddle_Story_of_Devil_-_Official_3rd_Ending_-_Concentration_-_Otoya_Takechi",
    "title": "Akuma no Riddle - Official 3rd Ending - Concentration - Otoya Takechi",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3396572",
+    "tmdb": 60845,
+    "tvdb": 278126,
+    "wikidata": "Q116031874"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6891,7 +8422,12 @@
    "slug": "Riddle_Story_of_Devil_-_Official_4th_Ending_-_Across_the_Fate_Kouko_Kaminaga",
    "title": "Akuma no Riddle - Official 4th Ending - Across the Fate Kouko Kaminaga",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3396572",
+    "tmdb": 60845,
+    "tvdb": 278126,
+    "wikidata": "Q116031874"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6906,7 +8442,12 @@
    "slug": "Riddle_Story_of_Devil_-_Official_5th_Ending_-_Doutte_koto_nai_Sympathy_-_Haruki_Sagae",
    "title": "Akuma no Riddle - Official 5th Ending - Doutte koto nai Sympathy - Haruki Sagae",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3396572",
+    "tmdb": 60845,
+    "tvdb": 278126,
+    "wikidata": "Q116031874"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6921,7 +8462,12 @@
    "slug": "Riddle_Story_of_Devil_-_Official_6th_Ending_-_Poison_Me_-_Chitaru_Namatame_and_Hitsugi_Kirigaya",
    "title": "Akuma no Riddle - Official 6th Ending - Poison Me - Chitaru Namatame and Hitsugi Kirigaya",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3396572",
+    "tmdb": 60845,
+    "tvdb": 278126,
+    "wikidata": "Q116031874"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6936,7 +8482,12 @@
    "slug": "Riddle_Story_of_Devil_-_Official_7th_Ending_-_Suzukaze_-_Suzu_Shutou",
    "title": "Akuma no Riddle - Official 7th Ending - Suzukaze - Suzu Shutou",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3396572",
+    "tmdb": 60845,
+    "tvdb": 278126,
+    "wikidata": "Q116031874"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6951,7 +8502,12 @@
    "slug": "Riddle_Story_of_Devil_-_Official_8th_Ending_-_Maynaka_no_Toubou_-_Mahiru_Banba",
    "title": "Akuma no Riddle - Official 8th Ending - Maynaka no Toubou - Mahiru Banba",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3396572",
+    "tmdb": 60845,
+    "tvdb": 278126,
+    "wikidata": "Q116031874"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6966,7 +8522,12 @@
    "slug": "Riddle_Story_of_Devil_-_Official_9th_Ending_-_Tenshi_no_Smile_-_Isuke_Inukai",
    "title": "Akuma no Riddle - Official 9th Ending - Tenshi no Smile - Isuke Inukai",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3396572",
+    "tmdb": 60845,
+    "tvdb": 278126,
+    "wikidata": "Q116031874"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6981,7 +8542,11 @@
    "slug": "Riddlers_(The)",
    "title": "The Riddlers - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0346384",
+    "tvdb": 427660,
+    "wikidata": "Q7760691"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7011,7 +8576,12 @@
    "slug": "Ridiculousness",
    "title": "Ridiculousness - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1820166",
+    "tmdb": 38657,
+    "tvdb": 250793,
+    "wikidata": "Q2404067"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7026,7 +8596,12 @@
    "slug": "Rifleman",
    "title": "The Rifleman - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051308",
+    "tmdb": 13859,
+    "tvdb": 72089,
+    "wikidata": "Q1308543"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7041,7 +8616,12 @@
    "slug": "Rifleman_(The)",
    "title": "The Rifleman - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051308",
+    "tmdb": 13859,
+    "tvdb": 72089,
+    "wikidata": "Q1308543"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7056,7 +8636,12 @@
    "slug": "Right_Stuff_(The)",
    "title": "The Right Stuff - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt7423322",
+    "tmdb": 93786,
+    "tvdb": 362576,
+    "wikidata": "Q65120961"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7071,7 +8656,12 @@
    "slug": "Right_Stuff_-_2_(The)",
    "title": "The Right Stuff - 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt7423322",
+    "tmdb": 93786,
+    "tvdb": 362576,
+    "wikidata": "Q65120961"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7086,7 +8676,11 @@
    "slug": "Right_to_Reply",
    "title": "Right to Reply - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0199266",
+    "tmdb": 3301,
+    "wikidata": "Q7333677"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7371,7 +8965,12 @@
    "slug": "Ring_Raiders",
    "title": "Ring Raiders - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0173593",
+    "tmdb": 13873,
+    "tvdb": 78401,
+    "wikidata": "Q185912"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7386,7 +8985,12 @@
    "slug": "Ring_Raiders___Ending",
    "title": "Ring Raiders - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0173593",
+    "tmdb": 13873,
+    "tvdb": 78401,
+    "wikidata": "Q185912"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7401,7 +9005,12 @@
    "slug": "Ring_Raiders___German",
    "title": "Ring Raiders - German",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0173593",
+    "tmdb": 13873,
+    "tvdb": 78401,
+    "wikidata": "Q185912"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7416,7 +9025,12 @@
    "slug": "Ringer",
    "title": "Ringer - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1819654",
+    "tmdb": 35341,
+    "tvdb": 248868,
+    "wikidata": "Q1145360"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7461,7 +9075,12 @@
    "slug": "Ripcord",
    "title": "Ripcord - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0055698",
+    "tmdb": 6646,
+    "tvdb": 74620,
+    "wikidata": "Q1143746"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7536,7 +9155,12 @@
    "slug": "Ripper_Street",
    "title": "Ripper Street - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2183641",
+    "tmdb": 46930,
+    "tvdb": 260485,
+    "wikidata": "Q2855210"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7551,7 +9175,12 @@
    "slug": "Ripping_Friends",
    "title": "The Ripping Friends - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290117",
+    "tmdb": 2315,
+    "tvdb": 76859,
+    "wikidata": "Q2413907"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7566,7 +9195,12 @@
    "slug": "Ripping_Yarns",
    "title": "Ripping Yarns - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0075568",
+    "tmdb": 854,
+    "tvdb": 70663,
+    "wikidata": "Q3271288"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7611,7 +9245,12 @@
    "slug": "Riptide___Australia",
    "title": "Riptide - Australia",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0144731",
+    "tmdb": 39098,
+    "tvdb": 173921,
+    "wikidata": "Q2204517"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7626,7 +9265,12 @@
    "slug": "Rise_of_the_Teenage_Mutant_Ninja_Turtles",
    "title": "Rise of the Teenage Mutant Ninja Turtles - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt6601082",
+    "tmdb": 81026,
+    "tvdb": 342246,
+    "wikidata": "Q28938169"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7641,7 +9285,12 @@
    "slug": "Rising_Damp",
    "title": "Rising Damp - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0071041",
+    "tmdb": 2544,
+    "tvdb": 76853,
+    "wikidata": "Q7336117"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7671,7 +9320,12 @@
    "slug": "Rita",
    "title": "Rita - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1973692",
+    "tmdb": 51078,
+    "tvdb": 256006,
+    "wikidata": "Q12333582"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7776,7 +9430,12 @@
    "slug": "Rita_Rocks",
    "title": "Rita Rocks - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1196953",
+    "tmdb": 7419,
+    "tvdb": 83549,
+    "wikidata": "Q1574352"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7836,7 +9495,12 @@
    "slug": "River_-_Ending_(The)",
    "title": "The River - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1836195",
+    "tmdb": 39336,
+    "tvdb": 248836,
+    "wikidata": "Q2407965"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7851,7 +9515,12 @@
    "slug": "River_City",
    "title": "River City - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0338653",
+    "tmdb": 303,
+    "tvdb": 71178,
+    "wikidata": "Q2155445"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7911,7 +9580,12 @@
    "slug": "Riverboat_-_1959_-_Opening_and_Transition",
    "title": "Riverboat - 1959 - Opening and Transition",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0052506",
+    "tmdb": 14105,
+    "tvdb": 76663,
+    "wikidata": "Q3631246"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7941,7 +9615,12 @@
    "slug": "Riverdale",
    "title": "Riverdale - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt5420376",
+    "tmdb": 69050,
+    "tvdb": 311954,
+    "wikidata": "Q23001951"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7956,7 +9635,12 @@
    "slug": "Rizzoli_and_Isles",
    "title": "Rizzoli & Isles - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1551632",
+    "tmdb": 32895,
+    "tvdb": 161461,
+    "wikidata": "Q4456"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7971,7 +9655,12 @@
    "slug": "Rizzoli_and_Isles_-_Full",
    "title": "Rizzoli & Isles - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1551632",
+    "tmdb": 32895,
+    "tvdb": 161461,
+    "wikidata": "Q4456"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8001,7 +9690,12 @@
    "slug": "Road_Rovers",
    "title": "Road Rovers - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115336",
+    "tmdb": 3530,
+    "tvdb": 71526,
+    "wikidata": "Q112599"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8031,7 +9725,12 @@
    "slug": "Road_to_Avonlea",
    "title": "Road to Avonlea - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098900",
+    "tmdb": 10860,
+    "tvdb": 74481,
+    "wikidata": "Q1071675"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8046,7 +9745,12 @@
    "slug": "Road_to_Avonlea_-_Ending",
    "title": "Road to Avonlea - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098900",
+    "tmdb": 10860,
+    "tvdb": 74481,
+    "wikidata": "Q1071675"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8106,7 +9810,12 @@
    "slug": "Road_Wars",
    "title": "Road Wars - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0411021",
+    "tmdb": 6248,
+    "tvdb": 133941,
+    "wikidata": "Q7339467"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8121,7 +9830,12 @@
    "slug": "Road_Wars_-_Commercial_Break",
    "title": "Road Wars - Commercial Break",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0411021",
+    "tmdb": 6248,
+    "tvdb": 133941,
+    "wikidata": "Q7339467"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8136,7 +9850,12 @@
    "slug": "Road_West_(The)",
    "title": "The Road West - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0060020",
+    "tmdb": 17604,
+    "tvdb": 76651,
+    "wikidata": "Q934887"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8151,7 +9870,12 @@
    "slug": "Road_West_-_Ending_(The)",
    "title": "The Road West - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0060020",
+    "tmdb": 17604,
+    "tvdb": 76651,
+    "wikidata": "Q934887"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8331,7 +10055,12 @@
    "slug": "Roary_The_Racing_Car",
    "title": "Roary the Racing Car - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1027544",
+    "tmdb": 12612,
+    "tvdb": 84800,
+    "wikidata": "Q610756"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8346,7 +10075,12 @@
    "slug": "Roary_The_Racing_Car_-_Ending",
    "title": "Roary the Racing Car - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1027544",
+    "tmdb": 12612,
+    "tvdb": 84800,
+    "wikidata": "Q610756"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8361,7 +10095,12 @@
    "slug": "Rob_and_Big",
    "title": "Rob & Big - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0791283",
+    "tmdb": 5745,
+    "tvdb": 80193,
+    "wikidata": "Q3486966"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8376,7 +10115,12 @@
    "slug": "Rob_Dyrdeks_Fantasy_Factory",
    "title": "Rob Dyrdek's Fantasy Factory - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1344970",
+    "tmdb": 17562,
+    "tvdb": 85038,
+    "wikidata": "Q7340095"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8391,7 +10135,10 @@
    "slug": "Rob_Roy___The_True_Story",
    "title": "¡Rob! - The True Story",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0499613",
+    "wikidata": "Q136684231"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8421,7 +10168,12 @@
    "slug": "Roberts_Robots",
    "title": "Roberts Robots - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0337780",
+    "tmdb": 22292,
+    "tvdb": 277279,
+    "wikidata": "Q24993382"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8586,7 +10338,12 @@
    "slug": "Robin_Of_Sherwood",
    "title": "Robin of Sherwood - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0086791",
+    "tmdb": 4488,
+    "tvdb": 75366,
+    "wikidata": "Q1547664"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8601,7 +10358,12 @@
    "slug": "Robin_of_Sherwood_-_1984-85",
    "title": "Robin of Sherwood - 1984-85",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0086791",
+    "tmdb": 4488,
+    "tvdb": 75366,
+    "wikidata": "Q1547664"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8616,7 +10378,12 @@
    "slug": "Robin_of_Sherwood_-_1986",
    "title": "Robin of Sherwood - 1986",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0086791",
+    "tmdb": 4488,
+    "tvdb": 75366,
+    "wikidata": "Q1547664"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8631,7 +10398,12 @@
    "slug": "Robin_of_Sherwood_-_Together_We",
    "title": "Robin of Sherwood - Together We",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0086791",
+    "tmdb": 4488,
+    "tvdb": 75366,
+    "wikidata": "Q1547664"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8646,7 +10418,12 @@
    "slug": "Robins_Hoods",
    "title": "Robin's Hoods - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0108908",
+    "tmdb": 26706,
+    "tvdb": 77695,
+    "wikidata": "Q48782208"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8661,7 +10438,12 @@
    "slug": "Robins_Nest",
    "title": "Robin's Nest - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0075569",
+    "tmdb": 13094,
+    "tvdb": 72630,
+    "wikidata": "Q3794953"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8676,7 +10458,10 @@
    "slug": "Robinson_Crusoe",
    "title": "Robinson Crusoe - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0278235",
+    "wikidata": "Q137384926"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8691,7 +10476,10 @@
    "slug": "Robinson_Crusoe_-_Full",
    "title": "Robinson Crusoe - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0278235",
+    "wikidata": "Q137384926"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8721,7 +10509,12 @@
    "slug": "Robocop_-_Alpha_Commando",
    "title": "RoboCop - Alpha Commando",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0158428",
+    "tmdb": 3281,
+    "tvdb": 70512,
+    "wikidata": "Q1619207"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8916,7 +10709,12 @@
    "slug": "RoboCop_Prime_Directives",
    "title": "RoboCop: Prime Directives - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0220008",
+    "tmdb": 12066,
+    "tvdb": 70513,
+    "wikidata": "Q3279701"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8931,7 +10729,12 @@
    "slug": "Robot_Chicken",
    "title": "Robot Chicken - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0437745",
+    "tmdb": 709,
+    "tvdb": 75734,
+    "wikidata": "Q8822"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8946,7 +10749,12 @@
    "slug": "Robot_Chicken_-_Ending",
    "title": "Robot Chicken - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0437745",
+    "tmdb": 709,
+    "tvdb": 75734,
+    "wikidata": "Q8822"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8961,7 +10769,10 @@
    "slug": "Robot_Chicken_-_Star_Wars",
    "title": "Robot Chicken - Star Wars",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1020990",
+    "wikidata": "Q7353331"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8991,7 +10802,12 @@
    "slug": "Robot_Trains",
    "title": "Robot Trains - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt7216288",
+    "tmdb": 103631,
+    "tvdb": 321489,
+    "wikidata": "Q46978574"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9006,7 +10822,12 @@
    "slug": "Robot_Wars",
    "title": "Robot Wars - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0163488",
+    "tmdb": 943,
+    "tvdb": 71146,
+    "wikidata": "Q566838"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9021,7 +10842,12 @@
    "slug": "Robot_Wars_-_Ending",
    "title": "Robot Wars - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0163488",
+    "tmdb": 943,
+    "tvdb": 71146,
+    "wikidata": "Q566838"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9051,7 +10877,12 @@
    "slug": "Robotboy",
    "title": "Robotboy - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0482870",
+    "tmdb": 1534,
+    "tvdb": 264087,
+    "wikidata": "Q584608"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9066,7 +10897,12 @@
    "slug": "Robotboy___Dutch",
    "title": "Robotboy - Dutch",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0482870",
+    "tmdb": 1534,
+    "tvdb": 264087,
+    "wikidata": "Q584608"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9081,7 +10917,12 @@
    "slug": "Robotech",
    "title": "Robotech - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088595",
+    "tmdb": 2192,
+    "tvdb": 76828,
+    "wikidata": "Q7353404"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9096,7 +10937,12 @@
    "slug": "Robotech_-_Battlecry_Trailer",
    "title": "Robotech - Battlecry Trailer",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088595",
+    "tmdb": 2192,
+    "tvdb": 76828,
+    "wikidata": "Q7353404"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9111,7 +10957,12 @@
    "slug": "Robotech_-_Intro_Monolog",
    "title": "Robotech - Opening Monolog",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088595",
+    "tmdb": 2192,
+    "tvdb": 76828,
+    "wikidata": "Q7353404"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9126,7 +10977,12 @@
    "slug": "Robotech_-_The_Masters_-_Southern_Cross",
    "title": "Robotech - The Masters - Southern Cross",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088595",
+    "tmdb": 2192,
+    "tvdb": 76828,
+    "wikidata": "Q7353404"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9141,7 +10997,12 @@
    "slug": "Robotech_-_The_New_Generation_-_The_Lost_City",
    "title": "Robotech - The New Generation - The Lost City",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088595",
+    "tmdb": 2192,
+    "tvdb": 76828,
+    "wikidata": "Q7353404"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9156,7 +11017,12 @@
    "slug": "Robotech_-_The_Sentinels",
    "title": "Robotech - The Sentinels",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088595",
+    "tmdb": 2192,
+    "tvdb": 76828,
+    "wikidata": "Q7353404"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9171,7 +11037,12 @@
    "slug": "Robotech_-_We_Will_Win",
    "title": "Robotech - We Will Win",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088595",
+    "tmdb": 2192,
+    "tvdb": 76828,
+    "wikidata": "Q7353404"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9186,7 +11057,12 @@
    "slug": "Robotech___Rick_Hunter",
    "title": "Robotech - Rick Hunter",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088595",
+    "tmdb": 2192,
+    "tvdb": 76828,
+    "wikidata": "Q7353404"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9201,7 +11077,12 @@
    "slug": "Robotech___Roy_Fokker",
    "title": "Robotech - Roy Fokker",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088595",
+    "tmdb": 2192,
+    "tvdb": 76828,
+    "wikidata": "Q7353404"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9216,7 +11097,12 @@
    "slug": "Robotech___Zentraedi",
    "title": "Robotech - Zentraedi",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088595",
+    "tmdb": 2192,
+    "tvdb": 76828,
+    "wikidata": "Q7353404"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9261,7 +11147,12 @@
    "slug": "Robotix",
    "title": "Robotix - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0243726",
+    "tmdb": 113906,
+    "tvdb": 70890,
+    "wikidata": "Q2900037"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9276,7 +11167,12 @@
    "slug": "Robotomy",
    "title": "Robotomy - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1747438",
+    "tmdb": 31563,
+    "tvdb": 207421,
+    "wikidata": "Q7353454"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9291,7 +11187,12 @@
    "slug": "Roc",
    "title": "Roc - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0101184",
+    "tmdb": 10054,
+    "tvdb": 72230,
+    "wikidata": "Q7353650"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9306,7 +11207,12 @@
    "slug": "Roc_-_God_Bless_the_Child",
    "title": "Roc - God Bless the Child",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0101184",
+    "tmdb": 10054,
+    "tvdb": 72230,
+    "wikidata": "Q7353650"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9321,7 +11227,10 @@
    "slug": "Rock_(The)",
    "title": "The Chris Rock Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2455572",
+    "wikidata": "Q117265294"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9336,7 +11245,12 @@
    "slug": "Rock_and_Roll_Jeopardy",
    "title": "Rock and Roll Jeopardy - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0213367",
+    "tmdb": 9747,
+    "tvdb": 78047,
+    "wikidata": "Q6492021"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9351,7 +11265,12 @@
    "slug": "Rock_and_Roll_Jeopardy_-_Think_Music",
    "title": "Rock and Roll Jeopardy - Think Music",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0213367",
+    "tmdb": 9747,
+    "tvdb": 78047,
+    "wikidata": "Q6492021"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9366,7 +11285,12 @@
    "slug": "Rock_Follies_-_Biba_Nova",
    "title": "Rock Follies - Biba Nova",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074049",
+    "tmdb": 6079,
+    "tvdb": 70514,
+    "wikidata": "Q3939688"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9381,7 +11305,12 @@
    "slug": "Rock_Follies_-_Daddy",
    "title": "Rock Follies - Daddy",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074049",
+    "tmdb": 6079,
+    "tvdb": 70514,
+    "wikidata": "Q3939688"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9396,7 +11325,12 @@
    "slug": "Rock_Follies_-_Glenn_Miller_Is_Missing",
    "title": "Rock Follies - Glenn Miller Is Missing",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074049",
+    "tmdb": 6079,
+    "tvdb": 70514,
+    "wikidata": "Q3939688"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9411,7 +11345,12 @@
    "slug": "Rock_Follies_-_Hot_Neon",
    "title": "Rock Follies - Hot Neon",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074049",
+    "tmdb": 6079,
+    "tvdb": 70514,
+    "wikidata": "Q3939688"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9426,7 +11365,12 @@
    "slug": "Rock_Follies_-_Lamplight",
    "title": "Rock Follies - Lamplight",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074049",
+    "tmdb": 6079,
+    "tvdb": 70514,
+    "wikidata": "Q3939688"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9441,7 +11385,12 @@
    "slug": "Rock_Follies_-_Rock_Follies",
    "title": "Rock Follies - Rock Follies",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074049",
+    "tmdb": 6079,
+    "tvdb": 70514,
+    "wikidata": "Q3939688"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9456,7 +11405,12 @@
    "slug": "Rock_Follies_-_Roller_Coaster",
    "title": "Rock Follies - Roller Coaster",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074049",
+    "tmdb": 6079,
+    "tvdb": 70514,
+    "wikidata": "Q3939688"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9471,7 +11425,12 @@
    "slug": "Rock_Follies_-_Stairway",
    "title": "Rock Follies - Stairway",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074049",
+    "tmdb": 6079,
+    "tvdb": 70514,
+    "wikidata": "Q3939688"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9486,7 +11445,12 @@
    "slug": "Rock_Follies_-_Sugar_Mountain",
    "title": "Rock Follies - Sugar Mountain",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074049",
+    "tmdb": 6079,
+    "tvdb": 70514,
+    "wikidata": "Q3939688"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9501,7 +11465,12 @@
    "slug": "Rock_Follies_-_Talking_Pictures",
    "title": "Rock Follies - Talking Pictures",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074049",
+    "tmdb": 6079,
+    "tvdb": 70514,
+    "wikidata": "Q3939688"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9516,7 +11485,12 @@
    "slug": "Rock_Follies_-_The_Road",
    "title": "Rock Follies - The Road",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074049",
+    "tmdb": 6079,
+    "tvdb": 70514,
+    "wikidata": "Q3939688"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9591,7 +11565,12 @@
    "slug": "Rocket_Monkeys",
    "title": "Rocket Monkeys - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2170392",
+    "tmdb": 71388,
+    "tvdb": 266593,
+    "wikidata": "Q7355119"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9606,7 +11585,12 @@
    "slug": "Rocket_Monkeys_-_Ending",
    "title": "Rocket Monkeys - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2170392",
+    "tmdb": 71388,
+    "tvdb": 266593,
+    "wikidata": "Q7355119"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9621,7 +11605,12 @@
    "slug": "Rocket_Power",
    "title": "Rocket Power - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0244926",
+    "tmdb": 2009,
+    "tvdb": 78282,
+    "wikidata": "Q1349634"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9636,7 +11625,12 @@
    "slug": "Rocket_Power_-_Full",
    "title": "Rocket Power - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0244926",
+    "tmdb": 2009,
+    "tvdb": 78282,
+    "wikidata": "Q1349634"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9651,7 +11645,12 @@
    "slug": "Rocket_Robin_Hood",
    "title": "Rocket Robin Hood - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0135735",
+    "tmdb": 13794,
+    "tvdb": 74577,
+    "wikidata": "Q3437074"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9666,7 +11665,12 @@
    "slug": "Rocket_Robin_Hood_-_1966_-_Ending",
    "title": "Rocket Robin Hood - 1966 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0135735",
+    "tmdb": 13794,
+    "tvdb": 74577,
+    "wikidata": "Q3437074"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9681,7 +11685,12 @@
    "slug": "Rocket_Robin_Hood_-_1966_-_Interlude_-_Countdown",
    "title": "Rocket Robin Hood - 1966 - Interlude - Countdown",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0135735",
+    "tmdb": 13794,
+    "tvdb": 74577,
+    "wikidata": "Q3437074"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9696,7 +11705,12 @@
    "slug": "Rocket_Robin_Hood_-_Alternative",
    "title": "Rocket Robin Hood - Alternative",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0135735",
+    "tmdb": 13794,
+    "tvdb": 74577,
+    "wikidata": "Q3437074"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9711,7 +11725,12 @@
    "slug": "Rockford_Files",
    "title": "The Rockford Files - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0071042",
+    "tmdb": 954,
+    "tvdb": 71219,
+    "wikidata": "Q283660"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9726,7 +11745,12 @@
    "slug": "Rockford_Files_(The)",
    "title": "The Rockford Files - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0071042",
+    "tmdb": 954,
+    "tvdb": 71219,
+    "wikidata": "Q283660"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9741,7 +11765,12 @@
    "slug": "Rockford_Files_-_Season_2",
    "title": "The Rockford Files - Season 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0071042",
+    "tmdb": 954,
+    "tvdb": 71219,
+    "wikidata": "Q283660"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9786,7 +11815,12 @@
    "slug": "Rockos_Modern_Life",
    "title": "Rocko's Modern Life - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106115",
+    "tmdb": 657,
+    "tvdb": 75729,
+    "wikidata": "Q757148"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9801,7 +11835,12 @@
    "slug": "Rockos_Modern_Life_-_Ending",
    "title": "Rocko's Modern Life - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106115",
+    "tmdb": 657,
+    "tvdb": 75729,
+    "wikidata": "Q757148"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9816,7 +11855,12 @@
    "slug": "Rockos_Modern_Life_-_New",
    "title": "Rocko's Modern Life - New",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106115",
+    "tmdb": 657,
+    "tvdb": 75729,
+    "wikidata": "Q757148"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9921,7 +11965,12 @@
    "slug": "Rocky_and_the_Dodos",
    "title": "Rocky and the Dodos - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt4577416",
+    "tmdb": 7490,
+    "tvdb": 275154,
+    "wikidata": "Q7356049"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9936,7 +11985,12 @@
    "slug": "Rocky_Hollow",
    "title": "Bumper Films - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1273499",
+    "tmdb": 8140,
+    "tvdb": 455097,
+    "wikidata": "Q7355817"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9951,7 +12005,12 @@
    "slug": "Rocky_Jones._Space_Ranger_-_2",
    "title": "Rocky Jones, Space Ranger - 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0046639",
+    "tmdb": 13842,
+    "tvdb": 70515,
+    "wikidata": "Q5025396"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9966,7 +12025,12 @@
    "slug": "Rocky_Jones_Space_Ranger",
    "title": "Rocky Jones, Space Ranger - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0046639",
+    "tmdb": 13842,
+    "tvdb": 70515,
+    "wikidata": "Q5025396"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10011,7 +12075,11 @@
    "slug": "Rod_Rocket",
    "title": "Red Rock - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1129009",
+    "tmdb": 21275,
+    "wikidata": "Q7356344"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10026,7 +12094,12 @@
    "slug": "Roger_and_Val_Have_Just_Got_In",
    "title": "Roger and Val Have Just Got In - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1708882",
+    "tmdb": 33327,
+    "tvdb": 182291,
+    "wikidata": "Q7357758"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10041,7 +12114,12 @@
    "slug": "Roger_Ramjet",
    "title": "Roger Ramjet - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0161186",
+    "tmdb": 5683,
+    "tvdb": 70587,
+    "wikidata": "Q4395700"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10056,7 +12134,12 @@
    "slug": "Rogue_-_Pilot",
    "title": "Rogue - Pilot",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2397255",
+    "tmdb": 47600,
+    "tvdb": 265454,
+    "wikidata": "Q13365412"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10071,7 +12154,12 @@
    "slug": "Rogues_(The)",
    "title": "The Rogues - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0057782",
+    "tmdb": 13489,
+    "tvdb": 76523,
+    "wikidata": "Q1476466"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10086,7 +12174,12 @@
    "slug": "Rogues_-_Ending_(The)",
    "title": "The Rogues - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0057782",
+    "tmdb": 13489,
+    "tvdb": 76523,
+    "wikidata": "Q1476466"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10206,7 +12299,10 @@
    "slug": "Rolf_Harris_Cartoon_Time",
    "title": "Rolf Harris Cartoon Time - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3853996",
+    "wikidata": "Q18161491"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10221,7 +12317,12 @@
    "slug": "Rolie_Polie_Olie",
    "title": "Rolie Polie Olie - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0172049",
+    "tmdb": 2641,
+    "tvdb": 77147,
+    "wikidata": "Q2558605"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10236,7 +12337,12 @@
    "slug": "Rolie_Polie_Olie_-_Ending",
    "title": "Rolie Polie Olie - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0172049",
+    "tmdb": 2641,
+    "tvdb": 77147,
+    "wikidata": "Q2558605"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10251,7 +12357,12 @@
    "slug": "Roll_Out",
    "title": "Roll Out - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0069622",
+    "tmdb": 9949,
+    "tvdb": 363582,
+    "wikidata": "Q7360887"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10266,7 +12377,12 @@
    "slug": "Rollbots",
    "title": "RollBots - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1174020",
+    "tmdb": 17529,
+    "tvdb": 177691,
+    "wikidata": "Q7360861"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10296,7 +12412,11 @@
    "slug": "RollerGames",
    "title": "RollerGames - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0443402",
+    "tvdb": 360472,
+    "wikidata": "Q7361006"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10311,7 +12431,12 @@
    "slug": "Rollerjam",
    "title": "RollerJam - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0482031",
+    "tmdb": 9940,
+    "tvdb": 70834,
+    "wikidata": "Q13582317"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10326,7 +12451,12 @@
    "slug": "Roman_Empire",
    "title": "Roman Empire - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt6233538",
+    "tmdb": 68708,
+    "tvdb": 319594,
+    "wikidata": "Q27856747"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10341,7 +12471,12 @@
    "slug": "Roman_Mysteries",
    "title": "Roman Mysteries - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0808099",
+    "tmdb": 7561,
+    "tvdb": 81444,
+    "wikidata": "Q3234095"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10356,7 +12491,12 @@
    "slug": "Roman_Mysteries_-_CBBC_-_BBC",
    "title": "Roman Mysteries - CBBC - BBC",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0808099",
+    "tmdb": 7561,
+    "tvdb": 81444,
+    "wikidata": "Q3234095"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10401,7 +12541,12 @@
    "slug": "Rome",
    "title": "Rome - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0384766",
+    "tmdb": 1891,
+    "tvdb": 73508,
+    "wikidata": "Q209878"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10416,7 +12561,12 @@
    "slug": "Romeo",
    "title": "Romeo! - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0367403",
+    "tmdb": 4000,
+    "tvdb": 72321,
+    "wikidata": "Q2580573"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10476,7 +12626,11 @@
    "slug": "Romper_Room",
    "title": "Romper Room - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0190196",
+    "tmdb": 10447,
+    "wikidata": "Q11350860"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10491,7 +12645,11 @@
    "slug": "Romper_Room_-_Instrumental",
    "title": "Romper Room - Instrumental",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0190196",
+    "tmdb": 10447,
+    "wikidata": "Q11350860"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10506,7 +12664,11 @@
    "slug": "Romper_Room_-_The_Do-Bee_Song",
    "title": "Romper Room - The Do-Bee Song",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0190196",
+    "tmdb": 10447,
+    "wikidata": "Q11350860"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10521,7 +12683,12 @@
    "slug": "Ronin_Warriors_-_Ending_with_MGM_logo",
    "title": "Ronin Warriors - Ending with MGM logo",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0159933",
+    "tmdb": 35993,
+    "tvdb": 70516,
+    "wikidata": "Q2452412"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10536,7 +12703,12 @@
    "slug": "Ronin_Warriors_-_Opening_1",
    "title": "Ronin Warriors - Opening 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0159933",
+    "tmdb": 35993,
+    "tvdb": 70516,
+    "wikidata": "Q2452412"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10551,7 +12723,12 @@
    "slug": "Ronin_Warriors_-_Opening_2",
    "title": "Ronin Warriors - Opening 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0159933",
+    "tmdb": 35993,
+    "tvdb": 70516,
+    "wikidata": "Q2452412"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10611,7 +12788,12 @@
    "slug": "Rookie_Blue",
    "title": "Rookie Blue - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1442065",
+    "tmdb": 31585,
+    "tvdb": 157631,
+    "wikidata": "Q723"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10626,7 +12808,12 @@
    "slug": "Rookie_Blue_-_Opening_-_Extended",
    "title": "Rookie Blue - Opening - Extended",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1442065",
+    "tmdb": 31585,
+    "tvdb": 157631,
+    "wikidata": "Q723"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10641,7 +12828,12 @@
    "slug": "Rookie_Blue_-_Opening_Theme",
    "title": "Rookie Blue - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1442065",
+    "tmdb": 31585,
+    "tvdb": 157631,
+    "wikidata": "Q723"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10671,7 +12863,12 @@
    "slug": "Rookies_-_Season_1_(The)",
    "title": "The Rookies - Season 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0068126",
+    "tmdb": 988,
+    "tvdb": 72027,
+    "wikidata": "Q1076434"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10701,7 +12898,12 @@
    "slug": "Room_222",
    "title": "Room 222 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0063948",
+    "tmdb": 3783,
+    "tvdb": 73081,
+    "wikidata": "Q1248509"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10716,7 +12918,12 @@
    "slug": "Room_222_-_Closing",
    "title": "Room 222 - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0063948",
+    "tmdb": 3783,
+    "tvdb": 73081,
+    "wikidata": "Q1248509"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10731,7 +12938,12 @@
    "slug": "Room_222_-_Extended_Version",
    "title": "Room 222 - Extended Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0063948",
+    "tmdb": 3783,
+    "tvdb": 73081,
+    "wikidata": "Q1248509"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10761,7 +12973,11 @@
    "slug": "Room_For_One_More",
    "title": "Room for One More - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0055699",
+    "tmdb": 13035,
+    "wikidata": "Q3941172"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10776,7 +12992,11 @@
    "slug": "Room_For_One_More_-_Ending",
    "title": "Room for One More - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0055699",
+    "tmdb": 13035,
+    "wikidata": "Q3941172"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10836,7 +13056,11 @@
    "slug": "Rootie_Kazootie_Club",
    "title": "Rootie Kazootie Club - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0042143",
+    "tmdb": 14192,
+    "wikidata": "Q7366601"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10986,7 +13210,12 @@
    "slug": "Ropers",
    "title": "The Ropers - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078679",
+    "tmdb": 2905,
+    "tvdb": 77757,
+    "wikidata": "Q3790434"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11001,7 +13230,12 @@
    "slug": "Roseanne",
    "title": "Roseanne - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094540",
+    "tmdb": 2706,
+    "tvdb": 77068,
+    "wikidata": "Q575373"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11016,7 +13250,12 @@
    "slug": "Roseanne_-_1988",
    "title": "Roseanne - 1988",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094540",
+    "tmdb": 2706,
+    "tvdb": 77068,
+    "wikidata": "Q575373"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11031,7 +13270,12 @@
    "slug": "Roseanne_-_1988_-_Ending",
    "title": "Roseanne - 1988 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094540",
+    "tmdb": 2706,
+    "tvdb": 77068,
+    "wikidata": "Q575373"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11046,7 +13290,12 @@
    "slug": "Roseanne_-_1988_-_Ending_2",
    "title": "Roseanne - 1988 - Ending 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094540",
+    "tmdb": 2706,
+    "tvdb": 77068,
+    "wikidata": "Q575373"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11061,7 +13310,12 @@
    "slug": "Roseanne_-_1989_-_Ending",
    "title": "Roseanne - 1989 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094540",
+    "tmdb": 2706,
+    "tvdb": 77068,
+    "wikidata": "Q575373"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11076,7 +13330,12 @@
    "slug": "Roseanne_-_1990",
    "title": "Roseanne - 1990",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094540",
+    "tmdb": 2706,
+    "tvdb": 77068,
+    "wikidata": "Q575373"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11091,7 +13350,12 @@
    "slug": "Roseanne_-_1990_-_Ending",
    "title": "Roseanne - 1990 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094540",
+    "tmdb": 2706,
+    "tvdb": 77068,
+    "wikidata": "Q575373"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11106,7 +13370,12 @@
    "slug": "Roseanne_-_1992",
    "title": "Roseanne - 1992",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094540",
+    "tmdb": 2706,
+    "tvdb": 77068,
+    "wikidata": "Q575373"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11121,7 +13390,12 @@
    "slug": "Roseanne_-_1992_-_Ending",
    "title": "Roseanne - 1992 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094540",
+    "tmdb": 2706,
+    "tvdb": 77068,
+    "wikidata": "Q575373"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11136,7 +13410,12 @@
    "slug": "Roseanne_-_1993",
    "title": "Roseanne - 1993",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094540",
+    "tmdb": 2706,
+    "tvdb": 77068,
+    "wikidata": "Q575373"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11151,7 +13430,12 @@
    "slug": "Roseanne_-_1993_-_Ending",
    "title": "Roseanne - 1993 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094540",
+    "tmdb": 2706,
+    "tvdb": 77068,
+    "wikidata": "Q575373"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11166,7 +13450,12 @@
    "slug": "Roseanne_-_1995",
    "title": "The Roseanne Show - 1995",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094540",
+    "tmdb": 2706,
+    "tvdb": 77068,
+    "wikidata": "Q575373"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11181,7 +13470,12 @@
    "slug": "Roseanne_-_1996",
    "title": "The Roseanne Show - 1996",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094540",
+    "tmdb": 2706,
+    "tvdb": 77068,
+    "wikidata": "Q575373"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11196,7 +13490,12 @@
    "slug": "Roseanne_-_Pilot",
    "title": "Roseanne - Pilot",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094540",
+    "tmdb": 2706,
+    "tvdb": 77068,
+    "wikidata": "Q575373"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11211,7 +13510,12 @@
    "slug": "Rosemary_and_Thyme",
    "title": "Rosemary & Thyme - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0377253",
+    "tmdb": 2059,
+    "tvdb": 73033,
+    "wikidata": "Q2715806"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11226,7 +13530,12 @@
    "slug": "Rosemarys_Baby_-_2014_-_Mini-Series",
    "title": "Rosemary's Baby - 2014 - Mini-Series",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3087752",
+    "tmdb": 65813,
+    "tvdb": 276147,
+    "wikidata": "Q16673213"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11256,7 +13565,12 @@
    "slug": "Rosie_and_Jim",
    "title": "Rosie and Jim - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1372179",
+    "tmdb": 449,
+    "tvdb": 262424,
+    "wikidata": "Q7368937"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11271,7 +13585,12 @@
    "slug": "Rosie_and_Jim_-_Original",
    "title": "Rosie and Jim - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1372179",
+    "tmdb": 449,
+    "tvdb": 262424,
+    "wikidata": "Q7368937"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11286,7 +13605,12 @@
    "slug": "Rosie_ODonnell_Show_(The)",
    "title": "The Rosie O'Donnell Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115338",
+    "tmdb": 1503,
+    "tvdb": 72132,
+    "wikidata": "Q3047206"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11301,7 +13625,11 @@
    "slug": "Ross_Kemp_in_Afghanistan",
    "title": "Ross Kemp in Afghanistan - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2056219",
+    "tmdb": 7094,
+    "wikidata": "Q7369447"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11316,7 +13644,12 @@
    "slug": "Roswell",
    "title": "Roswell - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0201391",
+    "tmdb": 4624,
+    "tvdb": 73965,
+    "wikidata": "Q832040"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11331,7 +13664,12 @@
    "slug": "Roswell_-_Cassidy_Mac_-_In_the_Air_Tonight",
    "title": "Roswell - Cassidy_Mac - In the Air Tonight",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0201391",
+    "tmdb": 4624,
+    "tvdb": 73965,
+    "wikidata": "Q832040"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11346,7 +13684,12 @@
    "slug": "Roswell_-_Final_Show",
    "title": "Roswell - Final Show",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0201391",
+    "tmdb": 4624,
+    "tvdb": 73965,
+    "wikidata": "Q832040"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11361,7 +13704,12 @@
    "slug": "Roswell_Conspiracies_Aliens_Myths_and_Legends",
    "title": "Roswell Conspiracies: Aliens, Myths and Legends - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0217772",
+    "tmdb": 4390,
+    "tvdb": 77767,
+    "wikidata": "Q3442900"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11376,7 +13724,12 @@
    "slug": "Roswell_Conspiracies_Aliens_Myths_and_Legends_-_Ending",
    "title": "Roswell Conspiracies: Aliens, Myths and Legends - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0217772",
+    "tmdb": 4390,
+    "tvdb": 77767,
+    "wikidata": "Q3442900"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11391,7 +13744,12 @@
    "slug": "Rotten_Ralph",
    "title": "Rotten Ralph - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0421443",
+    "tmdb": 42797,
+    "tvdb": 343955,
+    "wikidata": "Q7370650"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11406,7 +13764,12 @@
    "slug": "Rotten_Ralph_-_Ending",
    "title": "Rotten Ralph - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0421443",
+    "tmdb": 42797,
+    "tvdb": 343955,
+    "wikidata": "Q7370650"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11451,7 +13814,12 @@
    "slug": "Rough_Diamond",
    "title": "Rough Diamond - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0837017",
+    "tmdb": 5045,
+    "tvdb": 88951,
+    "wikidata": "Q7370814"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11496,7 +13864,12 @@
    "slug": "Roughnecks_Starship_Troopers_Chronicles",
    "title": "Roughnecks: Starship Troopers Chronicles - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0190198",
+    "tmdb": 1890,
+    "tvdb": 78067,
+    "wikidata": "Q1759586"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11511,7 +13884,12 @@
    "slug": "Round_the_Twist",
    "title": "Round the Twist - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0103529",
+    "tmdb": 695,
+    "tvdb": 75677,
+    "wikidata": "Q373426"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11526,7 +13904,12 @@
    "slug": "Round_the_Twist_-_Ending",
    "title": "Round the Twist - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0103529",
+    "tmdb": 695,
+    "tvdb": 75677,
+    "wikidata": "Q373426"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11541,7 +13924,12 @@
    "slug": "Roundhouse",
    "title": "Ma's Roadhouse - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0103530",
+    "tmdb": 6594,
+    "tvdb": 78504,
+    "wikidata": "Q7371253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11556,7 +13944,12 @@
    "slug": "Roundhouse_-_Intro",
    "title": "Ma's Roadhouse - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0103530",
+    "tmdb": 6594,
+    "tvdb": 78504,
+    "wikidata": "Q7371253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11571,7 +13964,12 @@
    "slug": "Rousters_(The)",
    "title": "The Rousters - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0085081",
+    "tmdb": 33012,
+    "tvdb": 77286,
+    "wikidata": "Q7761627"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11586,7 +13984,12 @@
    "slug": "Rousters_-_Ending_(The)",
    "title": "The Rousters - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0085081",
+    "tmdb": 33012,
+    "tvdb": 77286,
+    "wikidata": "Q7761627"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11616,7 +14019,11 @@
    "slug": "Route_66_-_1993",
    "title": "Route 66 - 1993",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106117",
+    "tmdb": 23932,
+    "wikidata": "Q18482946"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11691,7 +14098,12 @@
    "slug": "Rovers_(The)",
    "title": "The Rovers - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0198222",
+    "tmdb": 18436,
+    "tvdb": 345268,
+    "wikidata": "Q3822576"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11706,7 +14118,11 @@
    "slug": "Roxie",
    "title": "Roxie - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0092441",
+    "tmdb": 25629,
+    "wikidata": "Q7372437"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11736,7 +14152,12 @@
    "slug": "Roy_Rogers_Show_(The)",
    "title": "The Roy Rogers Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0043225",
+    "tmdb": 14530,
+    "tvdb": 77296,
+    "wikidata": "Q1977080"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11751,7 +14172,12 @@
    "slug": "Roy_Rogers_Show_-_Ending_(The)",
    "title": "The Roy Rogers Show - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0043225",
+    "tmdb": 14530,
+    "tvdb": 77296,
+    "wikidata": "Q1977080"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11766,7 +14192,12 @@
    "slug": "Roy_Rogers_Show_-_Happy_Trails",
    "title": "The Roy Rogers Show - Happy Trails",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0043225",
+    "tmdb": 14530,
+    "tvdb": 77296,
+    "wikidata": "Q1977080"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11781,7 +14212,12 @@
    "slug": "Roy_Rogers_Show_-_Happy_Trails_-_Short_(The)",
    "title": "The Roy Rogers Show - Happy Trails - Short",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0043225",
+    "tmdb": 14530,
+    "tvdb": 77296,
+    "wikidata": "Q1977080"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11796,7 +14232,12 @@
    "slug": "Roy_Rogers_Show_-_TV_of_the_50s_Version_(The)",
    "title": "The Roy Rogers Show - TV of the 50s Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0043225",
+    "tmdb": 14530,
+    "tvdb": 77296,
+    "wikidata": "Q1977080"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11811,7 +14252,12 @@
    "slug": "Royal_(The)",
    "title": "The Royal - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0313122",
+    "tmdb": 2054,
+    "tvdb": 72038,
+    "wikidata": "Q3353520"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11856,7 +14302,12 @@
    "slug": "Royal_Pains",
    "title": "Royal Pains - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1319735",
+    "tmdb": 18779,
+    "tvdb": 92411,
+    "wikidata": "Q1138359"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11871,7 +14322,12 @@
    "slug": "Royal_Pains_-_Season_2_-_Rap",
    "title": "Royal Pains - Season 2 - Rap",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1319735",
+    "tmdb": 18779,
+    "tvdb": 92411,
+    "wikidata": "Q1138359"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11886,7 +14342,12 @@
    "slug": "Royle_Family_(The)",
    "title": "The Royle Family - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0129711",
+    "tmdb": 4388,
+    "tvdb": 75624,
+    "wikidata": "Q3398704"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11901,7 +14362,12 @@
    "slug": "Rozen_Maiden_-_Duellwalzer",
    "title": "Rozen Maiden - Duellwalzer",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0861287",
+    "tmdb": 42828,
+    "tvdb": 75411,
+    "wikidata": "Q124649505"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11916,7 +14382,12 @@
    "slug": "Rozen_Maiden_-_Full",
    "title": "Rozen Maiden - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0861287",
+    "tmdb": 42828,
+    "tvdb": 75411,
+    "wikidata": "Q124649505"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11931,7 +14402,12 @@
    "slug": "Rozen_Maiden_-_Traumend",
    "title": "Rozen Maiden - Traumend",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0861287",
+    "tmdb": 42828,
+    "tvdb": 75411,
+    "wikidata": "Q124649505"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11946,7 +14422,11 @@
    "slug": "RTL_Boulevard",
    "title": "RTL Boulevard - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0385459",
+    "tmdb": 9586,
+    "wikidata": "Q2195968"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11976,7 +14456,12 @@
    "slug": "RTL_Late_Night",
    "title": "RTL Late Night - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3159540",
+    "tmdb": 283284,
+    "tvdb": 287319,
+    "wikidata": "Q15881102"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11991,7 +14476,11 @@
    "slug": "RTL_Nieuws",
    "title": "RTÉ News: One O'Clock - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 17703,
+    "tvdb": 412009,
+    "wikidata": "Q2089005"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12006,7 +14495,11 @@
    "slug": "RTL_Nieuws_-_2003-2007",
    "title": "RTÉ News: One O'Clock - 2003-2007",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 17703,
+    "tvdb": 412009,
+    "wikidata": "Q2089005"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12021,7 +14514,11 @@
    "slug": "RTL_Nieuws_-_2007-2013",
    "title": "RTÉ News (Late Afternoon) - 2007-2013",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 17703,
+    "tvdb": 412009,
+    "wikidata": "Q2089005"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12066,7 +14563,12 @@
    "slug": "Rubbadubbers",
    "title": "Rubbadubbers - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0390762",
+    "tmdb": 20517,
+    "tvdb": 72335,
+    "wikidata": "Q5223507"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12096,7 +14598,12 @@
    "slug": "Rubicon",
    "title": "Rubicon - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1389371",
+    "tmdb": 30892,
+    "tvdb": 158411,
+    "wikidata": "Q2095316"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12111,7 +14618,12 @@
    "slug": "Rubik_The_Amazing_Cube",
    "title": "Rubik, the Amazing Cube - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0085082",
+    "tmdb": 12386,
+    "tvdb": 76374,
+    "wikidata": "Q4399069"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12126,7 +14638,12 @@
    "slug": "Rubik_The_Amazing_Cube_-_Ending",
    "title": "Rubik, the Amazing Cube - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0085082",
+    "tmdb": 12386,
+    "tvdb": 76374,
+    "wikidata": "Q4399069"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12201,7 +14718,12 @@
    "slug": "Ruby_and_the_Rockits",
    "title": "Ruby & The Rockits - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1318409",
+    "tmdb": 17524,
+    "tvdb": 95791,
+    "wikidata": "Q7376252"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12216,7 +14738,12 @@
    "slug": "Ruby_and_the_Rockits___Where_We_Are_Spose_to_Be",
    "title": "Ruby & The Rockits - Where We Are Spose to Be",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1318409",
+    "tmdb": 17524,
+    "tvdb": 95791,
+    "wikidata": "Q7376252"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12231,7 +14758,12 @@
    "slug": "Ruby_Gloom",
    "title": "Ruby Gloom - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0946601",
+    "tmdb": 14165,
+    "tvdb": 147891,
+    "wikidata": "Q2165339"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12246,7 +14778,12 @@
    "slug": "Ruby_Gloom_-_Misery_-_Stop_It_Right_Now",
    "title": "Ruby Gloom - Misery - Stop It Right Now",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0946601",
+    "tmdb": 14165,
+    "tvdb": 147891,
+    "wikidata": "Q2165339"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12261,7 +14798,12 @@
    "slug": "Ruby_Gloom_-_Misery_-_Whats_The_Big_Deal",
    "title": "Ruby Gloom - Misery - Whats The Big Deal",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0946601",
+    "tmdb": 14165,
+    "tvdb": 147891,
+    "wikidata": "Q2165339"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12276,7 +14818,12 @@
    "slug": "Ruby_Gloom_-_Train_Wreck_Lullaby.tmp",
    "title": "Ruby Gloom - Train Wreck Lullaby.tmp",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0946601",
+    "tmdb": 14165,
+    "tvdb": 147891,
+    "wikidata": "Q2165339"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12306,7 +14853,12 @@
    "slug": "Rude_Awakening",
    "title": "Rude Awakening - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0165057",
+    "tmdb": 3300,
+    "tvdb": 72473,
+    "wikidata": "Q1843954"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12441,7 +14993,12 @@
    "slug": "Rugrats",
    "title": "Rugrats - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0101188",
+    "tmdb": 3022,
+    "tvdb": 77038,
+    "wikidata": "Q304290"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12456,7 +15013,12 @@
    "slug": "Rugrats_-_12_Days_Of_Rugrats",
    "title": "Rugrats - 12 Days Of Rugrats",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0101188",
+    "tmdb": 3022,
+    "tvdb": 77038,
+    "wikidata": "Q304290"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12471,7 +15033,12 @@
    "slug": "Rugrats_-_All_Grown_Up_-_Emika",
    "title": "Rugrats - All Grown Up - Emika",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0101188",
+    "tmdb": 3022,
+    "tvdb": 77038,
+    "wikidata": "Q304290"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12486,7 +15053,12 @@
    "slug": "Rugrats_-_Cynthias_Work_Out",
    "title": "Rugrats - Cynthias Work Out",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0101188",
+    "tmdb": 3022,
+    "tvdb": 77038,
+    "wikidata": "Q304290"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12501,7 +15073,12 @@
    "slug": "Rugrats_-_Ending",
    "title": "Rugrats - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0101188",
+    "tmdb": 3022,
+    "tvdb": 77038,
+    "wikidata": "Q304290"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12516,7 +15093,12 @@
    "slug": "Rugrats_-_Feliz_Navidad",
    "title": "Rugrats - Feliz Navidad",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0101188",
+    "tmdb": 3022,
+    "tvdb": 77038,
+    "wikidata": "Q304290"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12531,7 +15113,12 @@
    "slug": "Rugrats_-_Jingle_Babies",
    "title": "Rugrats - Jingle Babies",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0101188",
+    "tmdb": 3022,
+    "tvdb": 77038,
+    "wikidata": "Q304290"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12546,7 +15133,12 @@
    "slug": "Rugrats_-_Krump_Remix",
    "title": "Rugrats - Krump Remix",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0101188",
+    "tmdb": 3022,
+    "tvdb": 77038,
+    "wikidata": "Q304290"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12561,7 +15153,12 @@
    "slug": "Rugrats_-_Oops_Santa_Got_Stuck",
    "title": "Rugrats - Oops Santa Got Stuck",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0101188",
+    "tmdb": 3022,
+    "tvdb": 77038,
+    "wikidata": "Q304290"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12576,7 +15173,12 @@
    "slug": "Rugrats_-_Tricycle_Not_For_You",
    "title": "Rugrats - Tricycle Not For You",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0101188",
+    "tmdb": 3022,
+    "tvdb": 77038,
+    "wikidata": "Q304290"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12591,7 +15193,12 @@
    "slug": "Rugrats_-_We_Wish_Dat_Today_Was_Christmas",
    "title": "Rugrats - We Wish Dat Today Was Christmas",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0101188",
+    "tmdb": 3022,
+    "tvdb": 77038,
+    "wikidata": "Q304290"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12606,7 +15213,12 @@
    "slug": "Rules_of_Engagement",
    "title": "Rules of Engagement - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0790772",
+    "tmdb": 2755,
+    "tvdb": 79842,
+    "wikidata": "Q498569"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12621,7 +15233,12 @@
    "slug": "Rumpole_of_The_Bailey",
    "title": "Rumpole of the Bailey - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078680",
+    "tmdb": 4123,
+    "tvdb": 72995,
+    "wikidata": "Q2900109"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12636,7 +15253,12 @@
    "slug": "Run_Buddy_Run",
    "title": "Run, Buddy, Run - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0136662",
+    "tmdb": 7392,
+    "tvdb": 71539,
+    "wikidata": "Q3694460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12651,7 +15273,12 @@
    "slug": "Run_For_Your_Life",
    "title": "Run for Your Life - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0058844",
+    "tmdb": 11912,
+    "tvdb": 77310,
+    "wikidata": "Q3298256"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12666,7 +15293,12 @@
    "slug": "Run_For_Your_Life_-_2nd_Version",
    "title": "Run for Your Life - 2nd Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0058844",
+    "tmdb": 11912,
+    "tvdb": 77310,
+    "wikidata": "Q3298256"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12681,7 +15313,12 @@
    "slug": "Run_For_Your_Life_-_Ending",
    "title": "Run for Your Life - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0058844",
+    "tmdb": 11912,
+    "tvdb": 77310,
+    "wikidata": "Q3298256"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12696,7 +15333,12 @@
    "slug": "Run_Joe_Run_-_Season_1",
    "title": "Run, Joe, Run - Season 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0071045",
+    "tmdb": 6102,
+    "tvdb": 278461,
+    "wikidata": "Q3714685"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12711,7 +15353,12 @@
    "slug": "Run_Joe_Run_-_Season_2",
    "title": "Run, Joe, Run - Season 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0071045",
+    "tmdb": 6102,
+    "tvdb": 278461,
+    "wikidata": "Q3714685"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12801,7 +15448,12 @@
    "slug": "Running_the_Halls",
    "title": "Running the Halls - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106118",
+    "tmdb": 2219,
+    "tvdb": 74994,
+    "wikidata": "Q7380053"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12816,7 +15468,12 @@
    "slug": "Runs_House",
    "title": "Run's House - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0470659",
+    "tmdb": 4174,
+    "tvdb": 81249,
+    "wikidata": "Q2268830"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12831,7 +15488,11 @@
    "slug": "Runway",
    "title": "Project Runway - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0264994",
+    "tmdb": 10757,
+    "wikidata": "Q7380137"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12846,7 +15507,12 @@
    "slug": "Rupert",
    "title": "Rupert - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0155445",
+    "tmdb": 9780,
+    "tvdb": 77287,
+    "wikidata": "Q7380248"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -13146,7 +15812,12 @@
    "slug": "Russell_Howards_Good_News",
    "title": "Russell Howard's Good News - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1564698",
+    "tmdb": 30920,
+    "tvdb": 120541,
+    "wikidata": "Q7381571"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -13161,7 +15832,12 @@
    "slug": "Russian_Doll_-_Opening_Theme",
    "title": "Russian Doll - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt7520794",
+    "tmdb": 84977,
+    "tvdb": 356640,
+    "wikidata": "Q55632122"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -13176,7 +15852,11 @@
    "slug": "Russian_Roulette",
    "title": "Russian roulette - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0315055",
+    "tmdb": 10140,
+    "wikidata": "Q866206"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -13191,7 +15871,11 @@
    "slug": "Russian_Roulette_-_End_Title_412",
    "title": "Russian roulette - End Title 412",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0315055",
+    "tmdb": 10140,
+    "wikidata": "Q866206"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -13206,7 +15890,11 @@
    "slug": "Russian_Roulette_-_Final_Round",
    "title": "Russian roulette - Final Round",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0315055",
+    "tmdb": 10140,
+    "wikidata": "Q866206"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -13221,7 +15909,11 @@
    "slug": "Russian_Roulette_-_Full",
    "title": "Russian roulette - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0315055",
+    "tmdb": 10140,
+    "wikidata": "Q866206"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -13236,7 +15928,11 @@
    "slug": "Russian_Roulette_-_Longest_Loop",
    "title": "Russian roulette - Longest Loop",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0315055",
+    "tmdb": 10140,
+    "wikidata": "Q866206"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -13251,7 +15947,11 @@
    "slug": "Russian_Roulette_-_Rock_Intro",
    "title": "Russian roulette - Rock Opening",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0315055",
+    "tmdb": 10140,
+    "wikidata": "Q866206"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -13266,7 +15966,11 @@
    "slug": "Russian_Roulette_-_Season_1_-_Endgame",
    "title": "Russian roulette - Season 1 - Endgame",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0315055",
+    "tmdb": 10140,
+    "wikidata": "Q866206"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -13281,7 +15985,12 @@
    "slug": "Ruth_Rendell_Mysteries_-_1988_(The)",
    "title": "The Ruth Rendell Mysteries - 1988",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0166458",
+    "tmdb": 12188,
+    "tvdb": 77834,
+    "wikidata": "Q3151607"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -13746,7 +16455,10 @@
    "slug": "Ryans_Four",
    "title": "Ryan's Four - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0085084",
+    "wikidata": "Q7383790"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -13761,7 +16473,10 @@
    "slug": "Ryans_Four_-_1983",
    "title": "Ryan's Four - 1983",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0085084",
+    "wikidata": "Q7383790"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -13776,7 +16491,12 @@
    "slug": "Ryans_Hope",
    "title": "Ryan's Hope - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0072559",
+    "tmdb": 515,
+    "tvdb": 70906,
+    "wikidata": "Q1970206"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -13791,7 +16511,12 @@
    "slug": "Ryans_Hope_-_1975",
    "title": "Ryan's Hope - 1975",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0072559",
+    "tmdb": 515,
+    "tvdb": 70906,
+    "wikidata": "Q1970206"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -13806,7 +16531,12 @@
    "slug": "Ryans_Hope_-_1979_-_Ending",
    "title": "Ryan's Hope - 1979 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0072559",
+    "tmdb": 515,
+    "tvdb": 70906,
+    "wikidata": "Q1970206"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -13821,7 +16551,12 @@
    "slug": "Ryans_Hope_-_1980s",
    "title": "Ryan's Hope - 1980s",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0072559",
+    "tmdb": 515,
+    "tvdb": 70906,
+    "wikidata": "Q1970206"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -13836,7 +16571,12 @@
    "slug": "Ryans_Hope_-_1984_-_Closing",
    "title": "Ryan's Hope - 1984 - Closing",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0072559",
+    "tmdb": 515,
+    "tvdb": 70906,
+    "wikidata": "Q1970206"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -13851,7 +16591,12 @@
    "slug": "Ryans_Hope_-_1987_-_Closing",
    "title": "Ryan's Hope - 1987 - Closing",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0072559",
+    "tmdb": 515,
+    "tvdb": 70906,
+    "wikidata": "Q1970206"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -13866,7 +16611,12 @@
    "slug": "Ryans_Hope_-_1988",
    "title": "Ryan's Hope - 1988",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0072559",
+    "tmdb": 515,
+    "tvdb": 70906,
+    "wikidata": "Q1970206"
+   },
    "sources": [
     {
      "provider": "televisiontunes",

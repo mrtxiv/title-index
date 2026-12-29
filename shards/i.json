@@ -21,7 +21,12 @@
    "slug": "I_am_Weasel",
    "title": "I Am Weasel - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0218769",
+    "tmdb": 177,
+    "tvdb": 78272,
+    "wikidata": "Q836579"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -66,7 +71,12 @@
    "slug": "I_Claudius",
    "title": "I, Claudius - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074006",
+    "tmdb": 5487,
+    "tvdb": 71046,
+    "wikidata": "Q135096"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -81,7 +91,12 @@
    "slug": "I_Didnt_Do_It",
    "title": "I Didn't Do It - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2996052",
+    "tmdb": 54327,
+    "tvdb": 270849,
+    "wikidata": "Q13564523"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -96,7 +111,12 @@
    "slug": "I_Didnt_Do_It_-_Season_1",
    "title": "I Didn't Do It - Season 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2996052",
+    "tmdb": 54327,
+    "tvdb": 270849,
+    "wikidata": "Q13564523"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -111,7 +131,12 @@
    "slug": "I_Didnt_Do_It___2014",
    "title": "I Didn't Do It - 2014",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2996052",
+    "tmdb": 54327,
+    "tvdb": 270849,
+    "wikidata": "Q13564523"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -126,7 +151,12 @@
    "slug": "I_Didnt_Know_You_Cared",
    "title": "I Didn't Know You Cared - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0072514",
+    "tmdb": 12268,
+    "tvdb": 74212,
+    "wikidata": "Q5976780"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -141,7 +171,12 @@
    "slug": "I_Didnt_Know_You_Cared_-_Ending",
    "title": "I Didn't Know You Cared - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0072514",
+    "tmdb": 12268,
+    "tvdb": 74212,
+    "wikidata": "Q5976780"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -186,7 +221,12 @@
    "slug": "I_Dream_Of_Jeannie",
    "title": "I Dream of Jeannie - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0058815",
+    "tmdb": 1660,
+    "tvdb": 77388,
+    "wikidata": "Q127337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -201,7 +241,12 @@
    "slug": "I_Dream_of_Jeannie_-_15_Years_Later",
    "title": "I Dream of Jeannie - 15 Years Later",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0058815",
+    "tmdb": 1660,
+    "tvdb": 77388,
+    "wikidata": "Q127337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -216,7 +261,12 @@
    "slug": "I_Dream_of_Jeannie_-_15_Years_Later_-_Ending",
    "title": "I Dream of Jeannie - 15 Years Later - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0058815",
+    "tmdb": 1660,
+    "tvdb": 77388,
+    "wikidata": "Q127337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -231,7 +281,12 @@
    "slug": "I_Dream_of_Jeannie_-_1966",
    "title": "I Dream of Jeannie - 1966",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0058815",
+    "tmdb": 1660,
+    "tvdb": 77388,
+    "wikidata": "Q127337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -246,7 +301,12 @@
    "slug": "I_Dream_of_Jeannie_-_1st_Episode",
    "title": "I Dream of Jeannie - 1st Episode",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0058815",
+    "tmdb": 1660,
+    "tvdb": 77388,
+    "wikidata": "Q127337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -261,7 +321,12 @@
    "slug": "I_Dream_of_Jeannie_-_Cartoon",
    "title": "I Dream of Jeannie - Cartoon",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0058815",
+    "tmdb": 1660,
+    "tvdb": 77388,
+    "wikidata": "Q127337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -276,7 +341,12 @@
    "slug": "I_Dream_of_Jeannie_-_Electric_Days_Electric_Nights",
    "title": "I Dream of Jeannie - Electric Days Electric Nights",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0058815",
+    "tmdb": 1660,
+    "tvdb": 77388,
+    "wikidata": "Q127337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -291,7 +361,12 @@
    "slug": "I_Dream_of_Jeannie_-_Original",
    "title": "I Dream of Jeannie - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0058815",
+    "tmdb": 1660,
+    "tvdb": 77388,
+    "wikidata": "Q127337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -306,7 +381,12 @@
    "slug": "I_Dream_of_Jeannie_-_Remix_-_Boys_Aint_Nothing_But_Trouble",
    "title": "I Dream of Jeannie - Remix - Boys Aint Nothing But Trouble",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0058815",
+    "tmdb": 1660,
+    "tvdb": 77388,
+    "wikidata": "Q127337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -321,7 +401,12 @@
    "slug": "I_Dream_of_Jeannie_-_Remix_-_Girls_Aint_Nothing_But_Trouble",
    "title": "I Dream of Jeannie - Remix - Girls Aint Nothing But Trouble",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0058815",
+    "tmdb": 1660,
+    "tvdb": 77388,
+    "wikidata": "Q127337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -336,7 +421,12 @@
    "slug": "I_Dream_of_Jeannie_-_Season_1",
    "title": "I Dream of Jeannie - Season 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0058815",
+    "tmdb": 1660,
+    "tvdb": 77388,
+    "wikidata": "Q127337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -351,7 +441,12 @@
    "slug": "I_Dream_of_Jeannie_-_Season_2",
    "title": "I Dream of Jeannie - Season 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0058815",
+    "tmdb": 1660,
+    "tvdb": 77388,
+    "wikidata": "Q127337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -366,7 +461,12 @@
    "slug": "I_Dream_of_Jeannie_-_Season_5",
    "title": "I Dream of Jeannie - Season 5",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0058815",
+    "tmdb": 1660,
+    "tvdb": 77388,
+    "wikidata": "Q127337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -381,7 +481,12 @@
    "slug": "I_Dream_of_Jeannie_-_Season_5_-_Ending",
    "title": "I Dream of Jeannie - Season 5 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0058815",
+    "tmdb": 1660,
+    "tvdb": 77388,
+    "wikidata": "Q127337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -396,7 +501,12 @@
    "slug": "I_Dream_of_Jeannie___Remix___Steve_Van_Doren",
    "title": "I Dream of Jeannie - Remix - Steve Van Doren",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0058815",
+    "tmdb": 1660,
+    "tvdb": 77388,
+    "wikidata": "Q127337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -411,7 +521,11 @@
    "slug": "I_Led_3_Lives",
    "title": "I Led 3 Lives - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0045397",
+    "tmdb": 12045,
+    "wikidata": "Q15072823"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -426,7 +540,12 @@
    "slug": "I_Live_With_Models",
    "title": "I Live with Models - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt4214468",
+    "tmdb": 62090,
+    "tvdb": 292478,
+    "wikidata": "Q19880562"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -471,7 +590,12 @@
    "slug": "I_Love_Lucy",
    "title": "I Love Lucy - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0043208",
+    "tmdb": 2730,
+    "tvdb": 70584,
+    "wikidata": "Q181943"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -486,7 +610,12 @@
    "slug": "I_Love_Lucy_-_1952-1953_-_Ending",
    "title": "I Love Lucy - 1952-1953 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0043208",
+    "tmdb": 2730,
+    "tvdb": 70584,
+    "wikidata": "Q181943"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -501,7 +630,12 @@
    "slug": "I_love_Lucy_-_Basic",
    "title": "I Love Lucy - Basic",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0043208",
+    "tmdb": 2730,
+    "tvdb": 70584,
+    "wikidata": "Q181943"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -516,7 +650,12 @@
    "slug": "I_Love_Lucy_-_Desi_Arnez",
    "title": "I Love Lucy - Desi Arnez",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0043208",
+    "tmdb": 2730,
+    "tvdb": 70584,
+    "wikidata": "Q181943"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -531,7 +670,12 @@
    "slug": "I_Love_Lucy_-_Ending",
    "title": "I Love Lucy - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0043208",
+    "tmdb": 2730,
+    "tvdb": 70584,
+    "wikidata": "Q181943"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -546,7 +690,12 @@
    "slug": "I_Love_Lucy_-_Original",
    "title": "I Love Lucy - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0043208",
+    "tmdb": 2730,
+    "tvdb": 70584,
+    "wikidata": "Q181943"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -561,7 +710,12 @@
    "slug": "I_Love_Lucy_-_Steel_Guitar",
    "title": "I Love Lucy - Steel Guitar",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0043208",
+    "tmdb": 2730,
+    "tvdb": 70584,
+    "wikidata": "Q181943"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -576,7 +730,12 @@
    "slug": "I_Love_Lucy_-_Sung_by_Desi_Arnaz",
    "title": "I Love Lucy - Sung by Desi Arnaz",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0043208",
+    "tmdb": 2730,
+    "tvdb": 70584,
+    "wikidata": "Q181943"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -591,7 +750,12 @@
    "slug": "I_Love_Lucy_-_Sung_by_Desi_Arnez",
    "title": "I Love Lucy - Sung by Desi Arnez",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0043208",
+    "tmdb": 2730,
+    "tvdb": 70584,
+    "wikidata": "Q181943"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -606,7 +770,12 @@
    "slug": "I_Love_Money",
    "title": "I Love Money - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1229295",
+    "tmdb": 8560,
+    "tvdb": 83973,
+    "wikidata": "Q948898"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -621,7 +790,12 @@
    "slug": "I_Married_a_Princess",
    "title": "I Married a Princess - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0447591",
+    "tmdb": 11126,
+    "tvdb": 75420,
+    "wikidata": "Q11900028"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -636,7 +810,12 @@
    "slug": "I_Married_Dora",
    "title": "I Married Dora - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0092377",
+    "tmdb": 10030,
+    "tvdb": 71822,
+    "wikidata": "Q16996338"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -651,7 +830,12 @@
    "slug": "I_Married_Joan",
    "title": "I Married Joan - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0044269",
+    "tmdb": 14454,
+    "tvdb": 77326,
+    "wikidata": "Q936900"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -666,7 +850,12 @@
    "slug": "I_Married_Joan_-_With_Voiceover",
    "title": "I Married Joan - With Voiceover",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0044269",
+    "tmdb": 14454,
+    "tvdb": 77326,
+    "wikidata": "Q936900"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -756,7 +945,12 @@
    "slug": "I_Survived_a_Japanese_Game_Show",
    "title": "I Survived a Japanese Game Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1233427",
+    "tmdb": 7345,
+    "tvdb": 82228,
+    "wikidata": "Q648546"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -771,7 +965,12 @@
    "slug": "I_Think_You_Should_Leave_with_Tim_Robinson_-_Opening_Theme",
    "title": "I Think You Should Leave with Tim Robinson - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt10050772",
+    "tmdb": 88728,
+    "tvdb": 362753,
+    "wikidata": "Q63689230"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -921,7 +1120,12 @@
    "slug": "Ice_Road_Truckers",
    "title": "Ice Road Truckers - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1068912",
+    "tmdb": 3780,
+    "tvdb": 80273,
+    "wikidata": "Q702432"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -966,7 +1170,12 @@
    "slug": "Ichabod_And_Me",
    "title": "Ichabod and Me - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0054548",
+    "tmdb": 8157,
+    "tvdb": 76564,
+    "wikidata": "Q5986026"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -981,7 +1190,12 @@
    "slug": "Ichabod_And_Me_-_Bumper",
    "title": "Ichabod and Me - Bumper",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0054548",
+    "tmdb": 8157,
+    "tvdb": 76564,
+    "wikidata": "Q5986026"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -996,7 +1210,12 @@
    "slug": "Ichabod_And_Me_-_Ending",
    "title": "Ichabod and Me - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0054548",
+    "tmdb": 8157,
+    "tvdb": 76564,
+    "wikidata": "Q5986026"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1011,7 +1230,12 @@
    "slug": "Ichabod_And_Me_-_Pilot_-_Ending",
    "title": "Ichabod and Me - Pilot - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0054548",
+    "tmdb": 8157,
+    "tvdb": 76564,
+    "wikidata": "Q5986026"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1041,7 +1265,12 @@
    "slug": "Ideal_-_Ending",
    "title": "Ideal - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0417332",
+    "tmdb": 1467,
+    "tvdb": 74345,
+    "wikidata": "Q1765783"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1056,7 +1285,12 @@
    "slug": "Ideal_-_Opening",
    "title": "Ideal - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0417332",
+    "tmdb": 1467,
+    "tvdb": 74345,
+    "wikidata": "Q1765783"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1071,7 +1305,12 @@
    "slug": "Ideal_-_Slipstream_-_Psycho_Paul",
    "title": "Ideal - Slipstream - Psycho Paul",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0417332",
+    "tmdb": 1467,
+    "tvdb": 74345,
+    "wikidata": "Q1765783"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1101,7 +1340,12 @@
    "slug": "IGPX",
    "title": "IGPX - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0487183",
+    "tmdb": 34690,
+    "tvdb": 80391,
+    "wikidata": "Q596883"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1116,7 +1360,11 @@
    "slug": "Ik_Hou_Van_Holland",
    "title": "Ik Hou van Holland - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1201796",
+    "tmdb": 205418,
+    "wikidata": "Q2584110"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1131,7 +1379,12 @@
    "slug": "Ikki_Tousen",
    "title": "Ikki Tousen - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0486171",
+    "tmdb": 37584,
+    "tvdb": 80158,
+    "wikidata": "Q131993937"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1146,7 +1399,12 @@
    "slug": "Ikki_Tousen_-_Ending",
    "title": "Ikki Tousen - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0486171",
+    "tmdb": 37584,
+    "tvdb": 80158,
+    "wikidata": "Q131993937"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1206,7 +1464,12 @@
    "slug": "Ill_Fly_Away",
    "title": "I'll Fly Away - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0101124",
+    "tmdb": 4565,
+    "tvdb": 74398,
+    "wikidata": "Q1248095"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1236,7 +1499,12 @@
    "slug": "Im_a_Big_Girl_Now",
    "title": "I'm a Big Girl Now - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0080232",
+    "tmdb": 31102,
+    "tvdb": 77797,
+    "wikidata": "Q5966922"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1326,7 +1594,12 @@
    "slug": "Im_Alan_Partridge",
    "title": "I'm Alan Partridge - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0129690",
+    "tmdb": 1073,
+    "tvdb": 76605,
+    "wikidata": "Q11787820"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1341,7 +1614,12 @@
    "slug": "Im_Angesicht_des_Verbrechens",
    "title": "Im Angesicht des Verbrechens - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1223917",
+    "tmdb": 37131,
+    "tvdb": 160331,
+    "wikidata": "Q1659301"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1356,7 +1634,12 @@
    "slug": "Im_Dickens_Hes_Fenster",
    "title": "I'm Dickens... He's Fenster - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0055679",
+    "tmdb": 20982,
+    "tvdb": 77564,
+    "wikidata": "Q5966207"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1371,7 +1654,12 @@
    "slug": "Im_In_The_Band",
    "title": "I'm in the Band - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1433495",
+    "tmdb": 21650,
+    "tvdb": 128681,
+    "wikidata": "Q18925"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1386,7 +1674,12 @@
    "slug": "Im_In_The_Band_-_Ending",
    "title": "I'm in the Band - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1433495",
+    "tmdb": 21650,
+    "tvdb": 128681,
+    "wikidata": "Q18925"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1401,7 +1694,12 @@
    "slug": "Im_With_Stupid",
    "title": "I'm with Stupid - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0446715",
+    "tmdb": 3096,
+    "tvdb": 82766,
+    "wikidata": "Q5967158"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1416,7 +1714,12 @@
    "slug": "Imagination_Movers",
    "title": "Imagination Movers - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1101237",
+    "tmdb": 30916,
+    "tvdb": 85568,
+    "wikidata": "Q941517"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1431,7 +1734,12 @@
    "slug": "Imagination_Movers_-_7_Days_a_Week",
    "title": "Imagination Movers - 7 Days a Week",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1101237",
+    "tmdb": 30916,
+    "tvdb": 85568,
+    "wikidata": "Q941517"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1446,7 +1754,12 @@
    "slug": "Imagination_Movers_-_90_Seconds",
    "title": "Imagination Movers - 90 Seconds",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1101237",
+    "tmdb": 30916,
+    "tvdb": 85568,
+    "wikidata": "Q941517"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1461,7 +1774,12 @@
    "slug": "Imagination_Movers_-_Calling_All_Movers",
    "title": "Imagination Movers - Calling All Movers",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1101237",
+    "tmdb": 30916,
+    "tvdb": 85568,
+    "wikidata": "Q941517"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1476,7 +1794,12 @@
    "slug": "Imagination_Movers_-_Can_You_Do_It",
    "title": "Imagination Movers - Can You Do It",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1101237",
+    "tmdb": 30916,
+    "tvdb": 85568,
+    "wikidata": "Q941517"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1491,7 +1814,12 @@
    "slug": "Imagination_Movers_-_Can_You_Just_Do_It",
    "title": "Imagination Movers - Can You Just Do It",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1101237",
+    "tmdb": 30916,
+    "tvdb": 85568,
+    "wikidata": "Q941517"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1506,7 +1834,12 @@
    "slug": "Imagination_Movers_-_Farm",
    "title": "Imagination Movers - Farm",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1101237",
+    "tmdb": 30916,
+    "tvdb": 85568,
+    "wikidata": "Q941517"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1521,7 +1854,12 @@
    "slug": "Imagination_Movers_-_I_Want_My_Mommy",
    "title": "Imagination Movers - I Want My Mommy",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1101237",
+    "tmdb": 30916,
+    "tvdb": 85568,
+    "wikidata": "Q941517"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1536,7 +1874,12 @@
    "slug": "Imagination_Movers_-_Long",
    "title": "Imagination Movers - Long",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1101237",
+    "tmdb": 30916,
+    "tvdb": 85568,
+    "wikidata": "Q941517"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1551,7 +1894,12 @@
    "slug": "Imagination_Movers_-_Mover_Music",
    "title": "Imagination Movers - Mover Music",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1101237",
+    "tmdb": 30916,
+    "tvdb": 85568,
+    "wikidata": "Q941517"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1566,7 +1914,12 @@
    "slug": "Imagination_Movers_-_Seven_Days",
    "title": "Imagination Movers - Seven Days",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1101237",
+    "tmdb": 30916,
+    "tvdb": 85568,
+    "wikidata": "Q941517"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1581,7 +1934,12 @@
    "slug": "Imagination_Movers_-_Shakable_You",
    "title": "Imagination Movers - Shakable You",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1101237",
+    "tmdb": 30916,
+    "tvdb": 85568,
+    "wikidata": "Q941517"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1596,7 +1954,12 @@
    "slug": "Imagination_Movers_-_Take_Your_Medicine",
    "title": "Imagination Movers - Take Your Medicine",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1101237",
+    "tmdb": 30916,
+    "tvdb": 85568,
+    "wikidata": "Q941517"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1611,7 +1974,12 @@
    "slug": "Imagination_Movers___Brainstorming",
    "title": "Imagination Movers - Brainstorming",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1101237",
+    "tmdb": 30916,
+    "tvdb": 85568,
+    "wikidata": "Q941517"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1626,7 +1994,10 @@
    "slug": "Imagine_Island",
    "title": "BYU Television International - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1530738",
+    "wikidata": "Q6002715"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1731,7 +2102,12 @@
    "slug": "Impressions_Show_with_Culshaw_and_Stephenson_-_Hello_Song",
    "title": "The Impressions Show with Culshaw and Stephenson - Hello Song",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1546347",
+    "tmdb": 31358,
+    "tvdb": 121991,
+    "wikidata": "Q7741630"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1776,7 +2152,12 @@
    "slug": "In_a_Heartbeat",
    "title": "In a Heartbeat - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0239174",
+    "tmdb": 2733,
+    "tvdb": 78364,
+    "wikidata": "Q2010287"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1791,7 +2172,12 @@
    "slug": "In_a_Heartbeat_-_Ending",
    "title": "In a Heartbeat - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0239174",
+    "tmdb": 2733,
+    "tvdb": 78364,
+    "wikidata": "Q2010287"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1806,7 +2192,12 @@
    "slug": "In_Living_Color",
    "title": "In Living Color - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098830",
+    "tmdb": 4415,
+    "tvdb": 78441,
+    "wikidata": "Q2438494"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1821,7 +2212,12 @@
    "slug": "In_Living_Color_-_Season_1",
    "title": "In Living Color - Season 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098830",
+    "tmdb": 4415,
+    "tvdb": 78441,
+    "wikidata": "Q2438494"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1836,7 +2232,12 @@
    "slug": "In_Living_Color_-_Season_1_-_Remix",
    "title": "In Living Color - Season 1 - Remix",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098830",
+    "tmdb": 4415,
+    "tvdb": 78441,
+    "wikidata": "Q2438494"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1851,7 +2252,12 @@
    "slug": "In_Living_Color_-_Season_3",
    "title": "In Living Color - Season 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098830",
+    "tmdb": 4415,
+    "tvdb": 78441,
+    "wikidata": "Q2438494"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1866,7 +2272,12 @@
    "slug": "In_Living_Color_-_Season_3_and_4_-_Instrumental",
    "title": "In Living Color - Season 3 and 4 - Instrumental",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098830",
+    "tmdb": 4415,
+    "tvdb": 78441,
+    "wikidata": "Q2438494"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1881,7 +2292,12 @@
    "slug": "In_Living_Color_-_Season_4",
    "title": "In Living Color - Season 4",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098830",
+    "tmdb": 4415,
+    "tvdb": 78441,
+    "wikidata": "Q2438494"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1896,7 +2312,12 @@
    "slug": "In_Living_Color_-_Season_5",
    "title": "In Living Color - Season 5",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098830",
+    "tmdb": 4415,
+    "tvdb": 78441,
+    "wikidata": "Q2438494"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1911,7 +2332,12 @@
    "slug": "In_Loving_Memory",
    "title": "In Loving Memory - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0063913",
+    "tmdb": 2565,
+    "tvdb": 71837,
+    "wikidata": "Q3795096"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1926,7 +2352,11 @@
    "slug": "In_Melbourne_Tonight___Graham_Kennedy",
    "title": "In Melbourne Tonight - Graham Kennedy",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0266150",
+    "tmdb": 11711,
+    "wikidata": "Q17007604"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2031,7 +2461,12 @@
    "slug": "In_Search_of_The_Trojan_War_-_Trojan_Theme",
    "title": "In Search of the Trojan War - Trojan Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409571",
+    "tmdb": 27777,
+    "tvdb": 79613,
+    "wikidata": "Q14954440"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2061,7 +2496,12 @@
    "slug": "In_Sickness_and_In_Health",
    "title": "In Sickness and in Health - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088541",
+    "tmdb": 3316,
+    "tvdb": 83543,
+    "wikidata": "Q17103697"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2076,7 +2516,12 @@
    "slug": "In_The_Club",
    "title": "In the Club - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3428478",
+    "tmdb": 61447,
+    "tvdb": 284271,
+    "wikidata": "Q16994842"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2091,7 +2536,12 @@
    "slug": "In_The_Heat_Of_The_Night",
    "title": "In the Heat of the Night - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094484",
+    "tmdb": 862,
+    "tvdb": 77607,
+    "wikidata": "Q1247708"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2106,7 +2556,12 @@
    "slug": "In_The_Heat_Of_The_Night_-_1993",
    "title": "In the Heat of the Night - 1993",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094484",
+    "tmdb": 862,
+    "tvdb": 77607,
+    "wikidata": "Q1247708"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2136,7 +2591,12 @@
    "slug": "In_the_Night_Garden",
    "title": "In the Night Garden... - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0896228",
+    "tmdb": 3048,
+    "tvdb": 81749,
+    "wikidata": "Q496021"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2151,7 +2611,12 @@
    "slug": "In_the_Night_Garden_-_Iggle_Piggle",
    "title": "In the Night Garden... - Iggle Piggle",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0896228",
+    "tmdb": 3048,
+    "tvdb": 81749,
+    "wikidata": "Q496021"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2166,7 +2631,12 @@
    "slug": "In_The_Night_Garden_-_Makka_Pakka",
    "title": "In the Night Garden... - Makka Pakka",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0896228",
+    "tmdb": 3048,
+    "tvdb": 81749,
+    "wikidata": "Q496021"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2181,7 +2651,12 @@
    "slug": "In_the_Night_Garden_-_Upsy_Daisy",
    "title": "In the Night Garden... - Upsy Daisy",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0896228",
+    "tmdb": 3048,
+    "tvdb": 81749,
+    "wikidata": "Q496021"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2211,7 +2686,12 @@
    "slug": "In_Treatment",
    "title": "In Treatment - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0835434",
+    "tmdb": 14069,
+    "tvdb": 81248,
+    "wikidata": "Q1465636"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2226,7 +2706,12 @@
    "slug": "In_With_the_Flynns",
    "title": "In with the Flynns - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1958752",
+    "tmdb": 39504,
+    "tvdb": 249242,
+    "wikidata": "Q6013138"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2241,7 +2726,12 @@
    "slug": "Inazuma_Eleven_-_Ending_3",
    "title": "Inazuma Eleven - Ending 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2189248",
+    "tmdb": 42912,
+    "tvdb": 146401,
+    "wikidata": "Q102283726"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2256,7 +2746,12 @@
    "slug": "Inazuma_Eleven_-_Ending_4",
    "title": "Inazuma Eleven - Ending 4",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2189248",
+    "tmdb": 42912,
+    "tvdb": 146401,
+    "wikidata": "Q102283726"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2271,7 +2766,12 @@
    "slug": "Inazuma_Eleven_-_Ending_4-_Full",
    "title": "Inazuma Eleven - Ending 4- Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2189248",
+    "tmdb": 42912,
+    "tvdb": 146401,
+    "wikidata": "Q102283726"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2286,7 +2786,12 @@
    "slug": "Inazuma_Eleven_-_Ending_5",
    "title": "Inazuma Eleven - Ending 5",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2189248",
+    "tmdb": 42912,
+    "tvdb": 146401,
+    "wikidata": "Q102283726"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2301,7 +2806,12 @@
    "slug": "Inazuma_Eleven_-_Ending_5_-_Full",
    "title": "Inazuma Eleven - Ending 5 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2189248",
+    "tmdb": 42912,
+    "tvdb": 146401,
+    "wikidata": "Q102283726"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2316,7 +2826,12 @@
    "slug": "Inazuma_Eleven_-_Opening_1_-_Full",
    "title": "Inazuma Eleven - Opening 1 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2189248",
+    "tmdb": 42912,
+    "tvdb": 146401,
+    "wikidata": "Q102283726"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2331,7 +2846,12 @@
    "slug": "Inazuma_Eleven_-_Opening_1_-_Full_DS",
    "title": "Inazuma Eleven - Opening 1 - Full DS",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2189248",
+    "tmdb": 42912,
+    "tvdb": 146401,
+    "wikidata": "Q102283726"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2346,7 +2866,12 @@
    "slug": "Inazuma_Eleven_-_Opening_2",
    "title": "Inazuma Eleven - Opening 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2189248",
+    "tmdb": 42912,
+    "tvdb": 146401,
+    "wikidata": "Q102283726"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2361,7 +2886,12 @@
    "slug": "Inazuma_Eleven_-_Opening_2_-_Full",
    "title": "Inazuma Eleven - Opening 2 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2189248",
+    "tmdb": 42912,
+    "tvdb": 146401,
+    "wikidata": "Q102283726"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2376,7 +2906,12 @@
    "slug": "Inazuma_Eleven_-_Opening_2_V2",
    "title": "Inazuma Eleven - Opening 2 V2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2189248",
+    "tmdb": 42912,
+    "tvdb": 146401,
+    "wikidata": "Q102283726"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2391,7 +2926,12 @@
    "slug": "Inazuma_Eleven_-_Opening_3",
    "title": "Inazuma Eleven - Opening 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2189248",
+    "tmdb": 42912,
+    "tvdb": 146401,
+    "wikidata": "Q102283726"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2406,7 +2946,12 @@
    "slug": "Inazuma_Eleven_-_Opening_3_-_Full",
    "title": "Inazuma Eleven - Opening 3 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2189248",
+    "tmdb": 42912,
+    "tvdb": 146401,
+    "wikidata": "Q102283726"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2421,7 +2966,12 @@
    "slug": "Inazuma_Eleven_-_Opening_4",
    "title": "Inazuma Eleven - Opening 4",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2189248",
+    "tmdb": 42912,
+    "tvdb": 146401,
+    "wikidata": "Q102283726"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2436,7 +2986,12 @@
    "slug": "Inazuma_Eleven_-_Opening_4_-_Full",
    "title": "Inazuma Eleven - Opening 4 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2189248",
+    "tmdb": 42912,
+    "tvdb": 146401,
+    "wikidata": "Q102283726"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2451,7 +3006,12 @@
    "slug": "Inazuma_Eleven_-_Opening_5",
    "title": "Inazuma Eleven - Opening 5",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2189248",
+    "tmdb": 42912,
+    "tvdb": 146401,
+    "wikidata": "Q102283726"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2466,7 +3026,12 @@
    "slug": "Inazuma_Eleven_-_Opening_5_-_Full",
    "title": "Inazuma Eleven - Opening 5 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2189248",
+    "tmdb": 42912,
+    "tvdb": 146401,
+    "wikidata": "Q102283726"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2481,7 +3046,12 @@
    "slug": "Inazuma_Eleven_-_Opening_6",
    "title": "Inazuma Eleven - Opening 6",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2189248",
+    "tmdb": 42912,
+    "tvdb": 146401,
+    "wikidata": "Q102283726"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2496,7 +3066,12 @@
    "slug": "Inazuma_Eleven_-_Opening_6_-_Full",
    "title": "Inazuma Eleven - Opening 6 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2189248",
+    "tmdb": 42912,
+    "tvdb": 146401,
+    "wikidata": "Q102283726"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2511,7 +3086,12 @@
    "slug": "Inazuma_Eleven_-_Opening_6_-_Full_-_Bokura_no_Goal",
    "title": "Inazuma Eleven - Opening 6 - Full - Bokura no Goal",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2189248",
+    "tmdb": 42912,
+    "tvdb": 146401,
+    "wikidata": "Q102283726"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2526,7 +3106,12 @@
    "slug": "Inbetweeners_(The)",
    "title": "The Inbetweeners - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1220617",
+    "tmdb": 7317,
+    "tvdb": 81950,
+    "wikidata": "Q978011"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2556,7 +3141,12 @@
    "slug": "Inch-High_Private_Eye",
    "title": "Inch High, Private Eye - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0069595",
+    "tmdb": 10475,
+    "tvdb": 76211,
+    "wikidata": "Q548103"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2571,7 +3161,12 @@
    "slug": "Inch_High_Private_Eye",
    "title": "Inch High, Private Eye - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0069595",
+    "tmdb": 10475,
+    "tvdb": 76211,
+    "wikidata": "Q548103"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2586,7 +3181,12 @@
    "slug": "Inch_High_Private_Eye_-_Ending",
    "title": "Inch High, Private Eye - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0069595",
+    "tmdb": 10475,
+    "tvdb": 76211,
+    "wikidata": "Q548103"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2601,7 +3201,12 @@
    "slug": "Income_Property",
    "title": "Income Property - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1891095",
+    "tmdb": 17405,
+    "tvdb": 233341,
+    "wikidata": "Q6015000"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2616,7 +3221,12 @@
    "slug": "Increasingly_Poor_Decisions_of_Todd_Margaret_(The)",
    "title": "The Increasingly Poor Decisions of Todd Margaret - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1695989",
+    "tmdb": 33858,
+    "tvdb": 140681,
+    "wikidata": "Q7741713"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2631,7 +3241,10 @@
    "slug": "Incredible_Games",
    "title": "Incredible Games - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0815403",
+    "wikidata": "Q16994882"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2706,7 +3319,12 @@
    "slug": "Incredible_Hulk_-_1966_(The)",
    "title": "The Incredible Hulk - 1966",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0206488",
+    "tmdb": 243622,
+    "tvdb": 74742,
+    "wikidata": "Q4495093"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2766,7 +3384,12 @@
    "slug": "Incredible_Hulk_-_1978-1982",
    "title": "The Incredible Hulk - 1978-1982",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083430",
+    "tmdb": 11328,
+    "tvdb": 72215,
+    "wikidata": "Q1421795"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2781,7 +3404,12 @@
    "slug": "Incredible_Hulk_-_Cartoon_1982",
    "title": "The Incredible Hulk - Cartoon 1982",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083430",
+    "tmdb": 11328,
+    "tvdb": 72215,
+    "wikidata": "Q1421795"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2946,7 +3574,12 @@
    "slug": "Independent_Lens",
    "title": "Independent Lens - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0486531",
+    "tmdb": 14976,
+    "tvdb": 84082,
+    "wikidata": "Q15036230"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2961,7 +3594,12 @@
    "slug": "Independent_Lens_-_Ending",
    "title": "Independent Lens - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0486531",
+    "tmdb": 14976,
+    "tvdb": 84082,
+    "wikidata": "Q15036230"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2991,7 +3629,12 @@
    "slug": "Indian_Summers___Opening",
    "title": "Indian Summers - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3706628",
+    "tmdb": 62088,
+    "tvdb": 290342,
+    "wikidata": "Q19363491"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3096,7 +3739,11 @@
    "slug": "Indoor_League___Waiting_for_You___Andre_Brasseur",
    "title": "Dwars door de Lage Landen - Waiting for You - Andre Brasseur",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0266151",
+    "tvdb": 84123,
+    "wikidata": "Q7741907"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3111,7 +3758,12 @@
    "slug": "Inhumanoids_(The)",
    "title": "Inhumanoids - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090457",
+    "tmdb": 218,
+    "tvdb": 71687,
+    "wikidata": "Q1663526"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3171,7 +3823,12 @@
    "slug": "Ink_-_W.G._Snuffy_Walden",
    "title": "Ink - W.G. Snuffy Walden",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115216",
+    "tmdb": 138,
+    "tvdb": 77769,
+    "wikidata": "Q6034473"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3186,7 +3843,12 @@
    "slug": "Ink_Thief_(The)",
    "title": "The Ink Thief - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0380908",
+    "tmdb": 43952,
+    "tvdb": 414367,
+    "wikidata": "Q7742054"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3231,7 +3893,10 @@
    "slug": "Inquizition",
    "title": "Inquisition - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0295784",
+    "wikidata": "Q6036939"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3246,7 +3911,12 @@
    "slug": "InSecurity",
    "title": "InSecurity - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1691602",
+    "tmdb": 34938,
+    "tvdb": 217961,
+    "wikidata": "Q6008823"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3261,7 +3931,12 @@
    "slug": "InSecurity_-_Ending",
    "title": "InSecurity - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1691602",
+    "tmdb": 34938,
+    "tvdb": 217961,
+    "wikidata": "Q6008823"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3276,7 +3951,12 @@
    "slug": "Inside_-_2005_(The)",
    "title": "The Inside - 2005",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0412148",
+    "tmdb": 5339,
+    "tvdb": 73256,
+    "wikidata": "Q377738"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3291,7 +3971,12 @@
    "slug": "Inside_Edition",
    "title": "Inside Edition - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0166442",
+    "tmdb": 1148,
+    "tvdb": 78023,
+    "wikidata": "Q3151548"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3306,7 +3991,12 @@
    "slug": "Inside_Edition_-_Ending",
    "title": "Inside Edition - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0166442",
+    "tmdb": 1148,
+    "tvdb": 78023,
+    "wikidata": "Q3151548"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3351,7 +4041,12 @@
    "slug": "Inside_No_9_-_Opening_-_Extended",
    "title": "Inside No. 9 - Opening - Extended",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2674806",
+    "tmdb": 61746,
+    "tvdb": 276840,
+    "wikidata": "Q15831601"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3366,7 +4061,12 @@
    "slug": "Inside_No_9_-_Opening_Theme",
    "title": "Inside No. 9 - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2674806",
+    "tmdb": 61746,
+    "tvdb": 276840,
+    "wikidata": "Q15831601"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3396,7 +4096,12 @@
    "slug": "Inside_the_Actors_Studio",
    "title": "Inside the Actors Studio - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0169455",
+    "tmdb": 217,
+    "tvdb": 72614,
+    "wikidata": "Q1144268"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3411,7 +4116,12 @@
    "slug": "Inside_the_Actors_Studio_-_2",
    "title": "Inside the Actors Studio - 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0169455",
+    "tmdb": 217,
+    "tvdb": 72614,
+    "wikidata": "Q1144268"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3426,7 +4136,12 @@
    "slug": "Inside_the_Actors_Studio_-_Ending",
    "title": "Inside the Actors Studio - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0169455",
+    "tmdb": 217,
+    "tvdb": 72614,
+    "wikidata": "Q1144268"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3441,7 +4156,11 @@
    "slug": "Insiders_(The)",
    "title": "The Insiders - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088542",
+    "tmdb": 8960,
+    "wikidata": "Q3799135"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3456,7 +4175,11 @@
    "slug": "Insiders_-_Ending_(The)",
    "title": "The Insiders - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088542",
+    "tmdb": 8960,
+    "wikidata": "Q3799135"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3486,7 +4209,12 @@
    "slug": "Insomniac_with_Dave_Attell",
    "title": "Insomniac with Dave Attell - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0292805",
+    "tmdb": 29407,
+    "tvdb": 78168,
+    "wikidata": "Q16157832"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3546,7 +4274,12 @@
    "slug": "Inspector_Alleyn_Mysteries",
    "title": "The Inspector Alleyn Mysteries - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106084",
+    "tmdb": 20767,
+    "tvdb": 77372,
+    "wikidata": "Q7742161"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3636,7 +4369,12 @@
    "slug": "Inspector_Gadgets_Field_Trip_-_Opening",
    "title": "Field Trip Starring Inspector Gadget - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0262963",
+    "tmdb": 11618,
+    "tvdb": 314192,
+    "wikidata": "Q956298"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3666,7 +4404,12 @@
    "slug": "Inspector_Lynley_Mysteries_(The)",
    "title": "The Inspector Lynley Mysteries - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988820",
+    "tmdb": 1167,
+    "tvdb": 78774,
+    "wikidata": "Q984207"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3681,7 +4424,12 @@
    "slug": "Inspector_Lynley_Mysteries_-_Ending_(The)",
    "title": "The Inspector Lynley Mysteries - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988820",
+    "tmdb": 1167,
+    "tvdb": 78774,
+    "wikidata": "Q984207"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3696,7 +4444,12 @@
    "slug": "Inspector_Morse",
    "title": "Inspector Morse - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0092379",
+    "tmdb": 3476,
+    "tvdb": 76582,
+    "wikidata": "Q2685847"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3711,7 +4464,12 @@
    "slug": "Inspector_Morse_-_Finale",
    "title": "Inspector Morse - Finale",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0092379",
+    "tmdb": 3476,
+    "tvdb": 76582,
+    "wikidata": "Q2685847"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3726,7 +4484,12 @@
    "slug": "Inspector_Rex",
    "title": "Kommissar Rex - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0108829",
+    "tmdb": 994,
+    "tvdb": 80840,
+    "wikidata": "Q500032"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3786,7 +4549,12 @@
    "slug": "Intelligence_-_2014_-_French",
    "title": "Intelligence - 2014 - French",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2693776",
+    "tmdb": 50628,
+    "tvdb": 267260,
+    "wikidata": "Q13415854"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3801,7 +4569,12 @@
    "slug": "Intelligence__-_2014__-_Ending",
    "title": "Intelligence - 2014 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2693776",
+    "tmdb": 50628,
+    "tvdb": 267260,
+    "wikidata": "Q13415854"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3831,7 +4604,12 @@
    "slug": "Interceptor_(The)",
    "title": "Interceptor - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3654614",
+    "tmdb": 62929,
+    "tvdb": 296235,
+    "wikidata": "Q16994985"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3936,7 +4714,12 @@
    "slug": "Interns_(The)",
    "title": "The Interns - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065305",
+    "tmdb": 7403,
+    "tvdb": 70374,
+    "wikidata": "Q3837224"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3951,7 +4734,12 @@
    "slug": "Interns_-_Ending_(The)",
    "title": "The Interns - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065305",
+    "tmdb": 7403,
+    "tvdb": 70374,
+    "wikidata": "Q3837224"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3966,7 +4754,12 @@
    "slug": "Intervention",
    "title": "Intervention - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0450920",
+    "tmdb": 11145,
+    "tvdb": 75896,
+    "wikidata": "Q3310878"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3981,7 +4774,12 @@
    "slug": "Intervention_-_Acceptance_Song",
    "title": "Intervention - Acceptance Song",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0450920",
+    "tmdb": 11145,
+    "tvdb": 75896,
+    "wikidata": "Q3310878"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3996,7 +4794,12 @@
    "slug": "Intervention_-_Ending",
    "title": "Intervention - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0450920",
+    "tmdb": 11145,
+    "tvdb": 75896,
+    "wikidata": "Q3310878"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4011,7 +4814,12 @@
    "slug": "Into_the_Badlands",
    "title": "Into the Badlands - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3865236",
+    "tmdb": 47450,
+    "tvdb": 289079,
+    "wikidata": "Q19798711"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4026,7 +4834,12 @@
    "slug": "Into_The_Labyrinth",
    "title": "Into the Labyrinth - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0081877",
+    "tmdb": 12155,
+    "tvdb": 70447,
+    "wikidata": "Q4058532"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4041,7 +4854,12 @@
    "slug": "Into_The_Labyrinth_-_Full_Version",
    "title": "Into the Labyrinth - Full Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0081877",
+    "tmdb": 12155,
+    "tvdb": 70447,
+    "wikidata": "Q4058532"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4086,7 +4904,12 @@
    "slug": "Intruders",
    "title": "Intruders - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3552166",
+    "tmdb": 61231,
+    "tvdb": 277500,
+    "wikidata": "Q16997241"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4101,7 +4924,12 @@
    "slug": "Intruders_-_Ending",
    "title": "Intruders - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3552166",
+    "tmdb": 61231,
+    "tvdb": 277500,
+    "wikidata": "Q16997241"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4116,7 +4944,12 @@
    "slug": "Intruders___2014",
    "title": "Intruders - 2014",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3552166",
+    "tmdb": 61231,
+    "tvdb": 277500,
+    "wikidata": "Q16997241"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4131,7 +4964,12 @@
    "slug": "Intruders___2014___2",
    "title": "Intruders - 2014 - 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3552166",
+    "tmdb": 61231,
+    "tvdb": 277500,
+    "wikidata": "Q16997241"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4206,7 +5044,12 @@
    "slug": "InuYasha",
    "title": "InuYasha - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4221,7 +5064,12 @@
    "slug": "Inuyasha_-_Ayumi_Hamasaki_-_No_More_Words",
    "title": "InuYasha - Ayumi Hamasaki - No More Words",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4236,7 +5084,12 @@
    "slug": "Inuyasha_-_Change_the_World_-_Spanish",
    "title": "InuYasha - Change the World - Spanish",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4251,7 +5104,12 @@
    "slug": "Inuyasha_-_Dearest_-_English",
    "title": "InuYasha - Dearest - English",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4266,7 +5124,12 @@
    "slug": "InuYasha_-_Ending",
    "title": "InuYasha - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4281,7 +5144,12 @@
    "slug": "Inuyasha_-_Ending_-_Dearest",
    "title": "InuYasha - Ending - Dearest",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4296,7 +5164,12 @@
    "slug": "InuYasha_-_Ending_1-_My_Will",
    "title": "InuYasha - Ending 1- My Will",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4311,7 +5184,12 @@
    "slug": "Inuyasha_-_Ending_1_-_Dream_-_My_Will",
    "title": "InuYasha - Ending 1 - Dream - My Will",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4326,7 +5204,12 @@
    "slug": "Inuyasha_-_Ending_1_-_My_Will",
    "title": "InuYasha - Ending 1 - My Will",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4341,7 +5224,12 @@
    "slug": "Inuyasha_-_Ending_2",
    "title": "InuYasha - Ending 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4356,7 +5244,12 @@
    "slug": "InuYasha_-_Ending_2_-_Charm",
    "title": "InuYasha - Ending 2 - Charm",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4371,7 +5264,12 @@
    "slug": "Inuyasha_-_Ending_2_-_Creditless",
    "title": "InuYasha - Ending 2 - Creditless",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4386,7 +5284,12 @@
    "slug": "Inuyasha_-_Ending_3_-_Japanese",
    "title": "InuYasha - Ending 3 - Japanese",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4401,7 +5304,12 @@
    "slug": "Inuyasha_-_Ending_4_-_Creditless",
    "title": "InuYasha - Ending 4 - Creditless",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4416,7 +5324,12 @@
    "slug": "Inuyasha_-_Ending_4_-_Every_Heart",
    "title": "InuYasha - Ending 4 - Every Heart",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4431,7 +5344,12 @@
    "slug": "Inuyasha_-_Ending_5_-_Creditless",
    "title": "InuYasha - Ending 5 - Creditless",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4446,7 +5364,12 @@
    "slug": "Inuyasha_-_Ending_5_-_Song_of_Truth",
    "title": "InuYasha - Ending 5 - Song of Truth",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4461,7 +5384,12 @@
    "slug": "Inuyasha_-_Ending_6_-_Creditless",
    "title": "InuYasha - Ending 6 - Creditless",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4476,7 +5404,12 @@
    "slug": "Inuyasha_-_Ending_6_-_Itazura_na_kiss",
    "title": "InuYasha - Ending 6 - Itazura na kiss",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4491,7 +5424,12 @@
    "slug": "Inuyasha_-_Ending_7_-_Creditless",
    "title": "InuYasha - Ending 7 - Creditless",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4506,7 +5444,12 @@
    "slug": "Inuyasha_-_Ending_8_-_Brand_New_World",
    "title": "InuYasha - Ending 8 - Brand New World",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4521,7 +5464,12 @@
    "slug": "Inuyasha_-_Ending_8_-_Creditless",
    "title": "InuYasha - Ending 8 - Creditless",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4536,7 +5484,12 @@
    "slug": "InuYasha_-_Ending_9_-_My_Will",
    "title": "InuYasha - Ending 9 - My Will",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4551,7 +5504,12 @@
    "slug": "Inuyasha_-_Ending__-_Come",
    "title": "InuYasha - Ending - Come",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4566,7 +5524,12 @@
    "slug": "Inuyasha_-_Every_Heart",
    "title": "InuYasha - Every Heart",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4581,7 +5544,12 @@
    "slug": "Inuyasha_-_Four_Seasons",
    "title": "InuYasha - Four Seasons",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4596,7 +5564,12 @@
    "slug": "InuYasha_-_I_Want_to_Change_the_World",
    "title": "InuYasha - I Want to Change the World",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4611,7 +5584,12 @@
    "slug": "Inuyasha_-_One_Day_One_Dream",
    "title": "InuYasha - One Day One Dream",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4626,7 +5604,12 @@
    "slug": "Inuyasha_-_Opening_-_Kimi_Ga_Inai_Mira",
    "title": "InuYasha - Opening - Kimi Ga Inai Mira",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4641,7 +5624,12 @@
    "slug": "Inuyasha_-_Opening_1",
    "title": "InuYasha - Opening 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4656,7 +5644,12 @@
    "slug": "InuYasha_-_Opening_1_-_Change_the_World",
    "title": "InuYasha - Opening 1 - Change the World",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4671,7 +5664,12 @@
    "slug": "Inuyasha_-_Opening_1_-_Full",
    "title": "InuYasha - Opening 1 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4686,7 +5684,12 @@
    "slug": "Inuyasha_-_Opening_2",
    "title": "InuYasha - Opening 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4701,7 +5704,12 @@
    "slug": "InuYasha_-_Opening_2_-_Latino",
    "title": "InuYasha - Opening 2 - Latino",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4716,7 +5724,12 @@
    "slug": "Inuyasha_-_Opening_3",
    "title": "InuYasha - Opening 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4731,7 +5744,12 @@
    "slug": "InuYasha_-_Opening_3_-_Latino",
    "title": "InuYasha - Opening 3 - Latino",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4746,7 +5764,12 @@
    "slug": "Inuyasha_-_Opening_4",
    "title": "InuYasha - Opening 4",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4761,7 +5784,12 @@
    "slug": "InuYasha_-_Opening_4_-_Latino",
    "title": "InuYasha - Opening 4 - Latino",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4776,7 +5804,12 @@
    "slug": "Inuyasha_-_Opening_5",
    "title": "InuYasha - Opening 5",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4791,7 +5824,12 @@
    "slug": "InuYasha_-_Opening_5_-_Latino",
    "title": "InuYasha - Opening 5 - Latino",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4806,7 +5844,12 @@
    "slug": "Inuyasha_-_Opening_6",
    "title": "InuYasha - Opening 6",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4821,7 +5864,12 @@
    "slug": "Inuyasha_-_Season2",
    "title": "InuYasha - Season2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4836,7 +5884,12 @@
    "slug": "Inuyasha_-_Season_3",
    "title": "InuYasha - Season 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4851,7 +5904,12 @@
    "slug": "Inuyasha_-_Season_4",
    "title": "InuYasha - Season 4",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4866,7 +5924,12 @@
    "slug": "Inuyasha_-_Season_4_-_Ending",
    "title": "InuYasha - Season 4 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290223",
+    "tmdb": 35610,
+    "tvdb": 71361,
+    "wikidata": "Q21587460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4881,7 +5944,10 @@
    "slug": "Inuyasha_-_The_Final_Act_-_Ending",
    "title": "InuYasha - The Final Act - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1534184",
+    "wikidata": "Q3728811"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4896,7 +5962,10 @@
    "slug": "Inuyasha_-_The_Final_Act_-_Ending_1_-_With_You",
    "title": "InuYasha - The Final Act - Ending 1 - With You",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1534184",
+    "wikidata": "Q3728811"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4911,7 +5980,10 @@
    "slug": "Inuyasha_-_The_Final_Act_-_Ending_2_-_Diamond",
    "title": "InuYasha - The Final Act - Ending 2 - Diamond",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1534184",
+    "wikidata": "Q3728811"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4926,7 +5998,10 @@
    "slug": "Inuyasha_-_The_Final_Act_-_Ending_3",
    "title": "InuYasha - The Final Act - Ending 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1534184",
+    "wikidata": "Q3728811"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4941,7 +6016,10 @@
    "slug": "Inuyasha_-_The_Final_Act_-_Opening",
    "title": "InuYasha - The Final Act - Opening",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1534184",
+    "wikidata": "Q3728811"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4956,7 +6034,12 @@
    "slug": "Invader_Zim_-_1st_Episode",
    "title": "Invader ZIM - 1st Episode",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0235923",
+    "tmdb": 3793,
+    "tvdb": 75545,
+    "wikidata": "Q607346"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4971,7 +6054,12 @@
    "slug": "Invader_Zim_-_Bow_Down_Santa",
    "title": "Invader ZIM - Bow Down Santa",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0235923",
+    "tmdb": 3793,
+    "tvdb": 75545,
+    "wikidata": "Q607346"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4986,7 +6074,12 @@
    "slug": "Invader_Zim_-_Ending",
    "title": "Invader ZIM - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0235923",
+    "tmdb": 3793,
+    "tvdb": 75545,
+    "wikidata": "Q607346"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5001,7 +6094,12 @@
    "slug": "Invader_Zim_-_Ending_-_Extended",
    "title": "Invader ZIM - Ending - Extended",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0235923",
+    "tmdb": 3793,
+    "tvdb": 75545,
+    "wikidata": "Q607346"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5016,7 +6114,12 @@
    "slug": "Invader_Zim_-_Library_Hunt",
    "title": "Invader ZIM - Library Hunt",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0235923",
+    "tmdb": 3793,
+    "tvdb": 75545,
+    "wikidata": "Q607346"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5031,7 +6134,12 @@
    "slug": "Invader_Zim_-_Main_Title",
    "title": "Invader ZIM - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0235923",
+    "tmdb": 3793,
+    "tvdb": 75545,
+    "wikidata": "Q607346"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5046,7 +6154,12 @@
    "slug": "Invader_Zim_-_Taks_Theme",
    "title": "Invader ZIM - Taks Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0235923",
+    "tmdb": 3793,
+    "tvdb": 75545,
+    "wikidata": "Q607346"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5061,7 +6174,12 @@
    "slug": "Invader_Zim_-_The_Doom_Song",
    "title": "Invader ZIM - The Doom Song",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0235923",
+    "tmdb": 3793,
+    "tvdb": 75545,
+    "wikidata": "Q607346"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5076,7 +6194,12 @@
    "slug": "Invaders_(The)",
    "title": "The Invaders - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0061265",
+    "tmdb": 13881,
+    "tvdb": 73535,
+    "wikidata": "Q1671694"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5091,7 +6214,12 @@
    "slug": "Invaders_-_Ending_(The)",
    "title": "The Invaders - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0061265",
+    "tmdb": 13881,
+    "tvdb": 73535,
+    "wikidata": "Q1671694"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5121,7 +6249,12 @@
    "slug": "Invasion_America",
    "title": "Invasion America - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0161718",
+    "tmdb": 6227,
+    "tvdb": 75407,
+    "wikidata": "Q2269591"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5136,7 +6269,12 @@
    "slug": "Invincible_-_Opening_Theme",
    "title": "Invincible - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt6741278",
+    "tmdb": 95557,
+    "tvdb": 368207,
+    "wikidata": "Q55614601"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5196,7 +6334,12 @@
    "slug": "Invisible_Man_-_1975",
    "title": "The Invisible Man - 1975",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0072515",
+    "tmdb": 11490,
+    "tvdb": 76793,
+    "wikidata": "Q1197705"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5346,7 +6489,12 @@
    "slug": "Iron_Chef",
    "title": "Iron Chef - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0220265",
+    "tmdb": 4594,
+    "tvdb": 71991,
+    "wikidata": "Q1307433"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5361,7 +6509,12 @@
    "slug": "Iron_Chef_-_America",
    "title": "Iron Chef - America",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0441718",
+    "tmdb": 4360,
+    "tvdb": 74325,
+    "wikidata": "Q6072379"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5376,7 +6529,12 @@
    "slug": "Iron_Chef_-_America_Battle",
    "title": "Iron Chef - America Battle",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0220265",
+    "tmdb": 4594,
+    "tvdb": 71991,
+    "wikidata": "Q1307433"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5391,7 +6549,12 @@
    "slug": "iron_chef_america",
    "title": "Iron Chef America - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0441718",
+    "tmdb": 4360,
+    "tvdb": 74325,
+    "wikidata": "Q6072379"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5406,7 +6569,12 @@
    "slug": "Iron_Chef_America_-_Supreme_Cuisine",
    "title": "Iron Chef America - Supreme Cuisine",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0441718",
+    "tmdb": 4360,
+    "tvdb": 74325,
+    "wikidata": "Q6072379"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5436,7 +6604,12 @@
    "slug": "Iron_Fist",
    "title": "Marvel's Iron Fist - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3322310",
+    "tmdb": 62127,
+    "tvdb": 317953,
+    "wikidata": "Q21148896"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5451,7 +6624,12 @@
    "slug": "Iron_Horse",
    "title": "Iron Horse - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0059996",
+    "tmdb": 13797,
+    "tvdb": 74931,
+    "wikidata": "Q3221203"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5466,7 +6644,12 @@
    "slug": "Iron_Kid",
    "title": "Eon Kid - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1001471",
+    "tmdb": 2804,
+    "tvdb": 257224,
+    "wikidata": "Q494740"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5496,7 +6679,12 @@
    "slug": "Iron_Man_-_1994",
    "title": "Iron Man - 1994",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115218",
+    "tmdb": 3097,
+    "tvdb": 76278,
+    "wikidata": "Q268679"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5556,7 +6744,12 @@
    "slug": "Iron_Man_Armored_Adventures",
    "title": "Iron Man: Armored Adventures - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0837143",
+    "tmdb": 7330,
+    "tvdb": 83826,
+    "wikidata": "Q347947"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5571,7 +6764,12 @@
    "slug": "Iron_Man_Armored_Adventures_-_Full",
    "title": "Iron Man: Armored Adventures - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0837143",
+    "tmdb": 7330,
+    "tvdb": 83826,
+    "wikidata": "Q347947"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5676,7 +6874,12 @@
    "slug": "Ironside",
    "title": "Ironside - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0061266",
+    "tmdb": 4582,
+    "tvdb": 78677,
+    "wikidata": "Q892438"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5691,7 +6894,12 @@
    "slug": "Ironside_-_Pilot_Episode",
    "title": "Ironside - Pilot Episode",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0061266",
+    "tmdb": 4582,
+    "tvdb": 78677,
+    "wikidata": "Q892438"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5706,7 +6914,12 @@
    "slug": "Ironside_-_Season_1",
    "title": "Ironside - Season 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0061266",
+    "tmdb": 4582,
+    "tvdb": 78677,
+    "wikidata": "Q892438"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5721,7 +6934,12 @@
    "slug": "Ironside_-_Season_1_-_Opening",
    "title": "Ironside - Season 1 - Opening",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0061266",
+    "tmdb": 4582,
+    "tvdb": 78677,
+    "wikidata": "Q892438"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5736,7 +6954,12 @@
    "slug": "Ironside_-_Season_2_-_Opening",
    "title": "Ironside - Season 2 - Opening",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0061266",
+    "tmdb": 4582,
+    "tvdb": 78677,
+    "wikidata": "Q892438"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5751,7 +6974,12 @@
    "slug": "Ironside___1967",
    "title": "Ironside - 1967",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0061266",
+    "tmdb": 4582,
+    "tvdb": 78677,
+    "wikidata": "Q892438"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5766,7 +6994,12 @@
    "slug": "Ironside___1967___Ending",
    "title": "Ironside - 1967 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0061266",
+    "tmdb": 4582,
+    "tvdb": 78677,
+    "wikidata": "Q892438"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5781,7 +7014,12 @@
    "slug": "Irresponsible_Captain_Tylor",
    "title": "Musekinin Kanchou Tylor - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106076",
+    "tmdb": 34189,
+    "tvdb": 71279,
+    "wikidata": "Q1326328"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5796,7 +7034,12 @@
    "slug": "Irresponsible_Captain_Tylor_-_Ending",
    "title": "Musekinin Kanchou Tylor - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106076",
+    "tmdb": 34189,
+    "tvdb": 71279,
+    "wikidata": "Q1326328"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5811,7 +7054,12 @@
    "slug": "Isidingo",
    "title": "Isidingo - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0373543",
+    "tmdb": 6174,
+    "tvdb": 74201,
+    "wikidata": "Q17460290"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5901,7 +7149,12 @@
    "slug": "It_Aint_Half_Hot_Mum",
    "title": "It Ain't Half Hot Mum - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0081878",
+    "tmdb": 425,
+    "tvdb": 72569,
+    "wikidata": "Q2746987"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5916,7 +7169,10 @@
    "slug": "It_Could_Be_You_-_Australia_-_1982",
    "title": "It Could Be You - Australia - 1982",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt4036496",
+    "wikidata": "Q18166330"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6006,7 +7262,12 @@
    "slug": "It_Takes_a_Thief___1968",
    "title": "It Takes a Thief - 1968",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0062572",
+    "tmdb": 10496,
+    "tvdb": 76398,
+    "wikidata": "Q1657946"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6096,7 +7357,12 @@
    "slug": "It_Takes_A_Worried_Man",
    "title": "It Takes a Worried Man - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0125624",
+    "tmdb": 19867,
+    "tvdb": 273668,
+    "wikidata": "Q6092101"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6246,7 +7512,12 @@
    "slug": "Itll_Be_Alright_on_the_Night",
    "title": "It'll Be Alright on the Night - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0304207",
+    "tmdb": 14395,
+    "tvdb": 82360,
+    "wikidata": "Q6089647"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6396,7 +7667,12 @@
    "slug": "Its_A_Big_Big_World",
    "title": "It's a Big Big World - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0497297",
+    "tmdb": 4254,
+    "tvdb": 79368,
+    "wikidata": "Q3234565"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6426,7 +7702,12 @@
    "slug": "Its_a_Great_Life",
    "title": "It's a Great Life - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0046610",
+    "tmdb": 30085,
+    "tvdb": 76054,
+    "wikidata": "Q6091133"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6441,7 +7722,12 @@
    "slug": "Its_a_Great_Life_-_Ending",
    "title": "It's a Great Life - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0046610",
+    "tmdb": 30085,
+    "tvdb": 76054,
+    "wikidata": "Q6091133"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6471,7 +7757,11 @@
    "slug": "Its_a_Knockout___Australia",
    "title": "Its a Knockout - Australia",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0211152",
+    "tvdb": 369833,
+    "wikidata": "Q6091162"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6486,7 +7776,11 @@
    "slug": "Its_a_Knockout___Australia___2011",
    "title": "Its a Knockout - Australia - 2011",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0211152",
+    "tvdb": 369833,
+    "wikidata": "Q6091162"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6501,7 +7795,11 @@
    "slug": "Its_a_Knockout___Australia___2011_",
    "title": "Its a Knockout - Australia - 2011",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0211152",
+    "tvdb": 369833,
+    "wikidata": "Q6091162"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6516,7 +7814,11 @@
    "slug": "Its_a_Knockout___Australia___Ending",
    "title": "Its a Knockout - Australia - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0211152",
+    "tvdb": 369833,
+    "wikidata": "Q6091162"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6621,7 +7923,12 @@
    "slug": "Its_About_Time",
    "title": "It's About Time - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0059997",
+    "tmdb": 2830,
+    "tvdb": 77540,
+    "wikidata": "Q6089699"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6636,7 +7943,12 @@
    "slug": "Its_About_Time_-_Ending",
    "title": "It's About Time - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0059997",
+    "tmdb": 2830,
+    "tvdb": 77540,
+    "wikidata": "Q6089699"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6651,7 +7963,12 @@
    "slug": "Its_About_Time_-_Ending_-_Version_2",
    "title": "It's About Time - Ending - Version 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0059997",
+    "tmdb": 2830,
+    "tvdb": 77540,
+    "wikidata": "Q6089699"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6666,7 +7983,12 @@
    "slug": "Its_About_Time_-_Version_1",
    "title": "It's About Time - Version 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0059997",
+    "tmdb": 2830,
+    "tvdb": 77540,
+    "wikidata": "Q6089699"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6681,7 +8003,12 @@
    "slug": "Its_About_Time_-_Version_2",
    "title": "It's About Time - Version 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0059997",
+    "tmdb": 2830,
+    "tvdb": 77540,
+    "wikidata": "Q6089699"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6711,7 +8038,12 @@
    "slug": "Its_Always_Sunny_in_Philadelphia",
    "title": "It's Always Sunny in Philadelphia - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0472954",
+    "tmdb": 2710,
+    "tvdb": 75805,
+    "wikidata": "Q23670"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6726,7 +8058,12 @@
    "slug": "Its_Always_Sunny_in_Philadelphia_-_Birds_of_War",
    "title": "It's Always Sunny in Philadelphia - Birds of War",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0472954",
+    "tmdb": 2710,
+    "tvdb": 75805,
+    "wikidata": "Q23670"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6741,7 +8078,12 @@
    "slug": "Its_Always_Sunny_in_Philadelphia_-_Dayman_1",
    "title": "It's Always Sunny in Philadelphia - Dayman 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0472954",
+    "tmdb": 2710,
+    "tvdb": 75805,
+    "wikidata": "Q23670"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6756,7 +8098,12 @@
    "slug": "Its_Always_Sunny_in_Philadelphia_-_Dayman_2",
    "title": "It's Always Sunny in Philadelphia - Dayman 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0472954",
+    "tmdb": 2710,
+    "tvdb": 75805,
+    "wikidata": "Q23670"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6771,7 +8118,12 @@
    "slug": "Its_Always_Sunny_In_Philadelphia_-_Full",
    "title": "It's Always Sunny in Philadelphia - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0472954",
+    "tmdb": 2710,
+    "tvdb": 75805,
+    "wikidata": "Q23670"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6786,7 +8138,12 @@
    "slug": "Its_Always_Sunny_in_Philadelphia_-_Its_So_Hard_to_Say_Goodbye_to_Yesterday",
    "title": "It's Always Sunny in Philadelphia - Its So Hard to Say Goodbye to Yesterday",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0472954",
+    "tmdb": 2710,
+    "tvdb": 75805,
+    "wikidata": "Q23670"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6801,7 +8158,12 @@
    "slug": "Its_Always_Sunny_in_Philadelphia_-_Nightman",
    "title": "It's Always Sunny in Philadelphia - Nightman",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0472954",
+    "tmdb": 2710,
+    "tvdb": 75805,
+    "wikidata": "Q23670"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6921,7 +8283,12 @@
    "slug": "Its_Not_Easy",
    "title": "It's Not Easy - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0085036",
+    "tmdb": 24082,
+    "tvdb": 77678,
+    "wikidata": "Q3954984"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6936,7 +8303,12 @@
    "slug": "Its_Punky_Brewster",
    "title": "It's Punky Brewster - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088543",
+    "tmdb": 7539,
+    "tvdb": 76281,
+    "wikidata": "Q7429688"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6951,7 +8323,12 @@
    "slug": "Its_Punky_Brewster_-_Ending",
    "title": "It's Punky Brewster - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088543",
+    "tmdb": 7539,
+    "tvdb": 76281,
+    "wikidata": "Q7429688"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6966,7 +8343,12 @@
    "slug": "Its_Punky_Brewster_-_Full",
    "title": "It's Punky Brewster - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088543",
+    "tmdb": 7539,
+    "tvdb": 76281,
+    "wikidata": "Q7429688"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7656,7 +9038,10 @@
    "slug": "ITV_News_at_Ten_-_2013",
    "title": "ITV News at Ten - 2013",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0229912",
+    "wikidata": "Q12957499"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7926,7 +9311,12 @@
    "slug": "Ivanhoe_-_1958",
    "title": "Ivanhoe - 1958",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051286",
+    "tmdb": 7748,
+    "tvdb": 77500,
+    "wikidata": "Q1331697"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7941,7 +9331,12 @@
    "slug": "Ive_Got_a_Secret",
    "title": "I've Got a Secret - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0044270",
+    "tmdb": 4862,
+    "tvdb": 71690,
+    "wikidata": "Q5967302"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7956,7 +9351,12 @@
    "slug": "Ive_Got_a_Secret_-_Ending",
    "title": "I've Got a Secret - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0044270",
+    "tmdb": 4862,
+    "tvdb": 71690,
+    "wikidata": "Q5967302"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7971,7 +9371,12 @@
    "slug": "Ive_Got_a_Secret_-_Plink_Plank_Plunk_-_Leroy_Anderson",
    "title": "I've Got a Secret - Plink Plank Plunk - Leroy Anderson",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0044270",
+    "tmdb": 4862,
+    "tvdb": 71690,
+    "wikidata": "Q5967302"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7986,7 +9391,12 @@
    "slug": "Ivor_the_Engine",
    "title": "Ivor the Engine - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0198157",
+    "tmdb": 2618,
+    "tvdb": 73416,
+    "wikidata": "Q6099564"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8001,7 +9411,12 @@
    "slug": "Iznogoud",
    "title": "Iznogoud - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112021",
+    "tmdb": 105114,
+    "tvdb": 94781,
+    "wikidata": "Q2727438"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8016,7 +9431,12 @@
    "slug": "Iznogoud_-_Full",
    "title": "Iznogoud - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112021",
+    "tmdb": 105114,
+    "tvdb": 94781,
+    "wikidata": "Q2727438"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8031,7 +9451,12 @@
    "slug": "Iznogoud___Extended",
    "title": "Iznogoud - Extended",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112021",
+    "tmdb": 105114,
+    "tvdb": 94781,
+    "wikidata": "Q2727438"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8046,7 +9471,12 @@
    "slug": "iZombie",
    "title": "iZombie - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3501584",
+    "tmdb": 60866,
+    "tvdb": 281470,
+    "wikidata": "Q16911674"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8061,7 +9491,12 @@
    "slug": "iZombie_-_Stop_Im_Already_Dead",
    "title": "iZombie - Stop Im Already Dead",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3501584",
+    "tmdb": 60866,
+    "tvdb": 281470,
+    "wikidata": "Q16911674"
+   },
    "sources": [
     {
      "provider": "televisiontunes",

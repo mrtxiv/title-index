@@ -6,7 +6,12 @@
    "slug": "E-Ring",
    "title": "E-Ring - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0460084",
+    "tmdb": 1870,
+    "tvdb": 75532,
+    "wikidata": "Q1273275"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -21,7 +26,12 @@
    "slug": "E-Ring_-_Ending",
    "title": "E-Ring - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0460084",
+    "tmdb": 1870,
+    "tvdb": 75532,
+    "wikidata": "Q1273275"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -36,7 +46,12 @@
    "slug": "E._R._-_CBS",
    "title": "ER - CBS",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0086704",
+    "tmdb": 9889,
+    "tvdb": 74790,
+    "wikidata": "Q654517"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -51,7 +66,12 @@
    "slug": "E.R.",
    "title": "ER - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0086704",
+    "tmdb": 9889,
+    "tvdb": 74790,
+    "wikidata": "Q654517"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -66,7 +86,12 @@
    "slug": "E.R._-_1995-96",
    "title": "ER - 1995-96",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0086704",
+    "tmdb": 9889,
+    "tvdb": 74790,
+    "wikidata": "Q654517"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -81,7 +106,11 @@
    "slug": "E_Street",
    "title": "E Street - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0096572",
+    "tmdb": 3136,
+    "wikidata": "Q5324820"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -96,7 +125,11 @@
    "slug": "E_Street_-_1988",
    "title": "E Street - 1988",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0096572",
+    "tmdb": 3136,
+    "wikidata": "Q5324820"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -111,7 +144,11 @@
    "slug": "E_Street_-_Ending_2",
    "title": "E Street - Ending 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0096572",
+    "tmdb": 3136,
+    "wikidata": "Q5324820"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -126,7 +163,11 @@
    "slug": "E_Street_-_Ending_3",
    "title": "E Street - Ending 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0096572",
+    "tmdb": 3136,
+    "wikidata": "Q5324820"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -141,7 +182,12 @@
    "slug": "E_True_Hollywood_Story",
    "title": "E! True Hollywood Story - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0463399",
+    "tmdb": 3739,
+    "tvdb": 70877,
+    "wikidata": "Q4992117"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -156,7 +202,12 @@
    "slug": "E_True_Hollywood_Story_-_Alt_Version",
    "title": "E! True Hollywood Story - Alt Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0463399",
+    "tmdb": 3739,
+    "tvdb": 70877,
+    "wikidata": "Q4992117"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -186,7 +237,12 @@
    "slug": "Eagle_Riders",
    "title": "Eagle Riders - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115162",
+    "tmdb": 15839,
+    "tvdb": 436621,
+    "wikidata": "Q10269885"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -201,7 +257,12 @@
    "slug": "Early_Doors",
    "title": "Early Doors - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0366010",
+    "tmdb": 1865,
+    "tvdb": 73674,
+    "wikidata": "Q5326641"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -216,7 +277,12 @@
    "slug": "Early_Edition",
    "title": "Early Edition - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115163",
+    "tmdb": 1716,
+    "tvdb": 74295,
+    "wikidata": "Q427702"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -231,7 +297,12 @@
    "slug": "Early_Edition_-_1996",
    "title": "Early Edition - 1996",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115163",
+    "tmdb": 1716,
+    "tvdb": 74295,
+    "wikidata": "Q427702"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -246,7 +317,12 @@
    "slug": "Early_Edition_-_1999",
    "title": "Early Edition - 1999",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115163",
+    "tmdb": 1716,
+    "tvdb": 74295,
+    "wikidata": "Q427702"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -261,7 +337,12 @@
    "slug": "Early_Edition_-_3rd_Season",
    "title": "Early Edition - 3rd Season",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115163",
+    "tmdb": 1716,
+    "tvdb": 74295,
+    "wikidata": "Q427702"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -276,7 +357,12 @@
    "slug": "Early_Edition_-_Intro_Monologue",
    "title": "Early Edition - Opening Monologue",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115163",
+    "tmdb": 1716,
+    "tvdb": 74295,
+    "wikidata": "Q427702"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -291,7 +377,11 @@
    "slug": "Early_Show_-_2008_(The)",
    "title": "The Early Show - 2008",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 3167,
+    "tvdb": 77924,
+    "wikidata": "Q2172728"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -306,7 +396,12 @@
    "slug": "Earth_2",
    "title": "Earth 2 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0108758",
+    "tmdb": 1473,
+    "tvdb": 75799,
+    "wikidata": "Q940658"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -321,7 +416,12 @@
    "slug": "Earth_Final_Conflict_-_2000",
    "title": "Earth: Final Conflict - 2000",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0123816",
+    "tmdb": 2840,
+    "tvdb": 71784,
+    "wikidata": "Q1506822"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -336,7 +436,12 @@
    "slug": "Earth_Final_Conflict_-_2002",
    "title": "Earth: Final Conflict - 2002",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0123816",
+    "tmdb": 2840,
+    "tvdb": 71784,
+    "wikidata": "Q1506822"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -351,7 +456,12 @@
    "slug": "Earth_Final_Conflict_-_2nd_Version",
    "title": "Earth: Final Conflict - 2nd Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0123816",
+    "tmdb": 2840,
+    "tvdb": 71784,
+    "wikidata": "Q1506822"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -366,7 +476,12 @@
    "slug": "Earth_Final_Conflict_-_Boone_Monolog",
    "title": "Earth: Final Conflict - Boone Monolog",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0123816",
+    "tmdb": 2840,
+    "tvdb": 71784,
+    "wikidata": "Q1506822"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -381,7 +496,12 @@
    "slug": "Earth_Final_Conflict_-_Ending",
    "title": "Earth: Final Conflict - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0123816",
+    "tmdb": 2840,
+    "tvdb": 71784,
+    "wikidata": "Q1506822"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -396,7 +516,12 @@
    "slug": "Earth_Final_Conflict_-_Final_Scene",
    "title": "Earth: Final Conflict - Final Scene",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0123816",
+    "tmdb": 2840,
+    "tvdb": 71784,
+    "wikidata": "Q1506822"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -411,7 +536,12 @@
    "slug": "Earth_Final_Conflict_-_Kincade",
    "title": "Earth: Final Conflict - Kincade",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0123816",
+    "tmdb": 2840,
+    "tvdb": 71784,
+    "wikidata": "Q1506822"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -426,7 +556,12 @@
    "slug": "Earth_Final_Conflict_-_Main",
    "title": "Earth: Final Conflict - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0123816",
+    "tmdb": 2840,
+    "tvdb": 71784,
+    "wikidata": "Q1506822"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -441,7 +576,12 @@
    "slug": "Earth_Final_Conflict_-_Pilot",
    "title": "Earth: Final Conflict - Pilot",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0123816",
+    "tmdb": 2840,
+    "tvdb": 71784,
+    "wikidata": "Q1506822"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -486,7 +626,12 @@
    "slug": "Earthworm_Jim",
    "title": "Earthworm Jim - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0111948",
+    "tmdb": 6592,
+    "tvdb": 76993,
+    "wikidata": "Q3046487"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -516,7 +661,12 @@
    "slug": "East_Los_High",
    "title": "East Los High - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2312036",
+    "tmdb": 56964,
+    "tvdb": 270610,
+    "wikidata": "Q16992200"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -531,7 +681,12 @@
    "slug": "East_of_Everything",
    "title": "East of Everything - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1095324",
+    "tmdb": 14867,
+    "tvdb": 81698,
+    "wikidata": "Q5329766"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -546,7 +701,12 @@
    "slug": "East_Side_West_Side",
    "title": "East Side/West Side - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0056753",
+    "tmdb": 10992,
+    "tvdb": 77309,
+    "wikidata": "Q1127377"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -561,7 +721,12 @@
    "slug": "East_Side_West_Side_-_Ending",
    "title": "East Side/West Side - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0056753",
+    "tmdb": 10992,
+    "tvdb": 77309,
+    "wikidata": "Q1127377"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -576,7 +741,12 @@
    "slug": "East_West_101",
    "title": "East West 101 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0907831",
+    "tmdb": 14168,
+    "tvdb": 81590,
+    "wikidata": "Q289731"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -606,7 +776,12 @@
    "slug": "Eastbound_and_Down_-_Full",
    "title": "Eastbound & Down - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0866442",
+    "tmdb": 8624,
+    "tvdb": 82467,
+    "wikidata": "Q673669"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -621,7 +796,12 @@
    "slug": "EastEnders",
    "title": "EastEnders - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -636,7 +816,12 @@
    "slug": "Eastenders_-_1984_Promo",
    "title": "EastEnders - 1984 Promo",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -651,7 +836,12 @@
    "slug": "EastEnders_-_1985",
    "title": "EastEnders - 1985",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -666,7 +856,12 @@
    "slug": "EastEnders_-_1985-1993",
    "title": "EastEnders - 1985-1993",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -681,7 +876,12 @@
    "slug": "EastEnders_-_1986_-_Christmas",
    "title": "EastEnders - 1986 - Christmas",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -696,7 +896,12 @@
    "slug": "Eastenders_-_1986_-_Michelle_Cccepts_Loftys_Offer_of_Marriage",
    "title": "EastEnders - 1986 - Michelle Cccepts Loftys Offer of Marriage",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -711,7 +916,12 @@
    "slug": "Eastenders_-_1986_-_The_Drag_Act_Irritates",
    "title": "EastEnders - 1986 - The Drag Act Irritates",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -726,7 +936,12 @@
    "slug": "Eastenders_-_1987_-_Den_and_Vicky_-_Christmas",
    "title": "EastEnders - 1987 - Den and Vicky - Christmas",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -741,7 +956,12 @@
    "slug": "EastEnders_-_1989",
    "title": "EastEnders - 1989",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -756,7 +976,12 @@
    "slug": "EastEnders_-_1993_-_Jazz_-_Full",
    "title": "EastEnders - 1993 - Jazz - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -771,7 +996,12 @@
    "slug": "Eastenders_-_1993_-_Lounge_-_Ending",
    "title": "EastEnders - 1993 - Lounge - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -786,7 +1016,12 @@
    "slug": "Eastenders_-_1993_-_Lounge_-_Start",
    "title": "EastEnders - 1993 - Lounge - Start",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -801,7 +1036,12 @@
    "slug": "Eastenders_-_1994_-_2009",
    "title": "EastEnders Revealed - 1994 - 2009",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -816,7 +1056,12 @@
    "slug": "EastEnders_-_1998",
    "title": "EastEnders Revealed - 1998",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -831,7 +1076,12 @@
    "slug": "Eastenders_-_2009",
    "title": "EastEnders: E20 - 2009",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -846,7 +1096,12 @@
    "slug": "Eastenders_-_2009_-_Ending",
    "title": "EastEnders: E20 - 2009 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -861,7 +1116,12 @@
    "slug": "Eastenders_-_2009_with_Julias",
    "title": "EastEnders: E20 - 2009 with Julias",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -876,7 +1136,12 @@
    "slug": "Eastenders_-_Anyone_Can_Fall_in_Love",
    "title": "EastEnders - Anyone Can Fall in Love",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -891,7 +1156,12 @@
    "slug": "EastEnders_-_Civvy_Street",
    "title": "EastEnders - Civvy Street",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -906,7 +1176,12 @@
    "slug": "EastEnders_-_Ending_-_The_Den_and_Angie_Years",
    "title": "EastEnders - Ending - The Den and Angie Years",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -921,7 +1196,12 @@
    "slug": "Eastenders_-_Ill_Always_Believe_In_You",
    "title": "EastEnders - Ill Always Believe In You",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -936,7 +1216,12 @@
    "slug": "Eastenders_-_Jackson_5",
    "title": "EastEnders - Jackson 5",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -951,7 +1236,12 @@
    "slug": "EastEnders_-_Julias_Theme",
    "title": "EastEnders - Julias Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -966,7 +1256,12 @@
    "slug": "EastEnders_-_Mash-Up_-_Long",
    "title": "EastEnders - Mash-Up - Long",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -981,7 +1276,12 @@
    "slug": "EastEnders_-_Mash-Up_-_Short",
    "title": "EastEnders - Mash-Up - Short",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -996,7 +1296,12 @@
    "slug": "EastEnders_-_October_21_1993_-_Ending",
    "title": "EastEnders - October 21 1993 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1011,7 +1316,12 @@
    "slug": "EastEnders_-_Pats_Theme_-_2012",
    "title": "EastEnders: E20 - Pats Theme - 2012",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1026,7 +1336,12 @@
    "slug": "Eastenders_-_Peggys_Theme",
    "title": "EastEnders - Peggys Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1041,7 +1356,12 @@
    "slug": "Eastenders_-_Peggys_Theme_-_Long",
    "title": "EastEnders - Peggys Theme - Long",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1056,7 +1376,12 @@
    "slug": "EastEnders_-_Revealed",
    "title": "EastEnders - Revealed",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1071,7 +1396,12 @@
    "slug": "Eastenders_-_Something_Outta_Nothing",
    "title": "EastEnders - Something Outta Nothing",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1086,7 +1416,12 @@
    "slug": "EastEnders_-_The_End",
    "title": "EastEnders - The End",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088512",
+    "tmdb": 1871,
+    "tvdb": 71753,
+    "wikidata": "Q607514"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1131,7 +1466,12 @@
    "slug": "Eastwick",
    "title": "Eastwick - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1402376",
+    "tmdb": 18186,
+    "tvdb": 95291,
+    "wikidata": "Q1278314"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1176,7 +1516,12 @@
    "slug": "Easy_Street",
    "title": "Easy Street - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090423",
+    "tmdb": 31086,
+    "tvdb": 77617,
+    "wikidata": "Q3927241"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1191,7 +1536,12 @@
    "slug": "Easy_Street_-_Ending",
    "title": "Easy Street - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090423",
+    "tmdb": 31086,
+    "tvdb": 77617,
+    "wikidata": "Q3927241"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1206,7 +1556,12 @@
    "slug": "Echo_Beach",
    "title": "Echo Beach - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1058915",
+    "tmdb": 14719,
+    "tvdb": 81200,
+    "wikidata": "Q5332682"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1236,7 +1591,11 @@
    "slug": "Echo_Point_-_Down_By_The_Water",
    "title": "Echo Point - Down By The Water",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0161142",
+    "tmdb": 12196,
+    "wikidata": "Q5332744"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1266,7 +1625,12 @@
    "slug": "Ed_-_Moment_in_the_Sun",
    "title": "Ed - Moment in the Sun",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0247091",
+    "tmdb": 1926,
+    "tvdb": 73902,
+    "wikidata": "Q930797"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1281,7 +1645,12 @@
    "slug": "Ed_-_Next_Year",
    "title": "Ed - Next Year",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0247091",
+    "tmdb": 1926,
+    "tvdb": 73902,
+    "wikidata": "Q930797"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1311,7 +1680,12 @@
    "slug": "Ed_Edd_N_Eddy",
    "title": "Ed, Edd n' Eddy - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0184111",
+    "tmdb": 606,
+    "tvdb": 77466,
+    "wikidata": "Q719856"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1326,7 +1700,12 @@
    "slug": "Ed_Edd_n_Eddy_-_88_Fingers_Eddward",
    "title": "Ed, Edd n' Eddy - 88 Fingers Eddward",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0184111",
+    "tmdb": 606,
+    "tvdb": 77466,
+    "wikidata": "Q719856"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1341,7 +1720,12 @@
    "slug": "Ed_Edd_n_Eddy_-_Background_Music_1",
    "title": "Ed, Edd n' Eddy - Background Music 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0184111",
+    "tmdb": 606,
+    "tvdb": 77466,
+    "wikidata": "Q719856"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1356,7 +1740,12 @@
    "slug": "Ed_Edd_n_Eddy_-_Background_Music_2",
    "title": "Ed, Edd n' Eddy - Background Music 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0184111",
+    "tmdb": 606,
+    "tvdb": 77466,
+    "wikidata": "Q719856"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1371,7 +1760,12 @@
    "slug": "Ed_Edd_n_Eddy_-_Background_Music_3",
    "title": "Ed, Edd n' Eddy - Background Music 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0184111",
+    "tmdb": 606,
+    "tvdb": 77466,
+    "wikidata": "Q719856"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1386,7 +1780,12 @@
    "slug": "Ed_Edd_n_Eddy_-_Candidate_Eddy_and_His_One-Man_Band",
    "title": "Ed, Edd n' Eddy - Candidate Eddy and His One-Man Band",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0184111",
+    "tmdb": 606,
+    "tvdb": 77466,
+    "wikidata": "Q719856"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1401,7 +1800,12 @@
    "slug": "Ed_Edd_n_Eddy_-_My_Bestfriend_Plank",
    "title": "Ed, Edd n' Eddy - My Bestfriend Plank",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0184111",
+    "tmdb": 606,
+    "tvdb": 77466,
+    "wikidata": "Q719856"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1416,7 +1820,12 @@
    "slug": "Ed_Edd_n_Eddy_-_Opening_Credits",
    "title": "Ed, Edd n' Eddy - Opening Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0184111",
+    "tmdb": 606,
+    "tvdb": 77466,
+    "wikidata": "Q719856"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1431,7 +1840,12 @@
    "slug": "Ed_Edd_n_Eddy_-_You_Gotta_Eat_to_Win",
    "title": "Ed, Edd n' Eddy - You Gotta Eat to Win",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0184111",
+    "tmdb": 606,
+    "tvdb": 77466,
+    "wikidata": "Q719856"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1446,7 +1860,12 @@
    "slug": "Ed_Edd_n_Eddy___Season_1",
    "title": "Ed, Edd n' Eddy - Season 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0184111",
+    "tmdb": 606,
+    "tvdb": 77466,
+    "wikidata": "Q719856"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1461,7 +1880,12 @@
    "slug": "Ed_Sullivan_Show",
    "title": "The Ed Sullivan Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0040053",
+    "tmdb": 5307,
+    "tvdb": 70897,
+    "wikidata": "Q2081494"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1476,7 +1900,12 @@
    "slug": "Ed_Sullivan_Show_(The)",
    "title": "The Ed Sullivan Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0040053",
+    "tmdb": 5307,
+    "tvdb": 70897,
+    "wikidata": "Q2081494"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1491,7 +1920,12 @@
    "slug": "Ed_Sullivan_Show_-_1964_(The)",
    "title": "The Ed Sullivan Show - 1964",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0040053",
+    "tmdb": 5307,
+    "tvdb": 70897,
+    "wikidata": "Q2081494"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1506,7 +1940,12 @@
    "slug": "Ed_Sullivan_Show_-_1964_-_Ending_(The)",
    "title": "The Ed Sullivan Show - 1964 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0040053",
+    "tmdb": 5307,
+    "tvdb": 70897,
+    "wikidata": "Q2081494"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1521,7 +1960,12 @@
    "slug": "Ed_Sullivan_Show_-_Full_(The)",
    "title": "The Ed Sullivan Show - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0040053",
+    "tmdb": 5307,
+    "tvdb": 70897,
+    "wikidata": "Q2081494"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1536,7 +1980,12 @@
    "slug": "Ed_Sullivan_Show_-_Remastered_(The)",
    "title": "The Ed Sullivan Show - Remastered",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0040053",
+    "tmdb": 5307,
+    "tvdb": 70897,
+    "wikidata": "Q2081494"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1581,7 +2030,12 @@
    "slug": "Eddie_Capra_Mysteries",
    "title": "The Eddie Capra Mysteries - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0077005",
+    "tmdb": 28683,
+    "tvdb": 76487,
+    "wikidata": "Q14752495"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1596,7 +2050,12 @@
    "slug": "Eddie_Capra_Mysteries_-_Ending",
    "title": "The Eddie Capra Mysteries - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0077005",
+    "tmdb": 28683,
+    "tvdb": 76487,
+    "wikidata": "Q14752495"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1626,7 +2085,11 @@
    "slug": "Eddsworld",
    "title": "Eddsworld - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2204916",
+    "tmdb": 325283,
+    "wikidata": "Q2614759"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1716,7 +2179,12 @@
    "slug": "Edge_of_Darkness",
    "title": "Edge of Darkness - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090424",
+    "tmdb": 13865,
+    "tvdb": 71529,
+    "wikidata": "Q451399"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1731,7 +2199,12 @@
    "slug": "Edge_of_Heaven",
    "title": "Edge of Heaven - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3011234",
+    "tmdb": 123971,
+    "tvdb": 278579,
+    "wikidata": "Q16991653"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1746,7 +2219,12 @@
    "slug": "Edge_of_Night_-_1956",
    "title": "The Edge of Night - 1956",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1761,7 +2239,12 @@
    "slug": "Edge_of_Night_-_1956_-_Ending",
    "title": "The Edge of Night - 1956 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1776,7 +2259,12 @@
    "slug": "Edge_of_Night_-_1964",
    "title": "The Edge of Night - 1964",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1791,7 +2279,12 @@
    "slug": "Edge_of_Night_-_1964_-_Ending",
    "title": "The Edge of Night - 1964 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1806,7 +2299,12 @@
    "slug": "Edge_of_Night_-_1972_-_Ending",
    "title": "The Edge of Night - 1972 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1821,7 +2319,12 @@
    "slug": "Edge_of_Night_-_1975",
    "title": "The Edge of Night - 1975",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1836,7 +2339,12 @@
    "slug": "Edge_of_Night_-_1975_-_Ending",
    "title": "The Edge of Night - 1975 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1851,7 +2359,12 @@
    "slug": "Edge_of_Night_-_1976",
    "title": "The Edge of Night - 1976",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1866,7 +2379,12 @@
    "slug": "Edge_of_Night_-_1976_-_Ending",
    "title": "The Edge of Night - 1976 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1881,7 +2399,12 @@
    "slug": "Edge_of_Night_-_1976_-_Ending_2",
    "title": "The Edge of Night - 1976 - Ending 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1896,7 +2419,12 @@
    "slug": "Edge_of_Night_-_1976_-_Intro",
    "title": "The Edge of Night - 1976 - Opening",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1911,7 +2439,12 @@
    "slug": "Edge_of_Night_-_1978",
    "title": "The Edge of Night - 1978",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1926,7 +2459,12 @@
    "slug": "Edge_of_Night_-_1979",
    "title": "The Edge of Night - 1979",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1941,7 +2479,12 @@
    "slug": "Edge_of_Night_-_1979_-_Ending",
    "title": "The Edge of Night - 1979 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1956,7 +2499,12 @@
    "slug": "Edge_of_Night_-_1980",
    "title": "The Edge of Night - 1980",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1971,7 +2519,12 @@
    "slug": "Edge_of_Night_-_1980_-_Ending",
    "title": "The Edge of Night - 1980 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1986,7 +2539,12 @@
    "slug": "Edge_of_Night_-_1980_-_Ending_2",
    "title": "The Edge of Night - 1980 - Ending 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2001,7 +2559,12 @@
    "slug": "Edge_of_Night_-_1981",
    "title": "The Edge of Night - 1981",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2016,7 +2579,12 @@
    "slug": "Edge_of_Night_-_1982_-_Ending",
    "title": "The Edge of Night - 1982 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2031,7 +2599,12 @@
    "slug": "Edge_of_Night_-_1982_-_Ending_-_Alt",
    "title": "The Edge of Night - 1982 - Ending - Alt",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2046,7 +2619,12 @@
    "slug": "Edge_of_Night_-_1983",
    "title": "The Edge of Night - 1983",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2061,7 +2639,12 @@
    "slug": "Edge_of_Night_-_1983_-_Ending",
    "title": "The Edge of Night - 1983 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2076,7 +2659,12 @@
    "slug": "Edge_of_Night_-_1984",
    "title": "The Edge of Night - 1984",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2091,7 +2679,12 @@
    "slug": "Edge_of_Night_-_1984_-_Ending",
    "title": "The Edge of Night - 1984 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2106,7 +2699,12 @@
    "slug": "Edge_of_Night_-_60s_-_Ending",
    "title": "The Edge of Night - 60s - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2121,7 +2719,12 @@
    "slug": "Edge_of_Night_-_60s_Version",
    "title": "The Edge of Night - 60s Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048860",
+    "tmdb": 5429,
+    "tvdb": 70810,
+    "wikidata": "Q1247581"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2136,7 +2739,12 @@
    "slug": "Edgemont",
    "title": "Edgemont - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0272379",
+    "tmdb": 2357,
+    "tvdb": 72414,
+    "wikidata": "Q2517929"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2166,7 +2774,12 @@
    "slug": "Edison_Twins_(The)",
    "title": "The Edison Twins - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083410",
+    "tmdb": 10915,
+    "tvdb": 78136,
+    "wikidata": "Q1065288"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2181,7 +2794,12 @@
    "slug": "Edison_Twins_-_Ending_(The)",
    "title": "The Edison Twins - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083410",
+    "tmdb": 10915,
+    "tvdb": 78136,
+    "wikidata": "Q1065288"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2196,7 +2814,12 @@
    "slug": "Edison_Twins___1989___French",
    "title": "The Edison Twins - 1989 - French",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083410",
+    "tmdb": 10915,
+    "tvdb": 78136,
+    "wikidata": "Q1065288"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2211,7 +2834,12 @@
    "slug": "Edison_Twins___Version_1",
    "title": "The Edison Twins - Version 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083410",
+    "tmdb": 10915,
+    "tvdb": 78136,
+    "wikidata": "Q1065288"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2286,7 +2914,12 @@
    "slug": "Education_of_Max_Bickford_(The)",
    "title": "The Education of Max Bickford - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0285356",
+    "tmdb": 9816,
+    "tvdb": 72958,
+    "wikidata": "Q7731606"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2301,7 +2934,12 @@
    "slug": "Edward_and_Mrs_Simpson",
    "title": "Edward and Mrs. Simpson - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0080212",
+    "tmdb": 12209,
+    "tvdb": 70982,
+    "wikidata": "Q3048730"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2316,7 +2954,12 @@
    "slug": "Edward_and_Mrs_Simpson_-_Ending",
    "title": "Edward and Mrs. Simpson - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0080212",
+    "tmdb": 12209,
+    "tvdb": 70982,
+    "wikidata": "Q3048730"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2361,7 +3004,12 @@
    "slug": "Eek_the_Cat",
    "title": "Eek! the Cat - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0103408",
+    "tmdb": 3370,
+    "tvdb": 76296,
+    "wikidata": "Q1201030"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2376,7 +3024,12 @@
    "slug": "Eerie_Indiana",
    "title": "Eerie, Indiana - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0101088",
+    "tmdb": 4045,
+    "tvdb": 73429,
+    "wikidata": "Q1295458"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2391,7 +3044,12 @@
    "slug": "Eerie_Indiana_-_Ending",
    "title": "Eerie, Indiana - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0101088",
+    "tmdb": 4045,
+    "tvdb": 73429,
+    "wikidata": "Q1295458"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2406,7 +3064,12 @@
    "slug": "Eerie_Indiana_-_Monolog",
    "title": "Eerie, Indiana - Monolog",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0101088",
+    "tmdb": 4045,
+    "tvdb": 73429,
+    "wikidata": "Q1295458"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2466,7 +3129,12 @@
    "slug": "Eggheads",
    "title": "Eggheads - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0386929",
+    "tmdb": 3584,
+    "tvdb": 73288,
+    "wikidata": "Q1297666"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2481,7 +3149,12 @@
    "slug": "Eggheads_-_Ending",
    "title": "Eggheads - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0386929",
+    "tmdb": 3584,
+    "tvdb": 73288,
+    "wikidata": "Q1297666"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2541,7 +3214,12 @@
    "slug": "Eight_Is_Enough",
    "title": "Eight Is Enough - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0075500",
+    "tmdb": 4382,
+    "tvdb": 77771,
+    "wikidata": "Q1093154"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2556,7 +3234,12 @@
    "slug": "Eight_is_Enough_-_1977",
    "title": "Eight Is Enough - 1977",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0075500",
+    "tmdb": 4382,
+    "tvdb": 77771,
+    "wikidata": "Q1093154"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2571,7 +3254,12 @@
    "slug": "Eight_is_Enough_-_1977_-_Ending",
    "title": "Eight Is Enough - 1977 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0075500",
+    "tmdb": 4382,
+    "tvdb": 77771,
+    "wikidata": "Q1093154"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2586,7 +3274,12 @@
    "slug": "Eight_is_Enough_-_1977_-_Ver_2",
    "title": "Eight Is Enough - 1977 - Version 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0075500",
+    "tmdb": 4382,
+    "tvdb": 77771,
+    "wikidata": "Q1093154"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2601,7 +3294,12 @@
    "slug": "Eight_is_Enough_-_1978",
    "title": "Eight Is Enough - 1978",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0075500",
+    "tmdb": 4382,
+    "tvdb": 77771,
+    "wikidata": "Q1093154"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2616,7 +3314,12 @@
    "slug": "Eight_is_Enough_-_1978_-_Ending",
    "title": "Eight Is Enough - 1978 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0075500",
+    "tmdb": 4382,
+    "tvdb": 77771,
+    "wikidata": "Q1093154"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2631,7 +3334,12 @@
    "slug": "Eight_is_Enough_-_CD_Version",
    "title": "Eight Is Enough - CD Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0075500",
+    "tmdb": 4382,
+    "tvdb": 77771,
+    "wikidata": "Q1093154"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2646,7 +3354,12 @@
    "slug": "Eight_is_Enough_-_Pilot",
    "title": "Eight Is Enough - Pilot",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0075500",
+    "tmdb": 4382,
+    "tvdb": 77771,
+    "wikidata": "Q1093154"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2661,7 +3374,12 @@
    "slug": "Eight_is_Enough_-_Pilot_-_Ending",
    "title": "Eight Is Enough - Pilot - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0075500",
+    "tmdb": 4382,
+    "tvdb": 77771,
+    "wikidata": "Q1093154"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2676,7 +3394,12 @@
    "slug": "Eight_Is_Enough_-_Remastered",
    "title": "Eight Is Enough - Remastered",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0075500",
+    "tmdb": 4382,
+    "tvdb": 77771,
+    "wikidata": "Q1093154"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2706,7 +3429,12 @@
    "slug": "Eischied",
    "title": "Eischied - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078609",
+    "tmdb": 14469,
+    "tvdb": 76159,
+    "wikidata": "Q5349898"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2721,7 +3449,12 @@
    "slug": "Eisenhower_and_Lutz",
    "title": "Eisenhower & Lutz - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094454",
+    "tmdb": 6602,
+    "tvdb": 76767,
+    "wikidata": "Q5349941"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2736,7 +3469,12 @@
    "slug": "Ekaterina___The_Rise_of_Catherine_the_Great",
    "title": "Екатерина - The Rise of Catherine the Great",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt4231140",
+    "tmdb": 71152,
+    "tvdb": 288654,
+    "wikidata": "Q2941802"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2766,7 +3504,12 @@
    "slug": "El_Chavo_del_Ocho",
    "title": "El Chavo del Ocho - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0229889",
+    "tmdb": 47,
+    "tvdb": 82516,
+    "wikidata": "Q1323981"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2811,7 +3554,11 @@
    "slug": "el_Nombre_-_Full",
    "title": "El Nombre - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt5108148",
+    "tvdb": 339858,
+    "wikidata": "Q5351695"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2826,7 +3573,12 @@
    "slug": "El_Tigre_-_The_Adventures_of_Manny_Rivera",
    "title": "El Tigre: The Adventures of Manny Rivera - The Adventures of Manny Rivera",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0805837",
+    "tmdb": 6046,
+    "tvdb": 256055,
+    "wikidata": "Q1194639"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2841,7 +3593,12 @@
    "slug": "El_Tigre_The_Adventures_of_Manny_Rivera",
    "title": "El Tigre: The Adventures of Manny Rivera - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0805837",
+    "tmdb": 6046,
+    "tvdb": 256055,
+    "wikidata": "Q1194639"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2916,7 +3673,12 @@
    "slug": "Electra_Woman_and_Dyna_Girl",
    "title": "Electra Woman and Dyna Girl - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0147762",
+    "tmdb": 4228,
+    "tvdb": 70402,
+    "wikidata": "Q16992337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2931,7 +3693,12 @@
    "slug": "Electra_Woman_and_Dyna_Girl_-_Back_to_ElectraBase",
    "title": "Electra Woman and Dyna Girl - Back to ElectraBase",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0147762",
+    "tmdb": 4228,
+    "tvdb": 70402,
+    "wikidata": "Q16992337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2946,7 +3713,12 @@
    "slug": "Electra_Woman_and_Dyna_Girl_-_Chase_Scene",
    "title": "Electra Woman and Dyna Girl - Chase Scene",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0147762",
+    "tmdb": 4228,
+    "tvdb": 70402,
+    "wikidata": "Q16992337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2961,7 +3733,12 @@
    "slug": "Electra_Woman_and_Dyna_Girl_-_Commercial_Break",
    "title": "Electra Woman and Dyna Girl - Commercial Break",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0147762",
+    "tmdb": 4228,
+    "tvdb": 70402,
+    "wikidata": "Q16992337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2976,7 +3753,12 @@
    "slug": "Electra_Woman_and_Dyna_Girl_-_Cyndi_Lauper",
    "title": "Electra Woman and Dyna Girl - Cyndi Lauper",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0147762",
+    "tmdb": 4228,
+    "tvdb": 70402,
+    "wikidata": "Q16992337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2991,7 +3773,12 @@
    "slug": "Electra_Woman_and_Dyna_Girl_-_Ending",
    "title": "Electra Woman and Dyna Girl - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0147762",
+    "tmdb": 4228,
+    "tvdb": 70402,
+    "wikidata": "Q16992337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3006,7 +3793,12 @@
    "slug": "Electra_Woman_and_Dyna_Girl_-_Longer_Ending",
    "title": "Electra Woman and Dyna Girl - Longer Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0147762",
+    "tmdb": 4228,
+    "tvdb": 70402,
+    "wikidata": "Q16992337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3021,7 +3813,12 @@
    "slug": "Electra_Woman_and_Dyna_Girl_-_Opening_-_Unaired_2001_Pilot",
    "title": "Electra Woman and Dyna Girl - Opening - Unaired 2001 Pilot",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0147762",
+    "tmdb": 4228,
+    "tvdb": 70402,
+    "wikidata": "Q16992337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3036,7 +3833,12 @@
    "slug": "Electra_Woman_and_Dyna_Girl_-_Pursuit",
    "title": "Electra Woman and Dyna Girl - Pursuit",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0147762",
+    "tmdb": 4228,
+    "tvdb": 70402,
+    "wikidata": "Q16992337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3051,7 +3853,12 @@
    "slug": "Electra_Woman_and_Dyna_Girl_-_Rushing_back_to_Electra_Base",
    "title": "Electra Woman and Dyna Girl - Rushing back to Electra Base",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0147762",
+    "tmdb": 4228,
+    "tvdb": 70402,
+    "wikidata": "Q16992337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3066,7 +3873,12 @@
    "slug": "Electra_Woman_and_Dyna_Girl_-_To_Be_Continued",
    "title": "Electra Woman and Dyna Girl - To Be Continued",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0147762",
+    "tmdb": 4228,
+    "tvdb": 70402,
+    "wikidata": "Q16992337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3081,7 +3893,12 @@
    "slug": "Electra_Woman_and_Dyna_Girl_-_Unaired_Pilot_-_Ending",
    "title": "Electra Woman and Dyna Girl - Unaired Pilot - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0147762",
+    "tmdb": 4228,
+    "tvdb": 70402,
+    "wikidata": "Q16992337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3096,7 +3913,12 @@
    "slug": "Electra_Woman_and_Dyna_Girl_-_Whats_Up_Frank",
    "title": "Electra Woman and Dyna Girl - Whats Up Frank",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0147762",
+    "tmdb": 4228,
+    "tvdb": 70402,
+    "wikidata": "Q16992337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3111,7 +3933,10 @@
    "slug": "Electric_Circus",
    "title": "Electric Circus - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0229895",
+    "wikidata": "Q5357330"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3246,7 +4071,12 @@
    "slug": "Electric_Company_-_2009_(The)",
    "title": "The Electric Company - 2009",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0995011",
+    "tmdb": 16202,
+    "tvdb": 112181,
+    "wikidata": "Q7731708"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3696,7 +4526,12 @@
    "slug": "Electric_Dreams_-_Giorgio_Moroder_-_The_Duel",
    "title": "Electric Dreams - Giorgio Moroder - The Duel",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt5711280",
+    "tmdb": 70391,
+    "tvdb": 329083,
+    "wikidata": "Q24965508"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3726,7 +4561,12 @@
    "slug": "Elementary",
    "title": "Elementary - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2191671",
+    "tmdb": 1415,
+    "tvdb": 255316,
+    "wikidata": "Q247643"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3741,7 +4581,12 @@
    "slug": "Elementary_-_Edited",
    "title": "Elementary - Edited",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2191671",
+    "tmdb": 1415,
+    "tvdb": 255316,
+    "wikidata": "Q247643"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3756,7 +4601,12 @@
    "slug": "Elephant_Boy",
    "title": "Elephant Boy - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0163443",
+    "tmdb": 101301,
+    "tvdb": 330050,
+    "wikidata": "Q1326262"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3771,7 +4621,12 @@
    "slug": "Elephant_Show_-_Season_1_(The)",
    "title": "The Elephant Show - Season 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0086800",
+    "tmdb": 29300,
+    "tvdb": 72243,
+    "wikidata": "Q7731762"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3786,7 +4641,12 @@
    "slug": "Elephant_Show_-_Season_3_(The)",
    "title": "The Elephant Show - Season 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0086800",
+    "tmdb": 29300,
+    "tvdb": 72243,
+    "wikidata": "Q7731762"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3876,7 +4736,12 @@
    "slug": "Elfen_Lied_-_Lilium",
    "title": "Elfen Lied - Lilium",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0480489",
+    "tmdb": 42671,
+    "tvdb": 75941,
+    "wikidata": "Q1328446"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3891,7 +4756,12 @@
    "slug": "Eli_Stone",
    "title": "Eli Stone - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0892535",
+    "tmdb": 1365,
+    "tvdb": 81025,
+    "wikidata": "Q965409"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3906,7 +4776,12 @@
    "slug": "Elimidate",
    "title": "Elimidate - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0303579",
+    "tmdb": 10018,
+    "tvdb": 71675,
+    "wikidata": "Q5361042"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3921,7 +4796,12 @@
    "slug": "Elimidate_-_Ending",
    "title": "Elimidate - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0303579",
+    "tmdb": 10018,
+    "tvdb": 71675,
+    "wikidata": "Q5361042"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3936,7 +4816,12 @@
    "slug": "Elizabeth_R",
    "title": "Elizabeth R - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0066652",
+    "tmdb": 1103,
+    "tvdb": 70991,
+    "wikidata": "Q1278399"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3951,7 +4836,12 @@
    "slug": "Ellen",
    "title": "Ellen - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0108761",
+    "tmdb": 271,
+    "tvdb": 76813,
+    "wikidata": "Q82226"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3966,7 +4856,12 @@
    "slug": "Ellen___These_Friends_of_Mine",
    "title": "Ellen - These Friends of Mine",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0108761",
+    "tmdb": 271,
+    "tvdb": 76813,
+    "wikidata": "Q82226"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3996,7 +4891,12 @@
    "slug": "Ellen_Degeneres_Show_-_2007_(The)",
    "title": "The Ellen DeGeneres Show - 2007",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0379623",
+    "tmdb": 562,
+    "tvdb": 72194,
+    "wikidata": "Q839150"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4011,7 +4911,12 @@
    "slug": "Ellen_Degeneres_Show_-_Early_Version_(The)",
    "title": "The Ellen DeGeneres Show - Early Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0379623",
+    "tmdb": 562,
+    "tvdb": 72194,
+    "wikidata": "Q839150"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4026,7 +4931,12 @@
    "slug": "Ellens_Acres",
    "title": "Ellen's Acres - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0948100",
+    "tmdb": 2828,
+    "tvdb": 463577,
+    "wikidata": "Q5364706"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4041,7 +4951,12 @@
    "slug": "Ellery_Queen",
    "title": "Ellery Queen - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0072496",
+    "tmdb": 13925,
+    "tvdb": 78192,
+    "wikidata": "Q1083354"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4056,7 +4971,11 @@
    "slug": "Elliot_Moose",
    "title": "Elliot Moose - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0373522",
+    "tmdb": 14873,
+    "wikidata": "Q3764978"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4116,7 +5035,10 @@
    "slug": "Elly_and_Jools",
    "title": "Elly and Jools - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0218762",
+    "wikidata": "Q4531292"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4131,7 +5053,10 @@
    "slug": "Elly_and_Jools_-_Closing",
    "title": "Elly and Jools - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0218762",
+    "wikidata": "Q4531292"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4431,7 +5356,11 @@
    "slug": "Emergency_Vets",
    "title": "Emergency Vets - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0361173",
+    "tmdb": 989,
+    "wikidata": "Q5370663"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4446,7 +5375,12 @@
    "slug": "Emergency_Ward_10",
    "title": "Emergency-Ward 10 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0159870",
+    "tmdb": 13344,
+    "tvdb": 76593,
+    "wikidata": "Q5370751"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4461,7 +5395,12 @@
    "slug": "Emeril_Live",
    "title": "Teri Meri Love Stories - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0298633",
+    "tmdb": 4294,
+    "tvdb": 71799,
+    "wikidata": "Q5370823"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4476,7 +5415,12 @@
    "slug": "Emily_of_New_Moon",
    "title": "Emily of New Moon - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0135727",
+    "tmdb": 12863,
+    "tvdb": 75494,
+    "wikidata": "Q4352692"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4491,7 +5435,12 @@
    "slug": "Emily_Owens,_M.D.__-_Ending",
    "title": "Emily Owens, M.D. - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2290339",
+    "tmdb": 45298,
+    "tvdb": 259106,
+    "wikidata": "Q197897"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4506,7 +5455,12 @@
    "slug": "Emmerdale_-_1993",
    "title": "Emmerdale - 1993",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0068069",
+    "tmdb": 2527,
+    "tvdb": 77715,
+    "wikidata": "Q1247575"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4521,7 +5475,12 @@
    "slug": "Emmerdale_-_1998",
    "title": "Emmerdale - 1998",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0068069",
+    "tmdb": 2527,
+    "tvdb": 77715,
+    "wikidata": "Q1247575"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4536,7 +5495,12 @@
    "slug": "Emmerdale_-_1998_-_2nd_Version",
    "title": "Emmerdale - 1998 - 2nd Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0068069",
+    "tmdb": 2527,
+    "tvdb": 77715,
+    "wikidata": "Q1247575"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4551,7 +5515,12 @@
    "slug": "Emmerdale_-_2001",
    "title": "Emmerdale - 2001",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0068069",
+    "tmdb": 2527,
+    "tvdb": 77715,
+    "wikidata": "Q1247575"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4566,7 +5535,12 @@
    "slug": "Emmerdale_-_2006",
    "title": "Emmerdale at 40 - 2006",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0068069",
+    "tmdb": 2527,
+    "tvdb": 77715,
+    "wikidata": "Q1247575"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4581,7 +5555,12 @@
    "slug": "Emmerdale_-_2011",
    "title": "Emmerdale at 40 - 2011",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0068069",
+    "tmdb": 2527,
+    "tvdb": 77715,
+    "wikidata": "Q1247575"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4596,7 +5575,12 @@
    "slug": "Emmerdale_-_Christmas_2006",
    "title": "Emmerdale at 40 - Christmas 2006",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0068069",
+    "tmdb": 2527,
+    "tvdb": 77715,
+    "wikidata": "Q1247575"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4611,7 +5595,12 @@
    "slug": "Emmerdale_-_Down_Under",
    "title": "Emmerdale - Down Under",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0068069",
+    "tmdb": 2527,
+    "tvdb": 77715,
+    "wikidata": "Q1247575"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4731,7 +5720,12 @@
    "slug": "Emperors_New_School",
    "title": "The Emperor's New School - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0465327",
+    "tmdb": 4623,
+    "tvdb": 79855,
+    "wikidata": "Q633432"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4746,7 +5740,12 @@
    "slug": "Emperors_New_School_(The)",
    "title": "The Emperor's New School - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0465327",
+    "tmdb": 4623,
+    "tvdb": 79855,
+    "wikidata": "Q633432"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4761,7 +5760,12 @@
    "slug": "Emperors_New_School_-_Dirk_Brock_(The)",
    "title": "The Emperor's New School - Dirk Brock",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0465327",
+    "tmdb": 4623,
+    "tvdb": 79855,
+    "wikidata": "Q633432"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4776,7 +5780,12 @@
    "slug": "Emperors_New_School_-_Ending_(The)",
    "title": "The Emperor's New School - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0465327",
+    "tmdb": 4623,
+    "tvdb": 79855,
+    "wikidata": "Q633432"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4791,7 +5800,12 @@
    "slug": "Emperors_New_School_-_Kuzco_Dance_(The)",
    "title": "The Emperor's New School - Kuzco Dance",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0465327",
+    "tmdb": 4623,
+    "tvdb": 79855,
+    "wikidata": "Q633432"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4806,7 +5820,12 @@
    "slug": "Emperors_New_School_-_Micchu_Pachu_(The)",
    "title": "The Emperor's New School - Micchu Pachu",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0465327",
+    "tmdb": 4623,
+    "tvdb": 79855,
+    "wikidata": "Q633432"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4821,7 +5840,12 @@
    "slug": "Empire_-_1962-64",
    "title": "Empire - 1962-64",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0055663",
+    "tmdb": 7861,
+    "tvdb": 73519,
+    "wikidata": "Q5374003"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4836,7 +5860,11 @@
    "slug": "Empire___1984",
    "title": "Empire - 1984",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0086706",
+    "tmdb": 23809,
+    "wikidata": "Q5374004"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4851,7 +5879,12 @@
    "slug": "Empire_Road___Matumbi",
    "title": "Empire Road - Matumbi",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0196242",
+    "tmdb": 20128,
+    "tvdb": 73169,
+    "wikidata": "Q5374116"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4881,7 +5914,12 @@
    "slug": "Empty_Nest",
    "title": "Empty Nest - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094455",
+    "tmdb": 2823,
+    "tvdb": 76867,
+    "wikidata": "Q130346"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4896,7 +5934,12 @@
    "slug": "Empty_Nest_-_Season_1",
    "title": "Empty Nest - Season 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094455",
+    "tmdb": 2823,
+    "tvdb": 76867,
+    "wikidata": "Q130346"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4941,7 +5984,12 @@
    "slug": "Encyclopedia",
    "title": "Encyclopedia of Pitiful Creatures - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0299291",
+    "tmdb": 18012,
+    "tvdb": 423026,
+    "wikidata": "Q5375667"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4956,7 +6004,12 @@
    "slug": "Endurance",
    "title": "Endurance - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0369100",
+    "tmdb": 2792,
+    "tvdb": 71264,
+    "wikidata": "Q5376654"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4971,7 +6024,12 @@
    "slug": "Enemy_at_the_Door",
    "title": "Enemy at the Door - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0122818",
+    "tmdb": 12213,
+    "tvdb": 73036,
+    "wikidata": "Q3874591"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5001,7 +6059,11 @@
    "slug": "ENG_-_Electronic_News_Gathering",
    "title": "E.N.G. - Electronic News Gathering",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt6235026",
+    "tvdb": 328106,
+    "wikidata": "Q124478034"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5031,7 +6093,12 @@
    "slug": "Engie_Benjy___Ending",
    "title": "Engie Benjy - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0887225",
+    "tmdb": 17829,
+    "tvdb": 95091,
+    "wikidata": "Q1811474"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5046,7 +6113,12 @@
    "slug": "Engine_Sentai_Go-Onger_-_Full",
    "title": "Engine Sentai Go Onger - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1263228",
+    "tmdb": 5615,
+    "tvdb": 434386,
+    "wikidata": "Q375062"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5061,7 +6133,12 @@
    "slug": "Engine_Sentai_Go-Onger_-_Opening_1",
    "title": "Engine Sentai Go Onger - Opening 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1263228",
+    "tmdb": 5615,
+    "tvdb": 434386,
+    "wikidata": "Q375062"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5076,7 +6153,12 @@
    "slug": "Engine_Sentai_Go-Onger_-_Opening_2",
    "title": "Engine Sentai Go Onger - Opening 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1263228",
+    "tmdb": 5615,
+    "tvdb": 434386,
+    "wikidata": "Q375062"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5091,7 +6173,12 @@
    "slug": "Engine_Sentai_Go-Onger_-_Opening_5",
    "title": "Engine Sentai Go Onger - Opening 5",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1263228",
+    "tmdb": 5615,
+    "tvdb": 434386,
+    "wikidata": "Q375062"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5106,7 +6193,12 @@
    "slug": "Engine_Sentai_Go_Onger___Ending",
    "title": "Engine Sentai Go Onger - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1263228",
+    "tmdb": 5615,
+    "tvdb": 434386,
+    "wikidata": "Q375062"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5181,7 +6273,12 @@
    "slug": "Enid_Blyton_Adventure_Series_(The)",
    "title": "The Enid Blyton Adventure Series - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0111952",
+    "tmdb": 29119,
+    "tvdb": 70404,
+    "wikidata": "Q1212151"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5196,7 +6293,12 @@
    "slug": "Enid_Blyton_Adventure_Series_-_Ending_(The)",
    "title": "The Enid Blyton Adventure Series - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0111952",
+    "tmdb": 29119,
+    "tvdb": 70404,
+    "wikidata": "Q1212151"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5256,7 +6358,12 @@
    "slug": "Enlisted",
    "title": "Enlisted - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2741950",
+    "tmdb": 50844,
+    "tvdb": 269591,
+    "wikidata": "Q13417246"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5271,7 +6378,12 @@
    "slug": "Enlisted_-_2014",
    "title": "Enlisted - 2014",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2741950",
+    "tmdb": 50844,
+    "tvdb": 269591,
+    "wikidata": "Q13417246"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5301,7 +6413,12 @@
    "slug": "Enos",
    "title": "Enos - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0080213",
+    "tmdb": 10473,
+    "tvdb": 70406,
+    "wikidata": "Q2070469"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5496,7 +6613,12 @@
    "slug": "Entertainment_Tonight",
    "title": "Entertainment Tonight - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0081857",
+    "tmdb": 1387,
+    "tvdb": 70640,
+    "wikidata": "Q3055086"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5511,7 +6633,11 @@
    "slug": "Entertainment_USA",
    "title": "Entertainment USA - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0348922",
+    "tmdb": 48683,
+    "wikidata": "Q16991798"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5526,7 +6652,11 @@
    "slug": "Entertainment_USA_-_Intro",
    "title": "Entertainment USA - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0348922",
+    "tmdb": 48683,
+    "wikidata": "Q16991798"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5541,7 +6671,11 @@
    "slug": "Entertainment_USA_-_Longer",
    "title": "Entertainment USA - Longer",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0348922",
+    "tmdb": 48683,
+    "wikidata": "Q16991798"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5571,7 +6705,12 @@
    "slug": "Entourage",
    "title": "Entourage - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0387199",
+    "tmdb": 1940,
+    "tvdb": 74543,
+    "wikidata": "Q253205"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6471,7 +7610,12 @@
    "slug": "Episodes",
    "title": "Episodes - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1582350",
+    "tmdb": 31841,
+    "tvdb": 123581,
+    "wikidata": "Q1164742"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6486,7 +7630,12 @@
    "slug": "Epitafios_-_Version_1",
    "title": "Epitafios - Version 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0423646",
+    "tmdb": 12838,
+    "tvdb": 82341,
+    "wikidata": "Q1347430"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6501,7 +7650,12 @@
    "slug": "Epitafios_-_Version_2",
    "title": "Epitafios - Version 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0423646",
+    "tmdb": 12838,
+    "tvdb": 82341,
+    "wikidata": "Q1347430"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6516,7 +7670,12 @@
    "slug": "Equal_Justice_-_Opening_1",
    "title": "Equal Justice - Opening 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098789",
+    "tmdb": 25072,
+    "tvdb": 72410,
+    "wikidata": "Q3717597"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6531,7 +7690,12 @@
    "slug": "Equal_Justice_-_Opening_2",
    "title": "Equal Justice - Opening 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098789",
+    "tmdb": 25072,
+    "tvdb": 72410,
+    "wikidata": "Q3717597"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6681,7 +7845,12 @@
    "slug": "Ergo_Proxy",
    "title": "Ergo Proxy - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0791205",
+    "tmdb": 1097,
+    "tvdb": 79228,
+    "wikidata": "Q832098"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6696,7 +7865,12 @@
    "slug": "Ergo_Proxy_-_Ending",
    "title": "Ergo Proxy - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0791205",
+    "tmdb": 1097,
+    "tvdb": 79228,
+    "wikidata": "Q832098"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6711,7 +7885,12 @@
    "slug": "Ergo_Proxy_-_Ending_-_Full",
    "title": "Ergo Proxy - Ending - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0791205",
+    "tmdb": 1097,
+    "tvdb": 79228,
+    "wikidata": "Q832098"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6726,7 +7905,12 @@
    "slug": "Ergo_Proxy_-_Opening",
    "title": "Ergo Proxy - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0791205",
+    "tmdb": 1097,
+    "tvdb": 79228,
+    "wikidata": "Q832098"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6741,7 +7925,12 @@
    "slug": "Ergo_Proxy_-_Opening_-_Full",
    "title": "Ergo Proxy - Opening - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0791205",
+    "tmdb": 1097,
+    "tvdb": 79228,
+    "wikidata": "Q832098"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6756,7 +7945,12 @@
    "slug": "Eric_Andre_Show_(The)",
    "title": "The Eric Andre Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2244495",
+    "tmdb": 56590,
+    "tvdb": 259184,
+    "wikidata": "Q7732373"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6786,7 +7980,12 @@
    "slug": "Erky_Perky",
    "title": "Erky Perky - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1000955",
+    "tmdb": 1962,
+    "tvdb": 255816,
+    "wikidata": "Q5389708"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6801,7 +8000,12 @@
    "slug": "Erky_Perky___Ending",
    "title": "Erky Perky - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1000955",
+    "tmdb": 1962,
+    "tvdb": 255816,
+    "wikidata": "Q5389708"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6861,7 +8065,12 @@
    "slug": "Ernie_Kovacs_Show_-_Closing_(The)",
    "title": "The Ernie Kovacs Show - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0044262",
+    "tmdb": 19052,
+    "tvdb": 402771,
+    "wikidata": "Q7732381"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6876,7 +8085,12 @@
    "slug": "Ernie_Kovacs_Show_-_Nairobi_Trio_-_Original_Music_(The)",
    "title": "The Ernie Kovacs Show - Nairobi Trio - Original Music",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0044262",
+    "tmdb": 19052,
+    "tvdb": 402771,
+    "wikidata": "Q7732381"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6906,7 +8120,12 @@
    "slug": "Escape_To_The_Country_-_Ending",
    "title": "Escape to the Country - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0390700",
+    "tmdb": 6390,
+    "tvdb": 91171,
+    "wikidata": "Q5397097"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6921,7 +8140,12 @@
    "slug": "Escape_To_The_Country_-_Opening",
    "title": "Escape to the Country - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0390700",
+    "tmdb": 6390,
+    "tvdb": 91171,
+    "wikidata": "Q5397097"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6981,7 +8205,12 @@
    "slug": "Espionage",
    "title": "Spy Web: International Espionage - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0056754",
+    "tmdb": 12030,
+    "tvdb": 77432,
+    "wikidata": "Q3859276"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7401,7 +8630,10 @@
    "slug": "ESPN_College_Football",
    "title": "ESPN College Football - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1488698",
+    "wikidata": "Q5324229"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7416,7 +8648,10 @@
    "slug": "ESPN_College_Football_-_1",
    "title": "ESPN College Football - 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1488698",
+    "wikidata": "Q5324229"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7431,7 +8666,10 @@
    "slug": "ESPN_College_Football_-_2",
    "title": "ESPN College Football - 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1488698",
+    "wikidata": "Q5324229"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7446,7 +8684,10 @@
    "slug": "ESPN_College_Football_-_2010",
    "title": "ESPN College Football - 2010",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1488698",
+    "wikidata": "Q5324229"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7461,7 +8702,10 @@
    "slug": "ESPN_College_Football_-_2010_-_Long",
    "title": "ESPN College Football - 2010 - Long",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1488698",
+    "wikidata": "Q5324229"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7476,7 +8720,10 @@
    "slug": "ESPN_College_Football_-_2010_-_Short",
    "title": "ESPN College Football - 2010 - Short",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1488698",
+    "wikidata": "Q5324229"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7491,7 +8738,10 @@
    "slug": "ESPN_College_Football_-_3",
    "title": "ESPN College Football - 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1488698",
+    "wikidata": "Q5324229"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7506,7 +8756,10 @@
    "slug": "ESPN_College_Football_-_4",
    "title": "ESPN College Football - 4",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1488698",
+    "wikidata": "Q5324229"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7521,7 +8774,10 @@
    "slug": "ESPN_College_Football_-_5",
    "title": "ESPN College Football - 5",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1488698",
+    "wikidata": "Q5324229"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7536,7 +8792,10 @@
    "slug": "ESPN_College_Football_-_6",
    "title": "ESPN College Football - 6",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1488698",
+    "wikidata": "Q5324229"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7551,7 +8810,10 @@
    "slug": "ESPN_College_Football_-__1980s",
    "title": "ESPN College Football - 1980s",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1488698",
+    "wikidata": "Q5324229"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7566,7 +8828,10 @@
    "slug": "ESPN_College_Football_-__1981",
    "title": "ESPN College Football - 1981",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1488698",
+    "wikidata": "Q5324229"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7596,7 +8861,10 @@
    "slug": "ESPN_College_Football___1980",
    "title": "ESPN College Football - 1980",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1488698",
+    "wikidata": "Q5324229"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7611,7 +8879,10 @@
    "slug": "ESPN_College_Football___2015____Cue",
    "title": "ESPN College Football - 2015 - Cue",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1488698",
+    "wikidata": "Q5324229"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7626,7 +8897,10 @@
    "slug": "ESPN_College_Football___2015___Middle",
    "title": "ESPN College Football - 2015 - Middle",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1488698",
+    "wikidata": "Q5324229"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7836,7 +9110,10 @@
    "slug": "ESPN_Sunday_Night_Football",
    "title": "ESPN Sunday Night Football - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1136193",
+    "wikidata": "Q5324279"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7956,7 +9233,12 @@
    "slug": "Euphoria_-_Opening_Theme",
    "title": "Euphoria - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt8772296",
+    "tmdb": 85552,
+    "tvdb": 360261,
+    "wikidata": "Q56275505"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8016,7 +9298,12 @@
    "slug": "Eureka_Seven",
    "title": "Eureka Seven - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0765491",
+    "tmdb": 889,
+    "tvdb": 79360,
+    "wikidata": "Q962161"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8046,7 +9333,11 @@
    "slug": "Eureka_Seven_-_AO",
    "title": "Eureka Seven - AO",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2144560",
+    "tmdb": 321121,
+    "wikidata": "Q2699327"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8061,7 +9352,11 @@
    "slug": "Eureka_Seven_-_AO_-_Ending",
    "title": "Eureka Seven - AO - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2144560",
+    "tmdb": 321121,
+    "wikidata": "Q2699327"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8076,7 +9371,12 @@
    "slug": "Eureka_Seven_-_Ending_1",
    "title": "Eureka Seven - Ending 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0765491",
+    "tmdb": 889,
+    "tvdb": 79360,
+    "wikidata": "Q962161"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8091,7 +9391,12 @@
    "slug": "Eureka_Seven_-_Ending_1_-_Full",
    "title": "Eureka Seven - Ending 1 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0765491",
+    "tmdb": 889,
+    "tvdb": 79360,
+    "wikidata": "Q962161"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8106,7 +9411,12 @@
    "slug": "Eureka_Seven_-_Ending_2_-_Fly_Away",
    "title": "Eureka Seven - Ending 2 - Fly Away",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0765491",
+    "tmdb": 889,
+    "tvdb": 79360,
+    "wikidata": "Q962161"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8121,7 +9431,12 @@
    "slug": "Eureka_Seven_-_Ending_2_-_Full",
    "title": "Eureka Seven - Ending 2 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0765491",
+    "tmdb": 889,
+    "tvdb": 79360,
+    "wikidata": "Q962161"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8136,7 +9451,12 @@
    "slug": "Eureka_Seven_-_Ending_3_-_Full",
    "title": "Eureka Seven - Ending 3 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0765491",
+    "tmdb": 889,
+    "tvdb": 79360,
+    "wikidata": "Q962161"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8151,7 +9471,12 @@
    "slug": "Eureka_Seven_-_Ending_4",
    "title": "Eureka Seven - Ending 4",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0765491",
+    "tmdb": 889,
+    "tvdb": 79360,
+    "wikidata": "Q962161"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8166,7 +9491,12 @@
    "slug": "Eureka_Seven_-_Ending_4_-_Full",
    "title": "Eureka Seven - Ending 4 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0765491",
+    "tmdb": 889,
+    "tvdb": 79360,
+    "wikidata": "Q962161"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8181,7 +9511,12 @@
    "slug": "Eureka_Seven_-_Opening_1",
    "title": "Eureka Seven - Opening 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0765491",
+    "tmdb": 889,
+    "tvdb": 79360,
+    "wikidata": "Q962161"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8196,7 +9531,12 @@
    "slug": "Eureka_Seven_-_Opening_1_-_Full",
    "title": "Eureka Seven - Opening 1 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0765491",
+    "tmdb": 889,
+    "tvdb": 79360,
+    "wikidata": "Q962161"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8211,7 +9551,12 @@
    "slug": "Eureka_Seven_-_Opening_2",
    "title": "Eureka Seven - Opening 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0765491",
+    "tmdb": 889,
+    "tvdb": 79360,
+    "wikidata": "Q962161"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8226,7 +9571,12 @@
    "slug": "Eureka_Seven_-_Opening_2_-_Full",
    "title": "Eureka Seven - Opening 2 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0765491",
+    "tmdb": 889,
+    "tvdb": 79360,
+    "wikidata": "Q962161"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8241,7 +9591,12 @@
    "slug": "Eureka_Seven_-_Opening_3",
    "title": "Eureka Seven - Opening 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0765491",
+    "tmdb": 889,
+    "tvdb": 79360,
+    "wikidata": "Q962161"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8256,7 +9611,12 @@
    "slug": "Eureka_Seven_-_Opening_3_-_Full",
    "title": "Eureka Seven - Opening 3 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0765491",
+    "tmdb": 889,
+    "tvdb": 79360,
+    "wikidata": "Q962161"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8271,7 +9631,12 @@
    "slug": "Eureka_Seven_-_Opening_4",
    "title": "Eureka Seven - Opening 4",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0765491",
+    "tmdb": 889,
+    "tvdb": 79360,
+    "wikidata": "Q962161"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8286,7 +9651,12 @@
    "slug": "Eureka_Seven_-_Opening_4_-_Full",
    "title": "Eureka Seven - Opening 4 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0765491",
+    "tmdb": 889,
+    "tvdb": 79360,
+    "wikidata": "Q962161"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8466,7 +9836,12 @@
    "slug": "Eurotrash",
    "title": "Eurotrash - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0238781",
+    "tmdb": 5439,
+    "tvdb": 85550,
+    "wikidata": "Q3060870"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8481,7 +9856,12 @@
    "slug": "Eurotrash_-_Full",
    "title": "Eurotrash - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0238781",
+    "tmdb": 5439,
+    "tvdb": 85550,
+    "wikidata": "Q3060870"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8586,7 +9966,12 @@
    "slug": "Eve_-_UK",
    "title": "Eve - UK",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3904962",
+    "tmdb": 64675,
+    "tvdb": 290245,
+    "wikidata": "Q19824646"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8601,7 +9986,12 @@
    "slug": "Eve_Arden_Show_(The)",
    "title": "The Eve Arden Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0050016",
+    "tmdb": 8736,
+    "tvdb": 76055,
+    "wikidata": "Q7732636"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8616,7 +10006,12 @@
    "slug": "Eve_Arden_Show_-_Ending_(The)",
    "title": "The Eve Arden Show - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0050016",
+    "tmdb": 8736,
+    "tvdb": 76055,
+    "wikidata": "Q7732636"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8661,7 +10056,12 @@
    "slug": "Evening_Shade",
    "title": "Evening Shade - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098790",
+    "tmdb": 390,
+    "tvdb": 76007,
+    "wikidata": "Q1156975"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8676,7 +10076,12 @@
    "slug": "Evening_Shade_-_1991",
    "title": "Evening Shade - 1991",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098790",
+    "tmdb": 390,
+    "tvdb": 76007,
+    "wikidata": "Q1156975"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8691,7 +10096,12 @@
    "slug": "Evening_Shade_-_Vocal",
    "title": "Evening Shade - Vocal",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098790",
+    "tmdb": 390,
+    "tvdb": 76007,
+    "wikidata": "Q1156975"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8706,7 +10116,12 @@
    "slug": "Event_(The)",
    "title": "The Event - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1582459",
+    "tmdb": 32730,
+    "tvdb": 163531,
+    "wikidata": "Q1164745"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8721,7 +10136,12 @@
    "slug": "Ever_Decreasing_Circles",
    "title": "Ever Decreasing Circles - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0086708",
+    "tmdb": 73,
+    "tvdb": 70408,
+    "wikidata": "Q5416856"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8736,7 +10156,12 @@
    "slug": "Everglades_(The)",
    "title": "The Everglades - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0166913",
+    "tmdb": 7415,
+    "tvdb": 295094,
+    "wikidata": "Q3735445"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8781,7 +10206,12 @@
    "slug": "Everwood",
    "title": "Everwood - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0318883",
+    "tmdb": 1950,
+    "tvdb": 78465,
+    "wikidata": "Q652724"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8796,7 +10226,12 @@
    "slug": "Everwood_-_Blake_Neely",
    "title": "Everwood - Blake Neely",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0318883",
+    "tmdb": 1950,
+    "tvdb": 78465,
+    "wikidata": "Q652724"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8856,7 +10291,12 @@
    "slug": "Every_Witch_Way",
    "title": "Every Witch Way - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3443274",
+    "tmdb": 60998,
+    "tvdb": 276589,
+    "wikidata": "Q15408538"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8886,7 +10326,12 @@
    "slug": "Everybody_Hates_Chris",
    "title": "Everybody Hates Chris - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0460637",
+    "tmdb": 252,
+    "tvdb": 75914,
+    "wikidata": "Q33323"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8901,7 +10346,12 @@
    "slug": "Everybody_Loves_Raymond",
    "title": "Everybody Loves Raymond - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115167",
+    "tmdb": 2140,
+    "tvdb": 73663,
+    "wikidata": "Q208568"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8916,7 +10366,12 @@
    "slug": "Everybody_Loves_Raymond_-_Closing",
    "title": "Everybody Loves Raymond - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115167",
+    "tmdb": 2140,
+    "tvdb": 73663,
+    "wikidata": "Q208568"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8931,7 +10386,12 @@
    "slug": "Everybody_Loves_Raymond_-_Instrumental",
    "title": "Everybody Loves Raymond - Instrumental",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115167",
+    "tmdb": 2140,
+    "tvdb": 73663,
+    "wikidata": "Q208568"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8946,7 +10406,12 @@
    "slug": "Everybody_Loves_Raymond_-_Jungle_Love",
    "title": "Everybody Loves Raymond - Jungle Love",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115167",
+    "tmdb": 2140,
+    "tvdb": 73663,
+    "wikidata": "Q208568"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8961,7 +10426,12 @@
    "slug": "Everybody_Loves_Raymond_-_Pilot",
    "title": "Everybody Loves Raymond - Pilot",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115167",
+    "tmdb": 2140,
+    "tvdb": 73663,
+    "wikidata": "Q208568"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8976,7 +10446,11 @@
    "slug": "Everybodys_Talking",
    "title": "Everybody's Talking - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0198112",
+    "tmdb": 11423,
+    "wikidata": "Q5417670"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8991,7 +10465,11 @@
    "slug": "Everybodys_Talking_-_Ending",
    "title": "Everybody's Talking - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0198112",
+    "tmdb": 11423,
+    "wikidata": "Q5417670"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9021,7 +10499,12 @@
    "slug": "Everyday_Italian",
    "title": "Everyday Italian - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0364805",
+    "tmdb": 2945,
+    "tvdb": 79482,
+    "wikidata": "Q5417810"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9036,7 +10519,12 @@
    "slug": "Everythings_Rosie",
    "title": "Everything's Rosie - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2630718",
+    "tmdb": 73573,
+    "tvdb": 174421,
+    "wikidata": "Q3213608"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9051,7 +10539,12 @@
    "slug": "Evil_Con_Carne",
    "title": "Evil Con Carne - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0419322",
+    "tmdb": 4246,
+    "tvdb": 72809,
+    "wikidata": "Q679096"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9066,7 +10559,12 @@
    "slug": "Evil_Touch_(The)",
    "title": "The Evil Touch - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0069580",
+    "tmdb": 4322,
+    "tvdb": 70409,
+    "wikidata": "Q979924"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9081,7 +10579,12 @@
    "slug": "Evil_Touch_-_Ending_(The)",
    "title": "The Evil Touch - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0069580",
+    "tmdb": 4322,
+    "tvdb": 70409,
+    "wikidata": "Q979924"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9111,7 +10614,12 @@
    "slug": "Ewoks",
    "title": "Ewoks - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088515",
+    "tmdb": 3478,
+    "tvdb": 73697,
+    "wikidata": "Q714019"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9126,7 +10634,12 @@
    "slug": "Ewoks_(The)",
    "title": "The Kwoks and What - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088515",
+    "tmdb": 3478,
+    "tvdb": 73697,
+    "wikidata": "Q714019"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9141,7 +10654,12 @@
    "slug": "Ewoks_-_Ending_(The)",
    "title": "The Kwoks and What - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088515",
+    "tmdb": 3478,
+    "tvdb": 73697,
+    "wikidata": "Q714019"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9156,7 +10674,12 @@
    "slug": "Ex-Wives_Club",
    "title": "The Ex-Wives Club - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0795105",
+    "tmdb": 6585,
+    "tvdb": 80261,
+    "wikidata": "Q2222442"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9201,7 +10724,12 @@
    "slug": "Executive_Stress",
    "title": "Executive Stress - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090426",
+    "tmdb": 1108,
+    "tvdb": 78178,
+    "wikidata": "Q5419920"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9216,7 +10744,12 @@
    "slug": "Exes_(The)",
    "title": "The Exes - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1830888",
+    "tmdb": 40505,
+    "tvdb": 253279,
+    "wikidata": "Q1638855"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9231,7 +10764,12 @@
    "slug": "Exes_-_2012_(The)",
    "title": "The Exes - 2012",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1830888",
+    "tmdb": 40505,
+    "tvdb": 253279,
+    "wikidata": "Q1638855"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9276,7 +10814,12 @@
    "slug": "Exorcist_(The)",
    "title": "The Exorcist - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt5368542",
+    "tmdb": 67135,
+    "tvdb": 311816,
+    "wikidata": "Q22946172"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9291,7 +10834,12 @@
    "slug": "Expanse",
    "title": "The Expanse - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3230854",
+    "tmdb": 63639,
+    "tvdb": 280619,
+    "wikidata": "Q18389644"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9306,7 +10854,12 @@
    "slug": "Extant_-_Ending",
    "title": "Extant - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3155320",
+    "tmdb": 58111,
+    "tvdb": 272127,
+    "wikidata": "Q15072814"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9321,7 +10874,12 @@
    "slug": "Extant_-_Title_Tag",
    "title": "Extant - Title Tag",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3155320",
+    "tmdb": 58111,
+    "tvdb": 272127,
+    "wikidata": "Q15072814"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9366,7 +10924,12 @@
    "slug": "Extras",
    "title": "Extras - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0445114",
+    "tmdb": 2693,
+    "tvdb": 75660,
+    "wikidata": "Q23826"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9381,7 +10944,12 @@
    "slug": "Extras_-_Chris_Martin",
    "title": "Extras - Chris Martin",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0445114",
+    "tmdb": 2693,
+    "tvdb": 75660,
+    "wikidata": "Q23826"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9396,7 +10964,12 @@
    "slug": "Extreme_Dinosaurs",
    "title": "Extreme Dinosaurs - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0136639",
+    "tmdb": 15182,
+    "tvdb": 70410,
+    "wikidata": "Q923951"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9411,7 +10984,12 @@
    "slug": "Extreme_Ghostbusters",
    "title": "Extreme Ghostbusters - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0121932",
+    "tmdb": 4793,
+    "tvdb": 76552,
+    "wikidata": "Q471531"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9426,7 +11004,12 @@
    "slug": "Extreme_Makeover",
    "title": "Extreme Makeover - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0364807",
+    "tmdb": 976,
+    "tvdb": 72488,
+    "wikidata": "Q923377"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9441,7 +11024,12 @@
    "slug": "Extreme_Makeover_-_Home_Edition",
    "title": "Extreme Makeover - Home Edition",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0364807",
+    "tmdb": 976,
+    "tvdb": 72488,
+    "wikidata": "Q923377"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9486,7 +11074,12 @@
    "slug": "Eye_Candy_-_Pilot",
    "title": "Eye Candy - Pilot",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3186162",
+    "tmdb": 61863,
+    "tvdb": 278448,
+    "wikidata": "Q16565788"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9516,7 +11109,10 @@
    "slug": "Eye_To_Eye_With_Connie_Chung_-_1993",
    "title": "Eye To Eye With Connie Chung - 1993",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0295085",
+    "wikidata": "Q5422739"
+   },
    "sources": [
     {
      "provider": "televisiontunes",

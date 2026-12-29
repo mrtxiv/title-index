@@ -6,7 +6,12 @@
    "slug": "Z_Cars",
    "title": "Z Cars - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0129723",
+    "tmdb": 2379,
+    "tvdb": 76377,
+    "wikidata": "Q180347"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -21,7 +26,12 @@
    "slug": "Z_Cars_-_Johnny_Todd",
    "title": "Z Cars - Johnny Todd",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0129723",
+    "tmdb": 2379,
+    "tvdb": 76377,
+    "wikidata": "Q180347"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -36,7 +46,12 @@
    "slug": "Z_Cars_-_Short",
    "title": "Z Cars - Short",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0129723",
+    "tmdb": 2379,
+    "tvdb": 76377,
+    "wikidata": "Q180347"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -51,7 +66,12 @@
    "slug": "Z_Cars___Original",
    "title": "Z Cars - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0129723",
+    "tmdb": 2379,
+    "tvdb": 76377,
+    "wikidata": "Q180347"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -66,7 +86,12 @@
    "slug": "Z_Nation_-_Pilot",
    "title": "Z Nation - Pilot",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3843168",
+    "tmdb": 61345,
+    "tvdb": 280494,
+    "wikidata": "Q17378072"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -81,7 +106,12 @@
    "slug": "Z_Nation_-_Pilot_-_Voiceover",
    "title": "Z Nation - Pilot - Voiceover",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3843168",
+    "tmdb": 61345,
+    "tvdb": 280494,
+    "wikidata": "Q17378072"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -96,7 +126,12 @@
    "slug": "Zach_Stone_Is_Gonna_Be_Famous",
    "title": "Zach Stone is Gonna Be Famous - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1748277",
+    "tmdb": 57606,
+    "tvdb": 267695,
+    "wikidata": "Q15056349"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -111,7 +146,12 @@
    "slug": "Zack_and_Quack",
    "title": "Zack & Quack - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2204472",
+    "tmdb": 64965,
+    "tvdb": 280399,
+    "wikidata": "Q18130900"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -126,7 +166,12 @@
    "slug": "Zack_and_Quack___Ending",
    "title": "Zack & Quack - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2204472",
+    "tmdb": 64965,
+    "tvdb": 280399,
+    "wikidata": "Q18130900"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -141,7 +186,12 @@
    "slug": "Zack_Files",
    "title": "The Zack Files - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0267237",
+    "tmdb": 2340,
+    "tvdb": 72159,
+    "wikidata": "Q2544609"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -156,7 +206,12 @@
    "slug": "Zack_Files_-_Ending",
    "title": "The Zack Files - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0267237",
+    "tmdb": 2340,
+    "tvdb": 72159,
+    "wikidata": "Q2544609"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -171,7 +226,12 @@
    "slug": "Zatch_Bell",
    "title": "Zatch Bell! - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0455295",
+    "tmdb": 35894,
+    "tvdb": 83421,
+    "wikidata": "Q120373460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -186,7 +246,12 @@
    "slug": "Zatch_Bell_-_English",
    "title": "Zatch Bell! - English",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0455295",
+    "tmdb": 35894,
+    "tvdb": 83421,
+    "wikidata": "Q120373460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -201,7 +266,12 @@
    "slug": "Zatch_Bell_-_English_-_2",
    "title": "Zatch Bell! - English - 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0455295",
+    "tmdb": 35894,
+    "tvdb": 83421,
+    "wikidata": "Q120373460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -216,7 +286,12 @@
    "slug": "Zatch_Bell_-_Hey_Hey_Lets_Dance_All_Day",
    "title": "Zatch Bell! - Hey Hey Lets Dance All Day",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0455295",
+    "tmdb": 35894,
+    "tvdb": 83421,
+    "wikidata": "Q120373460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -231,7 +306,12 @@
    "slug": "Zatch_Bell_-_Iron_Man_-_Folgore",
    "title": "Zatch Bell! - Iron Man - Folgore",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0455295",
+    "tmdb": 35894,
+    "tvdb": 83421,
+    "wikidata": "Q120373460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -246,7 +326,12 @@
    "slug": "Zatch_Bell_-_Second_Season",
    "title": "Zatch Bell! - Second Season",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0455295",
+    "tmdb": 35894,
+    "tvdb": 83421,
+    "wikidata": "Q120373460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -261,7 +346,12 @@
    "slug": "Zatch_Bell_-_Very_Melon",
    "title": "Zatch Bell! - Very Melon",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0455295",
+    "tmdb": 35894,
+    "tvdb": 83421,
+    "wikidata": "Q120373460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -276,7 +366,12 @@
    "slug": "Zatch_Bell___Full",
    "title": "Zatch Bell! - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0455295",
+    "tmdb": 35894,
+    "tvdb": 83421,
+    "wikidata": "Q120373460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -306,7 +401,12 @@
    "slug": "Zeke_and_Luther",
    "title": "Zeke and Luther - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1189346",
+    "tmdb": 17519,
+    "tvdb": 126891,
+    "wikidata": "Q187239"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -321,7 +421,12 @@
    "slug": "Zeke_and_Luther_-_Happy_Universal_Holidays",
    "title": "Zeke and Luther - Happy Universal Holidays",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1189346",
+    "tmdb": 17519,
+    "tvdb": 126891,
+    "wikidata": "Q187239"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -336,7 +441,12 @@
    "slug": "Zeke_and_Luther_-_In_the_Summertime",
    "title": "Zeke and Luther - In the Summertime",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1189346",
+    "tmdb": 17519,
+    "tvdb": 126891,
+    "wikidata": "Q187239"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -351,7 +461,12 @@
    "slug": "Zeke_and_Luther_-_Poor_Quality",
    "title": "Zeke and Luther - Poor Quality",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1189346",
+    "tmdb": 17519,
+    "tvdb": 126891,
+    "wikidata": "Q187239"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -471,7 +586,12 @@
    "slug": "Zeta_Project",
    "title": "The Zeta Project - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0260662",
+    "tmdb": 4508,
+    "tvdb": 74182,
+    "wikidata": "Q2555917"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -486,7 +606,12 @@
    "slug": "Zeta_Project_(The)",
    "title": "The Zeta Project - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0260662",
+    "tmdb": 4508,
+    "tvdb": 74182,
+    "wikidata": "Q2555917"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -501,7 +626,12 @@
    "slug": "Zeta_Project_-_Ending_(The)",
    "title": "The Zeta Project - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0260662",
+    "tmdb": 4508,
+    "tvdb": 74182,
+    "wikidata": "Q2555917"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -531,7 +661,12 @@
    "slug": "Zigby",
    "title": "Zigby - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1327028",
+    "tmdb": 99994,
+    "tvdb": 154811,
+    "wikidata": "Q199385"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -576,7 +711,12 @@
    "slug": "Zillion",
    "title": "Red Photon Zillion - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0293994",
+    "tmdb": 34100,
+    "tvdb": 227471,
+    "wikidata": "Q692468"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -591,7 +731,12 @@
    "slug": "ZingZillas",
    "title": "ZingZillas - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1820359",
+    "tmdb": 32639,
+    "tvdb": 181241,
+    "wikidata": "Q926778"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -606,7 +751,12 @@
    "slug": "ZingZillas_-_Bubble_Trouble",
    "title": "ZingZillas - Bubble Trouble",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1820359",
+    "tmdb": 32639,
+    "tvdb": 181241,
+    "wikidata": "Q926778"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -621,7 +771,12 @@
    "slug": "ZingZillas_-_Happy_Birthday",
    "title": "ZingZillas - Happy Birthday",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1820359",
+    "tmdb": 32639,
+    "tvdb": 181241,
+    "wikidata": "Q926778"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -636,7 +791,12 @@
    "slug": "Zoboomafoo",
    "title": "Zoboomafoo - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0190211",
+    "tmdb": 4217,
+    "tvdb": 78794,
+    "wikidata": "Q3109770"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -651,7 +811,12 @@
    "slug": "Zoey_101",
    "title": "Zoey 101 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0415463",
+    "tmdb": 1778,
+    "tvdb": 74647,
+    "wikidata": "Q218281"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -666,7 +831,12 @@
    "slug": "Zoey_101_-_Full_Version",
    "title": "Zoey 101 - Full Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0415463",
+    "tmdb": 1778,
+    "tvdb": 74647,
+    "wikidata": "Q218281"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -861,7 +1031,12 @@
    "slug": "Zombie_Hotel",
    "title": "Zombie Hotel - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1000694",
+    "tmdb": 13764,
+    "tvdb": 138381,
+    "wikidata": "Q1125117"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -891,7 +1066,12 @@
    "slug": "Zoo",
    "title": "Zoo - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3250026",
+    "tmdb": 62517,
+    "tvdb": 283318,
+    "wikidata": "Q18157201"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -906,7 +1086,12 @@
    "slug": "Zoo_-_Pilot",
    "title": "Zoo - Pilot",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3250026",
+    "tmdb": 62517,
+    "tvdb": 283318,
+    "wikidata": "Q18157201"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -921,7 +1106,12 @@
    "slug": "Zoo_-_Pilot_-_Ending",
    "title": "Zoo - Pilot - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3250026",
+    "tmdb": 62517,
+    "tvdb": 283318,
+    "wikidata": "Q18157201"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -936,7 +1126,12 @@
    "slug": "Zoo_Gang_(The)",
    "title": "The Zoo Gang - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0072589",
+    "tmdb": 12791,
+    "tvdb": 71079,
+    "wikidata": "Q3649287"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -951,7 +1146,12 @@
    "slug": "Zoobilee_Zoo",
    "title": "Zoobilee Zoo - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090553",
+    "tmdb": 3462,
+    "tvdb": 73628,
+    "wikidata": "Q4024762"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -981,7 +1181,12 @@
    "slug": "Zoom_-_1972",
    "title": "Zoom - 1972",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0143080",
+    "tmdb": 3749,
+    "tvdb": 427817,
+    "wikidata": "Q8074135"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1086,7 +1291,12 @@
    "slug": "Zoom_-_1999",
    "title": "Bob Zoom - 1999",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0143081",
+    "tmdb": 33024,
+    "tvdb": 78367,
+    "wikidata": "Q8074138"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1101,7 +1311,12 @@
    "slug": "Zoom_-_1999_-_Ending",
    "title": "Bob Zoom - 1999 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0143081",
+    "tmdb": 33024,
+    "tvdb": 78367,
+    "wikidata": "Q8074138"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1191,7 +1406,12 @@
    "slug": "Zorro_-_1957",
    "title": "Zorro - 1957",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0050079",
+    "tmdb": 4681,
+    "tvdb": 74683,
+    "wikidata": "Q1061843"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1206,7 +1426,12 @@
    "slug": "Zorro_-_1957_-_2",
    "title": "Zorro - 1957 - 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0050079",
+    "tmdb": 4681,
+    "tvdb": 74683,
+    "wikidata": "Q1061843"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1251,7 +1476,12 @@
    "slug": "Zorro_-_1990",
    "title": "Zorro - 1990",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098957",
+    "tmdb": 15822,
+    "tvdb": 73662,
+    "wikidata": "Q780983"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1356,7 +1586,12 @@
    "slug": "Zorro_and_Son___1983",
    "title": "Zorro and Son - 1983",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0085118",
+    "tmdb": 5506,
+    "tvdb": 78739,
+    "wikidata": "Q2990717"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1371,7 +1606,12 @@
    "slug": "Zorro_Generation_Z",
    "title": "Zorro: Generation Z - The Animated Series - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0813978",
+    "tmdb": 7328,
+    "tvdb": 102091,
+    "wikidata": "Q2548601"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1386,7 +1626,12 @@
    "slug": "Zorro_Generation_Z___Ending",
    "title": "Zorro: Generation Z - The Animated Series - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0813978",
+    "tmdb": 7328,
+    "tvdb": 102091,
+    "wikidata": "Q2548601"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1401,7 +1646,12 @@
    "slug": "Zorro_Generation_Z___Spanish",
    "title": "Zorro: Generation Z - The Animated Series - Spanish",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0813978",
+    "tmdb": 7328,
+    "tvdb": 102091,
+    "wikidata": "Q2548601"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1416,7 +1666,12 @@
    "slug": "Zula_Patrol_(The)",
    "title": "The Zula Patrol - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0478960",
+    "tmdb": 15546,
+    "tvdb": 79378,
+    "wikidata": "Q7776921"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1461,7 +1716,12 @@
    "slug": "Zzzap",
    "title": "ZZZap! - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0454759",
+    "tmdb": 3935,
+    "tvdb": 249906,
+    "wikidata": "Q8063319"
+   },
    "sources": [
     {
      "provider": "televisiontunes",

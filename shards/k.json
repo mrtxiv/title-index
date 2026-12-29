@@ -6,7 +6,12 @@
    "slug": "K-9_-_2010",
    "title": "K-9 and Company - 2010",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1102732",
+    "tmdb": 25831,
+    "tvdb": 122651,
+    "wikidata": "Q558413"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -21,7 +26,12 @@
    "slug": "K-On",
    "title": "K-ON! - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1410218",
+    "tmdb": 42253,
+    "tvdb": 87501,
+    "wikidata": "Q15863567"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -36,7 +46,12 @@
    "slug": "K-On_-_Cagayake_Girls",
    "title": "K-ON! - Cagayake Girls",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1410218",
+    "tmdb": 42253,
+    "tvdb": 87501,
+    "wikidata": "Q15863567"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -51,7 +66,12 @@
    "slug": "K-On_-_Full",
    "title": "K-ON! - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1410218",
+    "tmdb": 42253,
+    "tvdb": 87501,
+    "wikidata": "Q15863567"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -66,7 +86,12 @@
    "slug": "K-On_-_Opening_-_Vocaloid_Version",
    "title": "K-ON! - Opening - Vocaloid Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1410218",
+    "tmdb": 42253,
+    "tvdb": 87501,
+    "wikidata": "Q15863567"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -81,7 +106,12 @@
    "slug": "K-On_-_Opening_2",
    "title": "K-ON! - Opening 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1410218",
+    "tmdb": 42253,
+    "tvdb": 87501,
+    "wikidata": "Q15863567"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -96,7 +126,12 @@
    "slug": "K-On_-_Opening_2_-_Full",
    "title": "K-ON! - Opening 2 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1410218",
+    "tmdb": 42253,
+    "tvdb": 87501,
+    "wikidata": "Q15863567"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -111,7 +146,12 @@
    "slug": "K-ON_-_Season_2_-_Ending",
    "title": "K-ON! - Season 2 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1410218",
+    "tmdb": 42253,
+    "tvdb": 87501,
+    "wikidata": "Q15863567"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -126,7 +166,12 @@
    "slug": "K-ON_-_Season_2_-_Opening",
    "title": "K-ON! - Season 2 - Opening",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1410218",
+    "tmdb": 42253,
+    "tvdb": 87501,
+    "wikidata": "Q15863567"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -141,7 +186,12 @@
    "slug": "K-Ville",
    "title": "K-Ville - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0952665",
+    "tmdb": 3399,
+    "tvdb": 80461,
+    "wikidata": "Q734904"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -186,7 +236,12 @@
    "slug": "Kaamelott",
    "title": "Kaamelott - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0441059",
+    "tmdb": 11466,
+    "tvdb": 79175,
+    "wikidata": "Q599996"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -201,7 +256,12 @@
    "slug": "Kablam",
    "title": "Kablam! - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0122353",
+    "tmdb": 544,
+    "tvdb": 77191,
+    "wikidata": "Q1719460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -216,7 +276,12 @@
    "slug": "Kablam_-_Ending",
    "title": "Kablam! - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0122353",
+    "tmdb": 544,
+    "tvdb": 77191,
+    "wikidata": "Q1719460"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -276,7 +341,12 @@
    "slug": "Kaizoku_Sentai_Gokaiger_-_Opening",
    "title": "Super Sentai - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1806294",
+    "tmdb": 95707,
+    "tvdb": 352210,
+    "wikidata": "Q1192644"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -291,7 +361,12 @@
    "slug": "Kaizoku_Sentai_Gokaiger_-_Opening_-_Full_-_Instrumental",
    "title": "Super Sentai - Opening - Full - Instrumental",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1806294",
+    "tmdb": 95707,
+    "tvdb": 352210,
+    "wikidata": "Q1192644"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -306,7 +381,12 @@
    "slug": "Kaizoku_Sentai_Gokaiger___Ending",
    "title": "Super Sentai - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1806294",
+    "tmdb": 95707,
+    "tvdb": 352210,
+    "wikidata": "Q1192644"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -366,7 +446,12 @@
    "slug": "Kamen_Rider_Black",
    "title": "Kamen Rider: Black Sun - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0156213",
+    "tmdb": 263079,
+    "tvdb": 358814,
+    "wikidata": "Q775743"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -381,7 +466,12 @@
    "slug": "Kamen_Rider_Dragon_Knight",
    "title": "Kamen Rider: Dragon Knight - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0937403",
+    "tmdb": 77238,
+    "tvdb": 84758,
+    "wikidata": "Q664260"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -396,7 +486,12 @@
    "slug": "Kamen_Rider_Dragon_Knight___2008",
    "title": "Kamen Rider: Dragon Knight - 2008",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0937403",
+    "tmdb": 77238,
+    "tvdb": 84758,
+    "wikidata": "Q664260"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -411,7 +506,12 @@
    "slug": "Kamen_Rider_Fourze_-_Opening",
    "title": "Kamen Rider Fourze - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2074027",
+    "tmdb": 262247,
+    "tvdb": 422796,
+    "wikidata": "Q1343566"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -426,7 +526,12 @@
    "slug": "Kamen_Rider_Fourze_-_Opening_-_Full",
    "title": "Kamen Rider Fourze - Opening - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2074027",
+    "tmdb": 262247,
+    "tvdb": 422796,
+    "wikidata": "Q1343566"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -456,7 +561,12 @@
    "slug": "Kamen_Rider_OOO_-_Anything_Goes_Ballad_-_Maki_Ohguro",
    "title": "Kamen Rider OOO - Anything Goes Ballad - Maki Ohguro",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1825371",
+    "tmdb": 262250,
+    "tvdb": 369694,
+    "wikidata": "Q135245"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -471,7 +581,12 @@
    "slug": "Kamen_Rider_OOO_-_Time_Judged_All_-_Full",
    "title": "Kamen Rider OOO - Time Judged All - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1825371",
+    "tmdb": 262250,
+    "tvdb": 369694,
+    "wikidata": "Q135245"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -486,7 +601,12 @@
    "slug": "Kamen_Rider_W_-_Opening",
    "title": "Kamen Rider W - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1483620",
+    "tmdb": 262157,
+    "tvdb": 412751,
+    "wikidata": "Q1193466"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -501,7 +621,12 @@
    "slug": "Kamen_Rider_Wizard_-_Life_is_SHOW_TIME",
    "title": "Kamen Rider Wizard - Life is SHOW TIME",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2238472",
+    "tmdb": 139654,
+    "tvdb": 422797,
+    "wikidata": "Q1372163"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -516,7 +641,12 @@
    "slug": "Kanokon___Opening",
    "title": "Kanokon - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1216124",
+    "tmdb": 46414,
+    "tvdb": 81830,
+    "wikidata": "Q105401153"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -531,7 +661,12 @@
    "slug": "Kanokon___Opening___Full",
    "title": "Kanokon - Opening - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1216124",
+    "tmdb": 46414,
+    "tvdb": 81830,
+    "wikidata": "Q105401153"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -591,7 +726,12 @@
    "slug": "Kappatoo_-_Debbie_Wiseman",
    "title": "Kappatoo - Debbie Wiseman",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0201383",
+    "tmdb": 13855,
+    "tvdb": 257705,
+    "wikidata": "Q16995579"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -621,7 +761,12 @@
    "slug": "Karate_Kid_(The)",
    "title": "The Karate Kid - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0137311",
+    "tmdb": 10200,
+    "tvdb": 77972,
+    "wikidata": "Q7743978"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -651,7 +796,12 @@
    "slug": "Kare_Kano",
    "title": "Kareshi Kanojo no Jijou - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0202430",
+    "tmdb": 36837,
+    "tvdb": 72444,
+    "wikidata": "Q99659358"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -681,7 +831,11 @@
    "slug": "Karen_-_1975",
    "title": "Karen - 1975",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0072525",
+    "tmdb": 10527,
+    "wikidata": "Q6369456"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -696,7 +850,11 @@
    "slug": "Karen_-_1975_-_Pilot",
    "title": "Karen - 1975 - Pilot",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0072525",
+    "tmdb": 10527,
+    "wikidata": "Q6369456"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -711,7 +869,12 @@
    "slug": "Karen_Sisco_-_The_Isley_Bros",
    "title": "Karen Sisco - The Isley Bros",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0364823",
+    "tmdb": 1131,
+    "tvdb": 72105,
+    "wikidata": "Q509654"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -756,7 +919,10 @@
    "slug": "KarreWiet",
    "title": "KarreWiet - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0310475",
+    "wikidata": "Q2190175"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -771,7 +937,12 @@
    "slug": "Kate_And_Allie",
    "title": "Kate & Allie - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0086742",
+    "tmdb": 917,
+    "tvdb": 77436,
+    "wikidata": "Q727826"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -786,7 +957,12 @@
    "slug": "Kate_and_Allie_-_1985",
    "title": "Kate & Allie - 1985",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0086742",
+    "tmdb": 917,
+    "tvdb": 77436,
+    "wikidata": "Q727826"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -801,7 +977,12 @@
    "slug": "Kate_and_Allie_-_Closing",
    "title": "Kate & Allie - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0086742",
+    "tmdb": 917,
+    "tvdb": 77436,
+    "wikidata": "Q727826"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1581,7 +1762,12 @@
    "slug": "Katie_and_Orbie",
    "title": "Katie and Orbie - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0331755",
+    "tmdb": 10074,
+    "tvdb": 188531,
+    "wikidata": "Q970437"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1626,7 +1812,12 @@
    "slug": "Katts_and_Dog",
    "title": "Katts and Dog - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094491",
+    "tmdb": 9918,
+    "tvdb": 77970,
+    "wikidata": "Q967306"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2001,7 +2192,11 @@
    "slug": "Kaun_Banega_Crorepati",
    "title": "Kaun Banega Crorepati - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0250875",
+    "tmdb": 911,
+    "wikidata": "Q2122128"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2016,7 +2211,12 @@
    "slug": "Kay_OBrien",
    "title": "Kay O'Brien - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090464",
+    "tmdb": 31180,
+    "tvdb": 77493,
+    "wikidata": "Q6380261"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2031,7 +2231,12 @@
    "slug": "Kay_OBrien_-_Ending",
    "title": "Kay O'Brien - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090464",
+    "tmdb": 31180,
+    "tvdb": 77493,
+    "wikidata": "Q6380261"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2061,7 +2266,12 @@
    "slug": "Kaz",
    "title": "Kaz - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0077034",
+    "tmdb": 3277,
+    "tvdb": 70718,
+    "wikidata": "Q1248157"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2076,7 +2286,12 @@
    "slug": "Kaze_No_Stigma",
    "title": "Kaze no stigma - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1161669",
+    "tmdb": 61333,
+    "tvdb": 80449,
+    "wikidata": "Q105762137"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2136,7 +2351,12 @@
    "slug": "Keen_Eddie",
    "title": "Keen Eddie - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0318390",
+    "tmdb": 1721,
+    "tvdb": 70843,
+    "wikidata": "Q2544069"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2151,7 +2371,12 @@
    "slug": "Keeping_up_Appearances",
    "title": "Keeping Up Appearances - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098837",
+    "tmdb": 34,
+    "tvdb": 78079,
+    "wikidata": "Q922616"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2286,7 +2511,12 @@
    "slug": "Kekkaishi_-_Ayakashi_Night",
    "title": "Kekkaishi - Ayakashi Night",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1608924",
+    "tmdb": 31678,
+    "tvdb": 80921,
+    "wikidata": "Q17217290"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2301,7 +2531,12 @@
    "slug": "Kekkaishi_-_Ending",
    "title": "Kekkaishi - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1608924",
+    "tmdb": 31678,
+    "tvdb": 80921,
+    "wikidata": "Q17217290"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2316,7 +2551,12 @@
    "slug": "Kekkaishi_-_Opening",
    "title": "Kekkaishi - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1608924",
+    "tmdb": 31678,
+    "tvdb": 80921,
+    "wikidata": "Q17217290"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2511,7 +2751,12 @@
    "slug": "Kenan_And_Kel",
    "title": "Kenan & Kel - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115231",
+    "tmdb": 1835,
+    "tvdb": 74392,
+    "wikidata": "Q1065187"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2526,7 +2771,12 @@
    "slug": "Kenan_and_Kel_-_Full",
    "title": "Kenan & Kel - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115231",
+    "tmdb": 1835,
+    "tvdb": 74392,
+    "wikidata": "Q1065187"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2541,7 +2791,12 @@
    "slug": "Kenan_and_Kel_-_Instrumental",
    "title": "Kenan & Kel - Instrumental",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115231",
+    "tmdb": 1835,
+    "tvdb": 74392,
+    "wikidata": "Q1065187"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2556,7 +2811,12 @@
    "slug": "Kendra",
    "title": "Kendra - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1453090",
+    "tmdb": 19108,
+    "tvdb": 98371,
+    "wikidata": "Q1164120"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2616,7 +2876,12 @@
    "slug": "Kennedys_(The)",
    "title": "The Kennedys - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1567215",
+    "tmdb": 34531,
+    "tvdb": 474489,
+    "wikidata": "Q1213817"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2646,7 +2911,12 @@
    "slug": "Kenny_Everett_Television_Show_(The)",
    "title": "The Kenny Everett Television Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0081883",
+    "tmdb": 27818,
+    "tvdb": 135061,
+    "wikidata": "Q85807638"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2676,7 +2946,12 @@
    "slug": "Kenny_Everett_Video_Show",
    "title": "The Kenny Everett Television Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0077036",
+    "tmdb": 26265,
+    "tvdb": 169131,
+    "wikidata": "Q7744107"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2691,7 +2966,12 @@
    "slug": "Kenny_Everett_Video_Show_-_Full_(The)",
    "title": "The Kenny Everett Television Show - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0077036",
+    "tmdb": 26265,
+    "tvdb": 169131,
+    "wikidata": "Q7744107"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2706,7 +2986,12 @@
    "slug": "Kenny_the_Shark",
    "title": "Kenny the Shark - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0381774",
+    "tmdb": 2099,
+    "tvdb": 73316,
+    "wikidata": "Q3814638"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2781,7 +3066,12 @@
    "slug": "Kevin_Spencer",
    "title": "Kevin Spencer - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0250876",
+    "tmdb": 21451,
+    "tvdb": 70452,
+    "wikidata": "Q4892613"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2796,7 +3086,12 @@
    "slug": "Kevin_Spencer_-_Whistling_Version",
    "title": "Kevin Spencer - Whistling Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0250876",
+    "tmdb": 21451,
+    "tvdb": 70452,
+    "wikidata": "Q4892613"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2811,7 +3106,12 @@
    "slug": "Key_and_Peele___Bling_Benzy_and_Da_Struggle",
    "title": "Key & Peele - Bling Benzy and Da Struggle",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1981558",
+    "tmdb": 43082,
+    "tvdb": 255325,
+    "wikidata": "Q6398006"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2826,7 +3126,12 @@
    "slug": "Key_and_Peele___Bone_Thugs_and_Homeless",
    "title": "Key & Peele - Bone Thugs and Homeless",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1981558",
+    "tmdb": 43082,
+    "tvdb": 255325,
+    "wikidata": "Q6398006"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2841,7 +3146,12 @@
    "slug": "Key_and_Peele___Chris_Brown_and_Rihanna_Video",
    "title": "Key & Peele - Chris Brown and Rihanna Video",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1981558",
+    "tmdb": 43082,
+    "tvdb": 255325,
+    "wikidata": "Q6398006"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2856,7 +3166,12 @@
    "slug": "Key_and_Peele___East_West_Bowl_Rap",
    "title": "Key & Peele - East West Bowl Rap",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1981558",
+    "tmdb": 43082,
+    "tvdb": 255325,
+    "wikidata": "Q6398006"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2871,7 +3186,12 @@
    "slug": "Key_and_Peele___Full___Reggie_Watts",
    "title": "Key & Peele - Full - Reggie Watts",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1981558",
+    "tmdb": 43082,
+    "tvdb": 255325,
+    "wikidata": "Q6398006"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2886,7 +3206,12 @@
    "slug": "Key_and_Peele___Just_Stay_for_the_Night",
    "title": "Key & Peele - Just Stay for the Night",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1981558",
+    "tmdb": 43082,
+    "tvdb": 255325,
+    "wikidata": "Q6398006"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2901,7 +3226,12 @@
    "slug": "Key_and_Peele___K_and_P_Where_You_At",
    "title": "Key & Peele - K and P Where You At",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1981558",
+    "tmdb": 43082,
+    "tvdb": 255325,
+    "wikidata": "Q6398006"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2916,7 +3246,12 @@
    "slug": "Key_and_Peele___Les_Mis",
    "title": "Key & Peele - Les Mis",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1981558",
+    "tmdb": 43082,
+    "tvdb": 255325,
+    "wikidata": "Q6398006"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2931,7 +3266,12 @@
    "slug": "Key_and_Peele___LMFAOs_Non_Stop_Party",
    "title": "Key & Peele - LMFAOs Non-Stop Party",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1981558",
+    "tmdb": 43082,
+    "tvdb": 255325,
+    "wikidata": "Q6398006"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2946,7 +3286,12 @@
    "slug": "Key_and_Peele___My_Best_Friend",
    "title": "Key & Peele - My Best Friend",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1981558",
+    "tmdb": 43082,
+    "tvdb": 255325,
+    "wikidata": "Q6398006"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2961,7 +3306,12 @@
    "slug": "Key_and_Peele___Negrotown___Uncensored",
    "title": "Key & Peele - Negrotown - Uncensored",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1981558",
+    "tmdb": 43082,
+    "tvdb": 255325,
+    "wikidata": "Q6398006"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2976,7 +3326,12 @@
    "slug": "Key_and_Peele___Wendell___The_Power_of_Wings",
    "title": "Key & Peele - Wendell - The Power of Wings",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1981558",
+    "tmdb": 43082,
+    "tvdb": 255325,
+    "wikidata": "Q6398006"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3051,7 +3406,12 @@
    "slug": "Key_West",
    "title": "Key West - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106045",
+    "tmdb": 11341,
+    "tvdb": 77608,
+    "wikidata": "Q3814874"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3111,7 +3471,12 @@
    "slug": "Khloe_And_Lamar",
    "title": "Khloé & Lamar - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1821877",
+    "tmdb": 38937,
+    "tvdb": 239961,
+    "wikidata": "Q3133382"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3126,7 +3491,12 @@
    "slug": "Kiba_-_Opening_1",
    "title": "Kiba - Opening 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0928095",
+    "tmdb": 31739,
+    "tvdb": 79483,
+    "wikidata": "Q773860"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3141,7 +3511,12 @@
    "slug": "Kiba_-_Opening_1_-_Full",
    "title": "Kiba - Opening 1 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0928095",
+    "tmdb": 31739,
+    "tvdb": 79483,
+    "wikidata": "Q773860"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3186,7 +3561,12 @@
    "slug": "Kick_Buttowski_-_Suburban_Daredevil_-_Dont_Be_Like_That",
    "title": "Kick Buttowski: Suburban Daredevil - Suburban Daredevil - Dont Be Like That",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1600757",
+    "tmdb": 17572,
+    "tvdb": 159221,
+    "wikidata": "Q18887"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3201,7 +3581,12 @@
    "slug": "Kick_Buttowski_Suburban_Daredevil",
    "title": "Kick Buttowski: Suburban Daredevil - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1600757",
+    "tmdb": 17572,
+    "tvdb": 159221,
+    "wikidata": "Q18887"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3216,7 +3601,12 @@
    "slug": "Kickin_It",
    "title": "Kickin' It - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1765622",
+    "tmdb": 32716,
+    "tvdb": 248744,
+    "wikidata": "Q111756"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3261,7 +3651,12 @@
    "slug": "Kid_n_Play",
    "title": "Kid 'n Play - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098840",
+    "tmdb": 15834,
+    "tvdb": 309144,
+    "wikidata": "Q16648347"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3276,7 +3671,12 @@
    "slug": "Kid_Nation",
    "title": "Kid Nation - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1039921",
+    "tmdb": 12522,
+    "tvdb": 80580,
+    "wikidata": "Q2176371"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3291,7 +3691,12 @@
    "slug": "Kid_Notorious",
    "title": "Kid Notorious - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0379638",
+    "tmdb": 10486,
+    "tvdb": 72827,
+    "wikidata": "Q6404523"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3321,7 +3726,12 @@
    "slug": "Kid_Super_Power_Hour_with_Shazam_(The)",
    "title": "Shazam: The Animated Series - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0210425",
+    "tmdb": 11093,
+    "tvdb": 77058,
+    "wikidata": "Q7744235"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3336,7 +3746,12 @@
    "slug": "Kid_vs_Kat",
    "title": "Kid vs Kat - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1307224",
+    "tmdb": 17463,
+    "tvdb": 148621,
+    "wikidata": "Q749629"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3351,7 +3766,12 @@
    "slug": "Kid_vs_Kat_-_Ending",
    "title": "Kid vs Kat - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1307224",
+    "tmdb": 17463,
+    "tvdb": 148621,
+    "wikidata": "Q749629"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3366,7 +3786,12 @@
    "slug": "Kidd_Video",
    "title": "Kidd Video - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0086743",
+    "tmdb": 11132,
+    "tvdb": 76560,
+    "wikidata": "Q872515"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3396,7 +3821,12 @@
    "slug": "Kidnapped_-_Vladimir_Cosma",
    "title": "Kidnapped - Vladimir Cosma",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0771329",
+    "tmdb": 1444,
+    "tvdb": 79331,
+    "wikidata": "Q1630546"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3411,7 +3841,12 @@
    "slug": "Kids_are_People_Too",
    "title": "Kids Are People Too - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0226900",
+    "tmdb": 30872,
+    "tvdb": 72525,
+    "wikidata": "Q16998350"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3426,7 +3861,12 @@
    "slug": "Kids_From_47A",
    "title": "Kids From 47A - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0198163",
+    "tmdb": 16278,
+    "tvdb": 274408,
+    "wikidata": "Q3927372"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3441,7 +3881,11 @@
    "slug": "Kids_from_C.A.P.E.R.",
    "title": "The Kids from C.A.P.E.R. - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074013",
+    "tmdb": 14952,
+    "wikidata": "Q7744279"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3456,7 +3900,12 @@
    "slug": "Kids_From_Room_402_(The)",
    "title": "The Kids from Room 402 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0242210",
+    "tmdb": 11191,
+    "tvdb": 78745,
+    "wikidata": "Q371714"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3471,7 +3920,12 @@
    "slug": "Kids_in_the_Hall",
    "title": "The Kids in the Hall - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0096626",
+    "tmdb": 1551,
+    "tvdb": 75303,
+    "wikidata": "Q2560903"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3486,7 +3940,12 @@
    "slug": "Kids_in_the_Hall_-_Bumper",
    "title": "The Kids in the Hall - Bumper",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0096626",
+    "tmdb": 1551,
+    "tvdb": 75303,
+    "wikidata": "Q2560903"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3501,7 +3960,12 @@
    "slug": "Kids_in_the_Hall_-_Daves_I_Know",
    "title": "The Kids in the Hall - Daves I Know",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0096626",
+    "tmdb": 1551,
+    "tvdb": 75303,
+    "wikidata": "Q2560903"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3516,7 +3980,12 @@
    "slug": "Kids_in_the_Hall_-_Death_Comes_to_Town",
    "title": "The Kids in the Hall - Death Comes to Town",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1268797",
+    "tmdb": 31770,
+    "tvdb": 134751,
+    "wikidata": "Q7744290"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3531,7 +4000,12 @@
    "slug": "Kids_in_the_Hall_-_Death_Comes_to_Town_-_Ending",
    "title": "The Kids in the Hall - Death Comes to Town - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1268797",
+    "tmdb": 31770,
+    "tvdb": 134751,
+    "wikidata": "Q7744290"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3546,7 +4020,12 @@
    "slug": "Kids_in_the_Hall_-_Ending",
    "title": "The Kids in the Hall - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0096626",
+    "tmdb": 1551,
+    "tvdb": 75303,
+    "wikidata": "Q2560903"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3561,7 +4040,12 @@
    "slug": "Kids_in_the_Hall_-_Intro_-_Short",
    "title": "The Kids in the Hall - Opening - Short",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0096626",
+    "tmdb": 1551,
+    "tvdb": 75303,
+    "wikidata": "Q2560903"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3576,7 +4060,12 @@
    "slug": "Kids_Incorporated",
    "title": "Kids Incorporated - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0086744",
+    "tmdb": 374,
+    "tvdb": 73461,
+    "wikidata": "Q635054"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3591,7 +4080,12 @@
    "slug": "Kids_Incorporated_-_1984",
    "title": "Kids Incorporated - 1984",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0086744",
+    "tmdb": 374,
+    "tvdb": 73461,
+    "wikidata": "Q635054"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3606,7 +4100,12 @@
    "slug": "Kids_Incorporated_-_Ending",
    "title": "Kids Incorporated - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0086744",
+    "tmdb": 374,
+    "tvdb": 73461,
+    "wikidata": "Q635054"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3666,7 +4165,12 @@
    "slug": "Kids_of_Degrassi_Street_(The)",
    "title": "The Kids of Degrassi Street - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083435",
+    "tmdb": 995,
+    "tvdb": 78297,
+    "wikidata": "Q814630"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3681,7 +4185,12 @@
    "slug": "Kids_Say_the_Darndest_Things",
    "title": "Kids Say the Darndest Things - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0137313",
+    "tmdb": 10066,
+    "tvdb": 78228,
+    "wikidata": "Q6404957"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3726,7 +4235,12 @@
    "slug": "Kiff_-_Opening_Theme",
    "title": "Kiff - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt14877120",
+    "tmdb": 127706,
+    "tvdb": 405112,
+    "wikidata": "Q115857862"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3771,7 +4285,12 @@
    "slug": "Kill_la_Kill",
    "title": "Kill la Kill - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3114390",
+    "tmdb": 60728,
+    "tvdb": 272074,
+    "wikidata": "Q13637192"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3786,7 +4305,12 @@
    "slug": "Kill_La_Kill_-_Before_My_Body_is_Dry",
    "title": "Kill la Kill - Before My Body is Dry",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3114390",
+    "tmdb": 60728,
+    "tvdb": 272074,
+    "wikidata": "Q13637192"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3801,7 +4325,12 @@
    "slug": "Kill_La_Kill_-_Before_My_Body_Is_Dry_-_nZk_version",
    "title": "Kill la Kill - Before My Body Is Dry - nZk version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3114390",
+    "tmdb": 60728,
+    "tvdb": 272074,
+    "wikidata": "Q13637192"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3816,7 +4345,12 @@
    "slug": "Kill_La_Kill_-_Before_My_Body_Is_Dry_-_Without_Rapper_Edit",
    "title": "Kill la Kill - Before My Body Is Dry - Without Rapper Edit",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3114390",
+    "tmdb": 60728,
+    "tvdb": 272074,
+    "wikidata": "Q13637192"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3831,7 +4365,12 @@
    "slug": "Kill_La_Kill_-_Blumenkranz",
    "title": "Kill la Kill - Blumenkranz",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3114390",
+    "tmdb": 60728,
+    "tvdb": 272074,
+    "wikidata": "Q13637192"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3846,7 +4385,12 @@
    "slug": "Kill_La_Kill_-_Blumenkranz_-_Rearranged_Melody",
    "title": "Kill la Kill - Blumenkranz - Rearranged Melody",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3114390",
+    "tmdb": 60728,
+    "tvdb": 272074,
+    "wikidata": "Q13637192"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3861,7 +4405,12 @@
    "slug": "Kill_La_Kill_-_Hiroyuki_Sawano_-_Ad_Lib",
    "title": "Kill la Kill - Hiroyuki Sawano - Ad Lib",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3114390",
+    "tmdb": 60728,
+    "tvdb": 272074,
+    "wikidata": "Q13637192"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3876,7 +4425,12 @@
    "slug": "Kill_La_Kill_-_Houka_Inumuta",
    "title": "Kill la Kill - Houka Inumuta",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3114390",
+    "tmdb": 60728,
+    "tvdb": 272074,
+    "wikidata": "Q13637192"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3891,7 +4445,12 @@
    "slug": "Kill_La_Kill_-_I_Want_To_Know",
    "title": "Kill la Kill - I Want To Know",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3114390",
+    "tmdb": 60728,
+    "tvdb": 272074,
+    "wikidata": "Q13637192"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3906,7 +4465,12 @@
    "slug": "Kill_La_Kill_-_Nonon_Jakuzure",
    "title": "Kill la Kill - Nonon Jakuzure",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3114390",
+    "tmdb": 60728,
+    "tvdb": 272074,
+    "wikidata": "Q13637192"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3921,7 +4485,12 @@
    "slug": "Kill_La_Kill_-_Ping_Pong_Circulate",
    "title": "Kill la Kill - Ping Pong Circulate",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3114390",
+    "tmdb": 60728,
+    "tvdb": 272074,
+    "wikidata": "Q13637192"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3936,7 +4505,12 @@
    "slug": "Kill_La_Kill_-_Satsuki",
    "title": "Kill la Kill - Satsuki",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3114390",
+    "tmdb": 60728,
+    "tvdb": 272074,
+    "wikidata": "Q13637192"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3951,7 +4525,12 @@
    "slug": "Kill_La_Kill_-_Theme_of_Ira_Gamagori",
    "title": "Kill la Kill - Theme of Ira Gamagori",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3114390",
+    "tmdb": 60728,
+    "tvdb": 272074,
+    "wikidata": "Q13637192"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3966,7 +4545,12 @@
    "slug": "Kill_La_Kill_-_Uzu_Sanageyama",
    "title": "Kill la Kill - Uzu Sanageyama",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3114390",
+    "tmdb": 60728,
+    "tvdb": 272074,
+    "wikidata": "Q13637192"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3981,7 +4565,12 @@
    "slug": "Kill_La_Kill_-_Worlds_Most_Epic_Music",
    "title": "Kill la Kill - Worlds Most Epic Music",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3114390",
+    "tmdb": 60728,
+    "tvdb": 272074,
+    "wikidata": "Q13637192"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3996,7 +4585,12 @@
    "slug": "Kill_la_Kill___Ending",
    "title": "Kill la Kill - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3114390",
+    "tmdb": 60728,
+    "tvdb": 272074,
+    "wikidata": "Q13637192"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4026,7 +4620,12 @@
    "slug": "Killer_Instinct",
    "title": "Killer Instinct - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0460643",
+    "tmdb": 9849,
+    "tvdb": 78865,
+    "wikidata": "Q1139174"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4041,7 +4640,12 @@
    "slug": "Killer_Instinct_-_Season_2_-_Aganos_Komplete_Dynamic",
    "title": "Killer Instinct - Season 2 - Aganos Komplete Dynamic",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0460643",
+    "tmdb": 9849,
+    "tvdb": 78865,
+    "wikidata": "Q1139174"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4056,7 +4660,12 @@
    "slug": "Killer_Instinct_-_Season_2_-_Cinder_Komplete_Dynamic",
    "title": "Killer Instinct - Season 2 - Cinder Komplete Dynamic",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0460643",
+    "tmdb": 9849,
+    "tvdb": 78865,
+    "wikidata": "Q1139174"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4071,7 +4680,12 @@
    "slug": "Killer_Instinct_-_Season_2_-_Hisako_Komplete_Dynamic",
    "title": "Killer Instinct - Season 2 - Hisako Komplete Dynamic",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0460643",
+    "tmdb": 9849,
+    "tvdb": 78865,
+    "wikidata": "Q1139174"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4086,7 +4700,12 @@
    "slug": "Killer_Instinct_-_Season_2_-_Kan-Ra_Komplete_Dynamic",
    "title": "Killer Instinct - Season 2 - Kan-Ra Komplete Dynamic",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0460643",
+    "tmdb": 9849,
+    "tvdb": 78865,
+    "wikidata": "Q1139174"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4101,7 +4720,12 @@
    "slug": "Killer_Instinct_-_Season_2_-_Maya_Komplete_Dynamic",
    "title": "Killer Instinct - Season 2 - Maya Komplete Dynamic",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0460643",
+    "tmdb": 9849,
+    "tvdb": 78865,
+    "wikidata": "Q1139174"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4116,7 +4740,12 @@
    "slug": "Killer_Instinct_-_Season_2_-_Omen_Komplete_Dynamic",
    "title": "Killer Instinct - Season 2 - Omen Komplete Dynamic",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0460643",
+    "tmdb": 9849,
+    "tvdb": 78865,
+    "wikidata": "Q1139174"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4131,7 +4760,12 @@
    "slug": "Killer_Instinct_-_Season_2_-_Riptor_Komplete_Dynamic",
    "title": "Killer Instinct - Season 2 - Riptor Komplete Dynamic",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0460643",
+    "tmdb": 9849,
+    "tvdb": 78865,
+    "wikidata": "Q1139174"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4146,7 +4780,12 @@
    "slug": "Killer_Instinct_-_Season_2_-_TJ_Combo_Komplete_Dynamic",
    "title": "Killer Instinct - Season 2 - TJ Combo Komplete Dynamic",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0460643",
+    "tmdb": 9849,
+    "tvdb": 78865,
+    "wikidata": "Q1139174"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4161,7 +4800,12 @@
    "slug": "Killer_Women_-_Ending",
    "title": "Killer Women - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2657258",
+    "tmdb": 51036,
+    "tvdb": 267889,
+    "wikidata": "Q13156659"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4206,7 +4850,12 @@
    "slug": "Killing_Eve_-_Opening_Theme",
    "title": "Killing Eve - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt7016936",
+    "tmdb": 72750,
+    "tvdb": 340959,
+    "wikidata": "Q39049904"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4221,7 +4870,12 @@
    "slug": "Killing_Eve___Full",
    "title": "Killing Eve - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt7016936",
+    "tmdb": 72750,
+    "tvdb": 340959,
+    "wikidata": "Q39049904"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4236,7 +4890,12 @@
    "slug": "Killjoys",
    "title": "Killjoys - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3952222",
+    "tmdb": 62413,
+    "tvdb": 281534,
+    "wikidata": "Q19798724"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4251,7 +4910,12 @@
    "slug": "Killjoys_-_2015",
    "title": "Killjoys - 2015",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3952222",
+    "tmdb": 62413,
+    "tvdb": 281534,
+    "wikidata": "Q19798724"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4266,7 +4930,12 @@
    "slug": "Killjoys_-_Ending",
    "title": "Killjoys - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3952222",
+    "tmdb": 62413,
+    "tvdb": 281534,
+    "wikidata": "Q19798724"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4281,7 +4950,11 @@
    "slug": "Kilroy_-_AKA_Day_to_Day_with_Robert_Kilroy_Silk",
    "title": "Kirby: Right Back at Ya! - AKA Day to Day with Robert Kilroy Silk",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0302132",
+    "tmdb": 20932,
+    "wikidata": "Q6408178"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4296,7 +4969,11 @@
    "slug": "Kilroy_-_Clean_Opening",
    "title": "Kirby: Right Back at Ya! - Clean Opening",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0302132",
+    "tmdb": 20932,
+    "wikidata": "Q6408178"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4311,7 +4988,11 @@
    "slug": "Kilroy_-_Closing",
    "title": "Kirby: Right Back at Ya! - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0302132",
+    "tmdb": 20932,
+    "wikidata": "Q6408178"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4326,7 +5007,11 @@
    "slug": "Kilroy_-_Roberts_Walk_On",
    "title": "Kirby: Right Back at Ya! - Roberts Walk On",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0302132",
+    "tmdb": 20932,
+    "wikidata": "Q6408178"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4356,7 +5041,12 @@
    "slug": "Kim_Possible",
    "title": "Kim Possible - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0278866",
+    "tmdb": 2345,
+    "tvdb": 78259,
+    "wikidata": "Q203707"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4371,7 +5061,12 @@
    "slug": "Kim_Possible_-_Beginning",
    "title": "Kim Possible - Beginning",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0278866",
+    "tmdb": 2345,
+    "tvdb": 78259,
+    "wikidata": "Q203707"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4386,7 +5081,12 @@
    "slug": "Kim_Possible_-_Christina_Milian_-_Call_Me_Beep",
    "title": "Kim Possible - Christina Milian - Call Me Beep",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0278866",
+    "tmdb": 2345,
+    "tvdb": 78259,
+    "wikidata": "Q203707"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4401,7 +5101,12 @@
    "slug": "Kim_Possible_-_Could_It_Be",
    "title": "Kim Possible - Could It Be",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0278866",
+    "tmdb": 2345,
+    "tvdb": 78259,
+    "wikidata": "Q203707"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4416,7 +5121,12 @@
    "slug": "Kim_Possible_-_Ending",
    "title": "Kim Possible - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0278866",
+    "tmdb": 2345,
+    "tvdb": 78259,
+    "wikidata": "Q203707"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4431,7 +5141,12 @@
    "slug": "Kim_Possible_-_I_Want_It_My_Way",
    "title": "Kim Possible - I Want It My Way",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0278866",
+    "tmdb": 2345,
+    "tvdb": 78259,
+    "wikidata": "Q203707"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4446,7 +5161,12 @@
    "slug": "Kim_Possible_-_Its_Just_You",
    "title": "Kim Possible - Its Just You",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0278866",
+    "tmdb": 2345,
+    "tvdb": 78259,
+    "wikidata": "Q203707"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4461,7 +5181,12 @@
    "slug": "Kim_Possible_-_Naked_Mole_Rap",
    "title": "Kim Possible - Naked Mole Rap",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0278866",
+    "tmdb": 2345,
+    "tvdb": 78259,
+    "wikidata": "Q203707"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4476,7 +5201,12 @@
    "slug": "Kim_Possible_-_Oh_Boyz",
    "title": "Kim Possible - Oh Boyz",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0278866",
+    "tmdb": 2345,
+    "tvdb": 78259,
+    "wikidata": "Q203707"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4491,7 +5221,12 @@
    "slug": "Kim_Possible_-_Oh_Boyz_-_Hello_Hello_Hello",
    "title": "Kim Possible - Oh Boyz - Hello Hello Hello",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0278866",
+    "tmdb": 2345,
+    "tvdb": 78259,
+    "wikidata": "Q203707"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4506,7 +5241,12 @@
    "slug": "Kim_Possible_-_Rappin_Drakken",
    "title": "Kim Possible - Rappin Drakken",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0278866",
+    "tmdb": 2345,
+    "tvdb": 78259,
+    "wikidata": "Q203707"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4521,7 +5261,12 @@
    "slug": "Kim_Possible_-_Ringtone",
    "title": "Kim Possible - Ringtone",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0278866",
+    "tmdb": 2345,
+    "tvdb": 78259,
+    "wikidata": "Q203707"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4536,7 +5281,12 @@
    "slug": "Kim_Possible_-_Say_The_Word",
    "title": "Kim Possible - Say The Word",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0278866",
+    "tmdb": 2345,
+    "tvdb": 78259,
+    "wikidata": "Q203707"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4551,7 +5301,12 @@
    "slug": "Kim_Possible_-_Season_4",
    "title": "Kim Possible - Season 4",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0278866",
+    "tmdb": 2345,
+    "tvdb": 78259,
+    "wikidata": "Q203707"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4566,7 +5321,12 @@
    "slug": "Kim_Possible_-_So_The_Drama",
    "title": "Kim Possible - So The Drama",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0278866",
+    "tmdb": 2345,
+    "tvdb": 78259,
+    "wikidata": "Q203707"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4581,7 +5341,12 @@
    "slug": "Kim_Possible_-_The_Naked_Mole_Rap",
    "title": "Kim Possible - The Naked Mole Rap",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0278866",
+    "tmdb": 2345,
+    "tvdb": 78259,
+    "wikidata": "Q203707"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4641,7 +5406,12 @@
    "slug": "Kimba_the_White_Lion",
    "title": "Kimba the White Lion - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0058817",
+    "tmdb": 8853,
+    "tvdb": 81341,
+    "wikidata": "Q6524368"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4656,7 +5426,12 @@
    "slug": "Kimba_the_White_Lion_-_Older",
    "title": "Kimba the White Lion - Older",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0058817",
+    "tmdb": 8853,
+    "tvdb": 81341,
+    "wikidata": "Q6524368"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4716,7 +5491,12 @@
    "slug": "Kims_Convenience_-_Opening_-_Season_1",
    "title": "Kim's Convenience - Opening - Season 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt5912064",
+    "tmdb": 68106,
+    "tvdb": 315908,
+    "wikidata": "Q27821111"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4731,7 +5511,12 @@
    "slug": "Kims_Convenience_-_Opening_-_Seasons_3_4_5",
    "title": "Kim's Convenience - Opening - Seasons 3, 4, 5",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt5912064",
+    "tmdb": 68106,
+    "tvdb": 315908,
+    "wikidata": "Q27821111"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4746,7 +5531,12 @@
    "slug": "Kinderen_geen_bezwaar",
    "title": "Kinderen geen bezwaar - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0429384",
+    "tmdb": 35639,
+    "tvdb": 83604,
+    "wikidata": "Q1820028"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5001,7 +5791,12 @@
    "slug": "Kindred_-_The_Embraced",
    "title": "Kindred - The Embraced",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115232",
+    "tmdb": 3576,
+    "tvdb": 75758,
+    "wikidata": "Q687329"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5031,7 +5826,12 @@
    "slug": "King_-_2011",
    "title": "King - 2011",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1804880",
+    "tmdb": 38910,
+    "tvdb": 246281,
+    "wikidata": "Q1146542"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5046,7 +5846,10 @@
    "slug": "King_and_Castle_-_Full",
    "title": "King and Castle - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0946679",
+    "wikidata": "Q30636202"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5061,7 +5864,12 @@
    "slug": "King_and_Maxwell",
    "title": "King & Maxwell - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2402129",
+    "tmdb": 56401,
+    "tvdb": 267988,
+    "wikidata": "Q13422708"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5106,7 +5914,12 @@
    "slug": "King_Arthur_and_the_Knights_Of_Justice",
    "title": "King Arthur and the Knights of Justice - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0292411",
+    "tmdb": 11120,
+    "tvdb": 70453,
+    "wikidata": "Q2574056"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5121,7 +5934,12 @@
    "slug": "King_Arthur_and_the_Knights_of_Justice_-_The_Oath",
    "title": "King Arthur and the Knights of Justice - The Oath",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0292411",
+    "tmdb": 11120,
+    "tvdb": 70453,
+    "wikidata": "Q2574056"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5136,7 +5954,12 @@
    "slug": "King_Arthur_and_the_Knights_of_Justice_-_Transformation",
    "title": "King Arthur and the Knights of Justice - Transformation",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0292411",
+    "tmdb": 11120,
+    "tvdb": 70453,
+    "wikidata": "Q2574056"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5226,7 +6049,12 @@
    "slug": "King_of_Cars",
    "title": "King of Cars - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0810643",
+    "tmdb": 690,
+    "tvdb": 128061,
+    "wikidata": "Q6412213"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5241,7 +6069,12 @@
    "slug": "King_of_Kensington",
    "title": "King of Kensington - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0072529",
+    "tmdb": 11354,
+    "tvdb": 76675,
+    "wikidata": "Q3815436"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5256,7 +6089,12 @@
    "slug": "King_of_Queens",
    "title": "The King of Queens - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0165581",
+    "tmdb": 4238,
+    "tvdb": 73641,
+    "wikidata": "Q826594"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5271,7 +6109,12 @@
    "slug": "King_of_Queens_(The)",
    "title": "The King of Queens - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0165581",
+    "tmdb": 4238,
+    "tvdb": 73641,
+    "wikidata": "Q826594"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5286,7 +6129,12 @@
    "slug": "King_of_Queens_-_1998_-_Ending",
    "title": "The King of Queens - 1998 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0165581",
+    "tmdb": 4238,
+    "tvdb": 73641,
+    "wikidata": "Q826594"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5301,7 +6149,12 @@
    "slug": "King_of_Queens_-_1998_-_Ending_2",
    "title": "The King of Queens - 1998 - Ending 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0165581",
+    "tmdb": 4238,
+    "tvdb": 73641,
+    "wikidata": "Q826594"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5316,7 +6169,12 @@
    "slug": "King_of_Queens_-_1999_-_Ending",
    "title": "The King of Queens - 1999 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0165581",
+    "tmdb": 4238,
+    "tvdb": 73641,
+    "wikidata": "Q826594"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5331,7 +6189,12 @@
    "slug": "King_of_Queens_-_1999_-_Ending_2",
    "title": "The King of Queens - 1999 - Ending 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0165581",
+    "tmdb": 4238,
+    "tvdb": 73641,
+    "wikidata": "Q826594"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5346,7 +6209,12 @@
    "slug": "King_of_Queens_-_2000",
    "title": "The King of Queens - 2000",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0165581",
+    "tmdb": 4238,
+    "tvdb": 73641,
+    "wikidata": "Q826594"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5361,7 +6229,12 @@
    "slug": "King_of_Queens_-_2002",
    "title": "The King of Queens - 2002",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0165581",
+    "tmdb": 4238,
+    "tvdb": 73641,
+    "wikidata": "Q826594"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5376,7 +6249,12 @@
    "slug": "King_of_the_Castle",
    "title": "King of the Castle - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0180363",
+    "tmdb": 9529,
+    "tvdb": 255916,
+    "wikidata": "Q6412321"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5391,7 +6269,12 @@
    "slug": "King_Of_The_Castle___1977",
    "title": "King of the Castle - 1977",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0180363",
+    "tmdb": 9529,
+    "tvdb": 255916,
+    "wikidata": "Q6412321"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5406,7 +6289,12 @@
    "slug": "King_of_the_Hill",
    "title": "King of the Hill - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0118375",
+    "tmdb": 2122,
+    "tvdb": 73903,
+    "wikidata": "Q1135966"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5421,7 +6309,12 @@
    "slug": "King_of_the_Hill_-_alterEGO_Version",
    "title": "King of the Hill - alterEGO Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0118375",
+    "tmdb": 2122,
+    "tvdb": 73903,
+    "wikidata": "Q1135966"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5436,7 +6329,12 @@
    "slug": "King_of_the_Hill_-_Funny_Ending_1",
    "title": "King of the Hill - Funny Ending 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0118375",
+    "tmdb": 2122,
+    "tvdb": 73903,
+    "wikidata": "Q1135966"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5451,7 +6349,12 @@
    "slug": "King_of_the_Hill_-_Funny_Ending_2",
    "title": "King of the Hill - Funny Ending 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0118375",
+    "tmdb": 2122,
+    "tvdb": 73903,
+    "wikidata": "Q1135966"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5466,7 +6369,12 @@
    "slug": "King_of_the_Hill_-_Longer_Version",
    "title": "King of the Hill - Longer Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0118375",
+    "tmdb": 2122,
+    "tvdb": 73903,
+    "wikidata": "Q1135966"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5481,7 +6389,12 @@
    "slug": "Kingdom_-_2014",
    "title": "Kingdom - 2014",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3673794",
+    "tmdb": 61427,
+    "tvdb": 283761,
+    "wikidata": "Q18328031"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5496,7 +6409,12 @@
    "slug": "Kingdom_-_2014_-_Ending",
    "title": "Kingdom - 2014 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3673794",
+    "tmdb": 61427,
+    "tvdb": 283761,
+    "wikidata": "Q18328031"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5526,7 +6444,12 @@
    "slug": "Kingdom___2012___Full",
    "title": "Kingdom - 2012 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2404499",
+    "tmdb": 46437,
+    "tvdb": 259635,
+    "wikidata": "Q103970675"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5601,7 +6524,12 @@
    "slug": "Kingswood_Country",
    "title": "Kingswood Country - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078637",
+    "tmdb": 4400,
+    "tvdb": 72643,
+    "wikidata": "Q6413772"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5616,7 +6544,12 @@
    "slug": "Kingswood_Country_-_1981",
    "title": "Kingswood Country - 1981",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078637",
+    "tmdb": 4400,
+    "tvdb": 72643,
+    "wikidata": "Q6413772"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5631,7 +6564,12 @@
    "slug": "Kingswood_Country_-_1981_-_Ending",
    "title": "Kingswood Country - 1981 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078637",
+    "tmdb": 4400,
+    "tvdb": 72643,
+    "wikidata": "Q6413772"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5646,7 +6584,12 @@
    "slug": "Kingswood_Country_-_1982",
    "title": "Kingswood Country - 1982",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078637",
+    "tmdb": 4400,
+    "tvdb": 72643,
+    "wikidata": "Q6413772"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5661,7 +6604,12 @@
    "slug": "Kingswood_Country_-_1982_-_Closing",
    "title": "Kingswood Country - 1982 - Closing",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078637",
+    "tmdb": 4400,
+    "tvdb": 72643,
+    "wikidata": "Q6413772"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5691,7 +6639,12 @@
    "slug": "Kinnikuman_-_Opening_2_-_Blazing_Kinnikuman",
    "title": "Kinnikuman - Opening 2 - Blazing Kinnikuman",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0178148",
+    "tmdb": 43231,
+    "tvdb": 250848,
+    "wikidata": "Q11297974"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5706,7 +6659,12 @@
    "slug": "Kinnikuman_-_Opening_3_-_Kinnikuman_Sensation",
    "title": "Kinnikuman - Opening 3 - Kinnikuman Sensation",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0178148",
+    "tmdb": 43231,
+    "tvdb": 250848,
+    "wikidata": "Q11297974"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5751,7 +6709,12 @@
    "slug": "Kirby_Right_Back_at_ya",
    "title": "Kirby: Right Back at Ya! - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0338621",
+    "tmdb": 14891,
+    "tvdb": 71014,
+    "wikidata": "Q1205191"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5766,7 +6729,12 @@
    "slug": "Kirstie",
    "title": "Kirstie - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2520946",
+    "tmdb": 58514,
+    "tvdb": 267109,
+    "wikidata": "Q14506305"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5811,7 +6779,12 @@
    "slug": "Kissyfur",
    "title": "Kissyfur - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0158709",
+    "tmdb": 1939,
+    "tvdb": 77762,
+    "wikidata": "Q1439811"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5826,7 +6799,12 @@
    "slug": "Kissyfur_-_Ending",
    "title": "Kissyfur - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0158709",
+    "tmdb": 1939,
+    "tvdb": 77762,
+    "wikidata": "Q1439811"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5841,7 +6819,12 @@
    "slug": "Kit_Curran_Radio_Show",
    "title": "The Kit Curran Radio Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0120978",
+    "tmdb": 25608,
+    "tvdb": 315739,
+    "wikidata": "Q24993819"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5856,7 +6839,12 @@
    "slug": "Kitchen_Confidential",
    "title": "Kitchen Confidential - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0460654",
+    "tmdb": 15123,
+    "tvdb": 75768,
+    "wikidata": "Q3197572"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5871,7 +6859,12 @@
    "slug": "Kitchen_Nightmares_-_US",
    "title": "Kitchen Nightmares - US",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0983514",
+    "tmdb": 11294,
+    "tvdb": 80552,
+    "wikidata": "Q2531243"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5901,7 +6894,12 @@
    "slug": "Kleo_the_Misfit_Unicorn",
    "title": "Kleo the Misfit Unicorn - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0469705",
+    "tmdb": 3860,
+    "tvdb": 282044,
+    "wikidata": "Q6420570"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6036,7 +7034,12 @@
    "slug": "Knick_-_Ending_(The)",
    "title": "The Knick - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2937900",
+    "tmdb": 61014,
+    "tvdb": 279977,
+    "wikidata": "Q16943599"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6051,7 +7054,12 @@
    "slug": "Knight_and_Daye",
    "title": "Knight & Daye - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0096627",
+    "tmdb": 28728,
+    "tvdb": 78040,
+    "wikidata": "Q6422192"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6111,7 +7119,12 @@
    "slug": "Knight_Rider_-_1982_-_1st_version",
    "title": "Knight Rider - 1982 - 1st version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083437",
+    "tmdb": 2384,
+    "tvdb": 77216,
+    "wikidata": "Q464009"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6126,7 +7139,12 @@
    "slug": "Knight_Rider_-_1982_-_2nd_version",
    "title": "Knight Rider - 1982 - 2nd version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083437",
+    "tmdb": 2384,
+    "tvdb": 77216,
+    "wikidata": "Q464009"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6141,7 +7159,12 @@
    "slug": "Knight_Rider_-_1982_-_Closing",
    "title": "Knight Rider - 1982 - Closing",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083437",
+    "tmdb": 2384,
+    "tvdb": 77216,
+    "wikidata": "Q464009"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6156,7 +7179,12 @@
    "slug": "Knight_Rider_-_1982_-_Pilot_-_Ending",
    "title": "Knight Rider - 1982 - Pilot - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083437",
+    "tmdb": 2384,
+    "tvdb": 77216,
+    "wikidata": "Q464009"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6171,7 +7199,12 @@
    "slug": "Knight_Rider_-_2008",
    "title": "Knight Rider - 2008",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1213404",
+    "tmdb": 15655,
+    "tvdb": 81318,
+    "wikidata": "Q838372"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6186,7 +7219,12 @@
    "slug": "Knight_Rider_-_2008_-_2",
    "title": "Knight Rider - 2008 - 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1213404",
+    "tmdb": 15655,
+    "tvdb": 81318,
+    "wikidata": "Q838372"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6336,7 +7374,12 @@
    "slug": "Knightmare",
    "title": "Knightmare - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0193677",
+    "tmdb": 2509,
+    "tvdb": 74418,
+    "wikidata": "Q6422347"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6351,7 +7394,12 @@
    "slug": "Knightmare_-_1990",
    "title": "Knightmare - 1990",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0193677",
+    "tmdb": 2509,
+    "tvdb": 74418,
+    "wikidata": "Q6422347"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6366,7 +7414,12 @@
    "slug": "Knightmare_-_1990_-_Ending",
    "title": "Knightmare - 1990 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0193677",
+    "tmdb": 2509,
+    "tvdb": 74418,
+    "wikidata": "Q6422347"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6381,7 +7434,12 @@
    "slug": "Knightmare_-_1992",
    "title": "Nightmare Cafe - 1992",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0193677",
+    "tmdb": 2509,
+    "tvdb": 74418,
+    "wikidata": "Q6422347"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6396,7 +7454,12 @@
    "slug": "Knightmare_-_1992_-_Ending",
    "title": "Nightmare Cafe - 1992 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0193677",
+    "tmdb": 2509,
+    "tvdb": 74418,
+    "wikidata": "Q6422347"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6411,7 +7474,12 @@
    "slug": "Knightmare_-_Ending",
    "title": "Knightmare - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0193677",
+    "tmdb": 2509,
+    "tvdb": 74418,
+    "wikidata": "Q6422347"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6426,7 +7494,12 @@
    "slug": "Knights_of_God",
    "title": "Knights of God - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0161158",
+    "tmdb": 3568,
+    "tvdb": 123971,
+    "wikidata": "Q3236558"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6441,7 +7514,12 @@
    "slug": "Knights_Of_Sidonia",
    "title": "Sidonia no Kishi - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3398976",
+    "tmdb": 60831,
+    "tvdb": 278154,
+    "wikidata": "Q124665184"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6456,7 +7534,12 @@
    "slug": "Knights_of_Sidonia_-_Long",
    "title": "Sidonia no Kishi - Long",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3398976",
+    "tmdb": 60831,
+    "tvdb": 278154,
+    "wikidata": "Q124665184"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6471,7 +7554,12 @@
    "slug": "Knights_of_Sidonia_-_Short",
    "title": "Sidonia no Kishi - Short",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3398976",
+    "tmdb": 60831,
+    "tvdb": 278154,
+    "wikidata": "Q124665184"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6621,7 +7709,12 @@
    "slug": "Knots_Landing",
    "title": "Knots Landing - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078638",
+    "tmdb": 2595,
+    "tvdb": 76716,
+    "wikidata": "Q640535"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6636,7 +7729,12 @@
    "slug": "Knots_Landing_-_1979",
    "title": "Knots Landing - 1979",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078638",
+    "tmdb": 2595,
+    "tvdb": 76716,
+    "wikidata": "Q640535"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6651,7 +7749,12 @@
    "slug": "Knots_Landing_-_1979_-_Closing",
    "title": "Knots Landing - 1979 - Closing",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078638",
+    "tmdb": 2595,
+    "tvdb": 76716,
+    "wikidata": "Q640535"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6666,7 +7769,12 @@
    "slug": "Knots_Landing_-_1980",
    "title": "Knots Landing - 1980",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078638",
+    "tmdb": 2595,
+    "tvdb": 76716,
+    "wikidata": "Q640535"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6681,7 +7789,12 @@
    "slug": "Knots_Landing_-_1980_-_Closing",
    "title": "Knots Landing - 1980 - Closing",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078638",
+    "tmdb": 2595,
+    "tvdb": 76716,
+    "wikidata": "Q640535"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6696,7 +7809,12 @@
    "slug": "Knots_Landing_-_1982",
    "title": "Knots Landing - 1982",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078638",
+    "tmdb": 2595,
+    "tvdb": 76716,
+    "wikidata": "Q640535"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6711,7 +7829,12 @@
    "slug": "Knots_Landing_-_1983",
    "title": "Knots Landing - 1983",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078638",
+    "tmdb": 2595,
+    "tvdb": 76716,
+    "wikidata": "Q640535"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6726,7 +7849,12 @@
    "slug": "Knots_Landing_-_1984",
    "title": "Knots Landing - 1984",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078638",
+    "tmdb": 2595,
+    "tvdb": 76716,
+    "wikidata": "Q640535"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6741,7 +7869,12 @@
    "slug": "Knots_Landing_-_1985",
    "title": "Knots Landing - 1985",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078638",
+    "tmdb": 2595,
+    "tvdb": 76716,
+    "wikidata": "Q640535"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6756,7 +7889,12 @@
    "slug": "Knots_Landing_-_1986",
    "title": "Knots Landing - 1986",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078638",
+    "tmdb": 2595,
+    "tvdb": 76716,
+    "wikidata": "Q640535"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6771,7 +7909,12 @@
    "slug": "Knots_Landing_-_1986_-_Short",
    "title": "Knots Landing - 1986 - Short",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078638",
+    "tmdb": 2595,
+    "tvdb": 76716,
+    "wikidata": "Q640535"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6786,7 +7929,12 @@
    "slug": "Knots_Landing_-_1987",
    "title": "Knots Landing - 1987",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078638",
+    "tmdb": 2595,
+    "tvdb": 76716,
+    "wikidata": "Q640535"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6801,7 +7949,12 @@
    "slug": "Knots_Landing_-_1987_-_Closing",
    "title": "Knots Landing - 1987 - Closing",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078638",
+    "tmdb": 2595,
+    "tvdb": 76716,
+    "wikidata": "Q640535"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6816,7 +7969,12 @@
    "slug": "Knots_Landing_-_1988",
    "title": "Knots Landing - 1988",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078638",
+    "tmdb": 2595,
+    "tvdb": 76716,
+    "wikidata": "Q640535"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6831,7 +7989,12 @@
    "slug": "Knots_Landing_-_1988_-_Closing",
    "title": "Knots Landing - 1988 - Closing",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078638",
+    "tmdb": 2595,
+    "tvdb": 76716,
+    "wikidata": "Q640535"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6846,7 +8009,12 @@
    "slug": "Knots_Landing_-_1989",
    "title": "Knots Landing - 1989",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078638",
+    "tmdb": 2595,
+    "tvdb": 76716,
+    "wikidata": "Q640535"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6861,7 +8029,12 @@
    "slug": "Knots_Landing_-_1990",
    "title": "Knots Landing - 1990",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078638",
+    "tmdb": 2595,
+    "tvdb": 76716,
+    "wikidata": "Q640535"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6876,7 +8049,12 @@
    "slug": "Knots_Landing_-_1991",
    "title": "Knots Landing - 1991",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078638",
+    "tmdb": 2595,
+    "tvdb": 76716,
+    "wikidata": "Q640535"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6891,7 +8069,12 @@
    "slug": "Knots_Landing_-_1992",
    "title": "Knots Landing - 1992",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078638",
+    "tmdb": 2595,
+    "tvdb": 76716,
+    "wikidata": "Q640535"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6906,7 +8089,12 @@
    "slug": "Knots_Landing_-_Block_Party",
    "title": "Knots Landing - Block Party",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078638",
+    "tmdb": 2595,
+    "tvdb": 76716,
+    "wikidata": "Q640535"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6921,7 +8109,12 @@
    "slug": "Knots_Landing_-_CD",
    "title": "Knots Landing - CD",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078638",
+    "tmdb": 2595,
+    "tvdb": 76716,
+    "wikidata": "Q640535"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6936,7 +8129,12 @@
    "slug": "Knots_Landing_-_CD_-_Full_Version",
    "title": "Knots Landing - CD - Full Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078638",
+    "tmdb": 2595,
+    "tvdb": 76716,
+    "wikidata": "Q640535"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6951,7 +8149,12 @@
    "slug": "Knots_Landing_-_Season_1",
    "title": "Knots Landing - Season 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078638",
+    "tmdb": 2595,
+    "tvdb": 76716,
+    "wikidata": "Q640535"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6966,7 +8169,12 @@
    "slug": "Knots_Landing_-_Season_3",
    "title": "Knots Landing - Season 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078638",
+    "tmdb": 2595,
+    "tvdb": 76716,
+    "wikidata": "Q640535"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7026,7 +8234,12 @@
    "slug": "Koala_Brothers",
    "title": "The Koala Brothers - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0445882",
+    "tmdb": 13871,
+    "tvdb": 74327,
+    "wikidata": "Q259954"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7041,7 +8254,11 @@
    "slug": "Kodiak",
    "title": "Kodiak - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0071002",
+    "tmdb": 10704,
+    "wikidata": "Q3816111"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7056,7 +8273,11 @@
    "slug": "Koefnoen",
    "title": "Koefnoen - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 20756,
+    "tvdb": 126331,
+    "wikidata": "Q3212075"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7071,7 +8292,12 @@
    "slug": "Koh-Lanta",
    "title": "Koh-Lanta - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0312093",
+    "tmdb": 67997,
+    "tvdb": 111421,
+    "wikidata": "Q1707097"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7086,7 +8312,12 @@
    "slug": "Kojak",
    "title": "Kojak - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0069599",
+    "tmdb": 3572,
+    "tvdb": 71590,
+    "wikidata": "Q510554"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7101,7 +8332,12 @@
    "slug": "KOJAK_-_Cacavas_-_5th_Season",
    "title": "Kojak - Cacavas - 5th Season",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0069599",
+    "tmdb": 3572,
+    "tvdb": 71590,
+    "wikidata": "Q510554"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7116,7 +8352,12 @@
    "slug": "KOJAK_-_Cacavas_-_Full_CD_Remix",
    "title": "Kojak - Cacavas - Full CD Remix",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0069599",
+    "tmdb": 3572,
+    "tvdb": 71590,
+    "wikidata": "Q510554"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7131,7 +8372,12 @@
    "slug": "KOJAK_-_Goldenberg_-_1st_Version",
    "title": "Kojak - Goldenberg - 1st Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0069599",
+    "tmdb": 3572,
+    "tvdb": 71590,
+    "wikidata": "Q510554"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7146,7 +8392,12 @@
    "slug": "KOJAK_-_Goldenberg_-_2nd_Version",
    "title": "Kojak - Goldenberg - 2nd Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0069599",
+    "tmdb": 3572,
+    "tvdb": 71590,
+    "wikidata": "Q510554"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7161,7 +8412,12 @@
    "slug": "KOJAK_-_Goldenberg_-_2nd_Version_CD_Remix",
    "title": "Kojak - Goldenberg - 2nd Version CD Remix",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0069599",
+    "tmdb": 3572,
+    "tvdb": 71590,
+    "wikidata": "Q510554"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7176,7 +8432,12 @@
    "slug": "Kojak_-_LP_Remix_-Sammy_Davis_Jr",
    "title": "Kojak - LP Remix -Sammy Davis Jr",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0069599",
+    "tmdb": 3572,
+    "tvdb": 71590,
+    "wikidata": "Q510554"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7191,7 +8452,12 @@
    "slug": "KOJAK_-_Rmastered",
    "title": "Kojak - Rmastered",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0069599",
+    "tmdb": 3572,
+    "tvdb": 71590,
+    "wikidata": "Q510554"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7206,7 +8472,12 @@
    "slug": "Kojak_-_Season_5_Intro",
    "title": "Kojak - Season 5 Opening",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0069599",
+    "tmdb": 3572,
+    "tvdb": 71590,
+    "wikidata": "Q510554"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7236,7 +8507,12 @@
    "slug": "Kolchak_-_Night_Stalker",
    "title": "Kolchak: The Night Stalker - Night Stalker",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0071003",
+    "tmdb": 5084,
+    "tvdb": 74463,
+    "wikidata": "Q1290328"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7251,7 +8527,12 @@
    "slug": "Kolchak_-_Night_Stalker_-_2nd_Version",
    "title": "Kolchak: The Night Stalker - Night Stalker - 2nd Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0071003",
+    "tmdb": 5084,
+    "tvdb": 74463,
+    "wikidata": "Q1290328"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7266,7 +8547,12 @@
    "slug": "Kolchak_-_Night_Stalker_-_Ending",
    "title": "Kolchak: The Night Stalker - Night Stalker - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0071003",
+    "tmdb": 5084,
+    "tvdb": 74463,
+    "wikidata": "Q1290328"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7281,7 +8567,10 @@
    "slug": "Kometkameratene",
    "title": "Komikameratene - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt26747308",
+    "wikidata": "Q11981488"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7296,7 +8585,10 @@
    "slug": "Kometkameratene_-_Alder",
    "title": "Komikameratene - Alder",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt26747308",
+    "wikidata": "Q11981488"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7311,7 +8603,10 @@
    "slug": "Kometkameratene_-_En_Kopp_Snillhet",
    "title": "Komikameratene - En Kopp Snillhet",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt26747308",
+    "wikidata": "Q11981488"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7326,7 +8621,10 @@
    "slug": "Kometkameratene_-_Er_Sjelen_En_Fjær",
    "title": "Komikameratene - Er Sjelen En Fjær",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt26747308",
+    "wikidata": "Q11981488"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7341,7 +8639,10 @@
    "slug": "Kometkameratene_-_Fri",
    "title": "Komikameratene - Fri",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt26747308",
+    "wikidata": "Q11981488"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7356,7 +8657,10 @@
    "slug": "Kometkameratene_-_Hvorfor_Det",
    "title": "Komikameratene - Hvorfor Det",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt26747308",
+    "wikidata": "Q11981488"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7371,7 +8675,10 @@
    "slug": "Kometkameratene_-_Jorda_Sa_Goy_A_Vare_Her",
    "title": "Komikameratene - Jorda Sa Goy A Vare Her",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt26747308",
+    "wikidata": "Q11981488"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7386,7 +8693,10 @@
    "slug": "Kometkameratene_-_Jugesangen",
    "title": "Komikameratene - Jugesangen",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt26747308",
+    "wikidata": "Q11981488"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7401,7 +8711,10 @@
    "slug": "Kometkameratene_-_Kan_Du_Lage_Liv",
    "title": "Komikameratene - Kan Du Lage Liv",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt26747308",
+    "wikidata": "Q11981488"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7416,7 +8729,10 @@
    "slug": "Kometkameratene_-_Kan_En_Hund_Elske_En_Katt",
    "title": "Komikameratene - Kan En Hund Elske En Katt",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt26747308",
+    "wikidata": "Q11981488"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7431,7 +8747,10 @@
    "slug": "Kometkameratene_-_Kaste_Ditt_Og_Kaste_Datt",
    "title": "Komikameratene - Kaste Ditt Og Kaste Datt",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt26747308",
+    "wikidata": "Q11981488"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7446,7 +8765,10 @@
    "slug": "Kometkameratene_-_Krype_Sta_Ga",
    "title": "Komikameratene - Krype Sta Ga",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt26747308",
+    "wikidata": "Q11981488"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7461,7 +8783,10 @@
    "slug": "Kometkameratene_-_Kunst",
    "title": "Komikameratene - Kunst",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt26747308",
+    "wikidata": "Q11981488"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7476,7 +8801,10 @@
    "slug": "Kometkameratene_-_Noen_Ganger_Ma_Du_Le",
    "title": "Komikameratene - Noen Ganger Ma Du Le",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt26747308",
+    "wikidata": "Q11981488"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7491,7 +8819,10 @@
    "slug": "Kometkameratene_-_Parykk_pa_do",
    "title": "Komikameratene - Parykk pa do",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt26747308",
+    "wikidata": "Q11981488"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7506,7 +8837,10 @@
    "slug": "Kometkameratene_-_Penger_Her_Og_Penger_Der",
    "title": "Komikameratene - Penger Her Og Penger Der",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt26747308",
+    "wikidata": "Q11981488"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7521,7 +8855,10 @@
    "slug": "Kometkameratene_-_Tror_Du",
    "title": "Komikameratene - Tror Du",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt26747308",
+    "wikidata": "Q11981488"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7536,7 +8873,10 @@
    "slug": "Kometkameratene_-_Venner",
    "title": "Komikameratene - Venner",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt26747308",
+    "wikidata": "Q11981488"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7551,7 +8891,10 @@
    "slug": "Kometkameratene_-_Vil_Du_Vaere_Med_Kometkameratene",
    "title": "Komikameratene - Vil Du Vaere Med Kometkameratene",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt26747308",
+    "wikidata": "Q11981488"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7611,7 +8954,12 @@
    "slug": "Kong_-_The_Animated_Series",
    "title": "Hong Kong Phooey - The Animated Series",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0285377",
+    "tmdb": 12620,
+    "tvdb": 77794,
+    "wikidata": "Q2345280"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7851,7 +9199,12 @@
    "slug": "Kourtney_and_Khloe_Take_the_Hamptons",
    "title": "Kourtney & Khloe Take the Hamptons - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3828162",
+    "tmdb": 61577,
+    "tvdb": 285651,
+    "wikidata": "Q17182552"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7881,7 +9234,12 @@
    "slug": "Kraft_Suspense_Theatre_-_Season_1",
    "title": "Kraft Suspense Theatre - Season 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0056768",
+    "tmdb": 1627,
+    "tvdb": 76689,
+    "wikidata": "Q3128559"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7896,7 +9254,12 @@
    "slug": "Kraft_Suspense_Theatre_-_Season_2",
    "title": "Kraft Suspense Theatre - Season 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0056768",
+    "tmdb": 1627,
+    "tvdb": 76689,
+    "wikidata": "Q3128559"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7911,7 +9274,12 @@
    "slug": "Kraft_Suspense_Theatre_-_Season_2_-_Ending",
    "title": "Kraft Suspense Theatre - Season 2 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0056768",
+    "tmdb": 1627,
+    "tvdb": 76689,
+    "wikidata": "Q3128559"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7926,7 +9294,12 @@
    "slug": "Kratts_Creatures",
    "title": "Kratts' Creatures - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0159885",
+    "tmdb": 933,
+    "tvdb": 71102,
+    "wikidata": "Q3235164"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7956,7 +9329,12 @@
    "slug": "Kristin",
    "title": "Kristin - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0259145",
+    "tmdb": 17080,
+    "tvdb": 72413,
+    "wikidata": "Q3817047"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8001,7 +9379,12 @@
    "slug": "Krofft_SuperShow",
    "title": "The Krofft Supershow - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074014",
+    "tmdb": 3869,
+    "tvdb": 73405,
+    "wikidata": "Q7744962"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8016,7 +9399,12 @@
    "slug": "Krofft_Supershow_(The)",
    "title": "The Krofft Supershow - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074014",
+    "tmdb": 3869,
+    "tvdb": 73405,
+    "wikidata": "Q7744962"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8031,7 +9419,12 @@
    "slug": "Krofft_Supershow_-_1976",
    "title": "The Krofft Supershow - 1976",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074014",
+    "tmdb": 3869,
+    "tvdb": 73405,
+    "wikidata": "Q7744962"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8046,7 +9439,12 @@
    "slug": "Krofft_SuperShow_-_2nd_Version",
    "title": "The Krofft Supershow - 2nd Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074014",
+    "tmdb": 3869,
+    "tvdb": 73405,
+    "wikidata": "Q7744962"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8061,7 +9459,12 @@
    "slug": "Krofft_Supershow_-_Ending_(The)",
    "title": "The Krofft Supershow - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074014",
+    "tmdb": 3869,
+    "tvdb": 73405,
+    "wikidata": "Q7744962"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8121,7 +9524,12 @@
    "slug": "Krypto_The_Superdog",
    "title": "Krypto the Superdog - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0437018",
+    "tmdb": 1453,
+    "tvdb": 74603,
+    "wikidata": "Q1633467"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8166,7 +9574,12 @@
    "slug": "Krypton_Factor_-_1977_(The)",
    "title": "The Krypton Factor - 1977",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0235127",
+    "tmdb": 2259,
+    "tvdb": 77107,
+    "wikidata": "Q1790380"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8436,7 +9849,12 @@
    "slug": "Kukla_-_Fran_and_Ollie",
    "title": "Dukla 61 - Fran and Ollie",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0159886",
+    "tmdb": 11298,
+    "tvdb": 71626,
+    "wikidata": "Q6442513"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8451,7 +9869,12 @@
    "slug": "Kumars_At_No_42",
    "title": "The Kumars at No. 42 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0300792",
+    "tmdb": 259,
+    "tvdb": 77534,
+    "wikidata": "Q3521499"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8511,7 +9934,12 @@
    "slug": "Kung_Fu_-_The_Legend_Continues",
    "title": "The Kung Fu Master - The Legend Continues",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0103460",
+    "tmdb": 636,
+    "tvdb": 78197,
+    "wikidata": "Q2535044"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8526,7 +9954,12 @@
    "slug": "Kung_Fu_-_The_Legend_Continues_-_1996",
    "title": "The Kung Fu Master - The Legend Continues - 1996",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0103460",
+    "tmdb": 636,
+    "tvdb": 78197,
+    "wikidata": "Q2535044"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8541,7 +9974,12 @@
    "slug": "Kung_Fu_-_The_Legend_Continues_-_Extended_Version",
    "title": "The Kung Fu Master - The Legend Continues - Extended Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0103460",
+    "tmdb": 636,
+    "tvdb": 78197,
+    "wikidata": "Q2535044"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8571,7 +10009,12 @@
    "slug": "Kung_Fu_Dino_Posse",
    "title": "Kung Fu Dino Posse - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1962939",
+    "tmdb": 40076,
+    "tvdb": 289127,
+    "wikidata": "Q6444445"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8586,7 +10029,12 @@
    "slug": "Kung_Fu_Dino_Posse_-_Ending",
    "title": "Kung Fu Dino Posse - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1962939",
+    "tmdb": 40076,
+    "tvdb": 289127,
+    "wikidata": "Q6444445"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8601,7 +10049,12 @@
    "slug": "Kung_Fu_Panda_-_Legends_Of_Awesomeness",
    "title": "Kung Fu Panda: The Dragon Knight - Legends Of Awesomeness",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1545214",
+    "tmdb": 39898,
+    "tvdb": 250632,
+    "wikidata": "Q94428"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8616,7 +10069,12 @@
    "slug": "Kung_Fu_Panda___Legends_of_Awesomeness",
    "title": "Kung Fu Panda: The Dragon Knight - Legends of Awesomeness",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1545214",
+    "tmdb": 39898,
+    "tvdb": 250632,
+    "wikidata": "Q94428"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8631,7 +10089,12 @@
    "slug": "Kung_Fu_Panda___Legends_of_Awesomeness___Ending",
    "title": "Kung Fu Panda: The Dragon Knight - Legends of Awesomeness - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1545214",
+    "tmdb": 39898,
+    "tvdb": 250632,
+    "wikidata": "Q94428"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8811,7 +10274,10 @@
    "slug": "Kwik_Witz",
    "title": "Kwik Witz - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0130407",
+    "wikidata": "Q6450423"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8826,7 +10292,12 @@
    "slug": "Kyle_XY",
    "title": "Kyle XY - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0756509",
+    "tmdb": 219,
+    "tvdb": 76143,
+    "wikidata": "Q685481"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8841,7 +10312,12 @@
    "slug": "Kyle_XY_-_Ending",
    "title": "Kyle XY - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0756509",
+    "tmdb": 219,
+    "tvdb": 76143,
+    "wikidata": "Q685481"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8856,7 +10332,12 @@
    "slug": "Kyle_XY_-_Michael_Suby",
    "title": "Kyle XY - Michael Suby",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0756509",
+    "tmdb": 219,
+    "tvdb": 76143,
+    "wikidata": "Q685481"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8871,7 +10352,12 @@
    "slug": "Kyo_Kara_Maoh_-_Ending_2",
    "title": "Kyo Kara Maoh! - Ending 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0816387",
+    "tmdb": 43232,
+    "tvdb": 79879,
+    "wikidata": "Q126545921"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8886,7 +10372,12 @@
    "slug": "Kyo_Kara_Maoh_-_Opening_1",
    "title": "Kyo Kara Maoh! - Opening 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0816387",
+    "tmdb": 43232,
+    "tvdb": 79879,
+    "wikidata": "Q126545921"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8901,7 +10392,12 @@
    "slug": "Kyo_Kara_Maoh_-_Opening_2",
    "title": "Kyo Kara Maoh! - Opening 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0816387",
+    "tmdb": 43232,
+    "tvdb": 79879,
+    "wikidata": "Q126545921"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8916,7 +10412,12 @@
    "slug": "Kyo_Kara_Maoh_-_Opening_3",
    "title": "Kyo Kara Maoh! - Opening 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0816387",
+    "tmdb": 43232,
+    "tvdb": 79879,
+    "wikidata": "Q126545921"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8931,7 +10432,12 @@
    "slug": "Kyo_Kara_Maoh_-_Romantic_Morning",
    "title": "Kyo Kara Maoh! - Romantic Morning",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0816387",
+    "tmdb": 43232,
+    "tvdb": 79879,
+    "wikidata": "Q126545921"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9021,7 +10527,12 @@
    "slug": "Kyoryu_Sentai_Zyuranger",
    "title": "Super Sentai - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0103463",
+    "tmdb": 12114,
+    "tvdb": 351919,
+    "wikidata": "Q1138953"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9036,7 +10547,12 @@
    "slug": "Kyoryu_Sentai_Zyuranger_-_Full",
    "title": "Super Sentai - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0103463",
+    "tmdb": 12114,
+    "tvdb": 351919,
+    "wikidata": "Q1138953"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9051,7 +10567,12 @@
    "slug": "Kyoryu_Sentai_Zyuranger_-_TV_Version",
    "title": "Super Sentai - TV Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0103463",
+    "tmdb": 12114,
+    "tvdb": 351919,
+    "wikidata": "Q1138953"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9096,7 +10617,12 @@
    "slug": "KYTV_-_Series_3",
    "title": "KYTV - Series 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0096624",
+    "tmdb": 11013,
+    "tvdb": 72453,
+    "wikidata": "Q1719229"
+   },
    "sources": [
     {
      "provider": "televisiontunes",

@@ -66,7 +66,12 @@
    "slug": "Nabari_No_Ou",
    "title": "Nabari no Ou - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1216159",
+    "tmdb": 37529,
+    "tvdb": 81811,
+    "wikidata": "Q108910740"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -81,7 +86,12 @@
    "slug": "Nabari_No_Ou_-_Full",
    "title": "Nabari no Ou - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1216159",
+    "tmdb": 37529,
+    "tvdb": 81811,
+    "wikidata": "Q108910740"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -126,7 +136,12 @@
    "slug": "Naked_Brothers_Band_(The)",
    "title": "The Naked Brothers Band - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0888280",
+    "tmdb": 3878,
+    "tvdb": 257568,
+    "wikidata": "Q1199027"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -141,7 +156,12 @@
    "slug": "Naked_Brothers_Band_-_Longer_(The)",
    "title": "The Naked Brothers Band - Longer",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0888280",
+    "tmdb": 3878,
+    "tvdb": 257568,
+    "wikidata": "Q1199027"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -156,7 +176,12 @@
    "slug": "Naked_Chef_(The)",
    "title": "The Naked Chef - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0273002",
+    "tmdb": 21805,
+    "tvdb": 80185,
+    "wikidata": "Q7753014"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -171,7 +196,12 @@
    "slug": "Naked_City",
    "title": "Naked City - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051297",
+    "tmdb": 3782,
+    "tvdb": 76686,
+    "wikidata": "Q1249108"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -186,7 +216,12 @@
    "slug": "Naked_City_-_1958",
    "title": "Naked City - 1958",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051297",
+    "tmdb": 3782,
+    "tvdb": 76686,
+    "wikidata": "Q1249108"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -201,7 +236,12 @@
    "slug": "Naked_City_-_1958_(The)",
    "title": "Naked City - 1958",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051297",
+    "tmdb": 3782,
+    "tvdb": 76686,
+    "wikidata": "Q1249108"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -216,7 +256,12 @@
    "slug": "Naked_City_-_1959",
    "title": "Naked City - 1959",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051297",
+    "tmdb": 3782,
+    "tvdb": 76686,
+    "wikidata": "Q1249108"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -231,7 +276,12 @@
    "slug": "Naked_City_-_1960",
    "title": "Naked City - 1960",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051297",
+    "tmdb": 3782,
+    "tvdb": 76686,
+    "wikidata": "Q1249108"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -246,7 +296,12 @@
    "slug": "Naked_City_-_1962",
    "title": "Naked City - 1962",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051297",
+    "tmdb": 3782,
+    "tvdb": 76686,
+    "wikidata": "Q1249108"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -261,7 +316,12 @@
    "slug": "Naked_City_-_1963_(The)",
    "title": "Naked City - 1963",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051297",
+    "tmdb": 3782,
+    "tvdb": 76686,
+    "wikidata": "Q1249108"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -276,7 +336,12 @@
    "slug": "Naked_City_-_2nd_Version_(The)",
    "title": "Naked City - 2nd Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051297",
+    "tmdb": 3782,
+    "tvdb": 76686,
+    "wikidata": "Q1249108"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -291,7 +356,12 @@
    "slug": "Naked_City_-_4th_Season_(The)",
    "title": "Naked City - 4th Season",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051297",
+    "tmdb": 3782,
+    "tvdb": 76686,
+    "wikidata": "Q1249108"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -306,7 +376,12 @@
    "slug": "Naked_City_-_Ending",
    "title": "Naked City - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051297",
+    "tmdb": 3782,
+    "tvdb": 76686,
+    "wikidata": "Q1249108"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -321,7 +396,12 @@
    "slug": "Naked_City_-_Nelson_Riddle",
    "title": "Naked City - Nelson Riddle",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051297",
+    "tmdb": 3782,
+    "tvdb": 76686,
+    "wikidata": "Q1249108"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -336,7 +416,12 @@
    "slug": "Naked_City_-_Season_One",
    "title": "Naked City - Season One",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051297",
+    "tmdb": 3782,
+    "tvdb": 76686,
+    "wikidata": "Q1249108"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -351,7 +436,12 @@
    "slug": "Naked_City_-_Version_2",
    "title": "Naked City - Version 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051297",
+    "tmdb": 3782,
+    "tvdb": 76686,
+    "wikidata": "Q1249108"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -366,7 +456,12 @@
    "slug": "Naked_City___Remix___Nelson_Riddle",
    "title": "Naked City - Remix - Nelson Riddle",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051297",
+    "tmdb": 3782,
+    "tvdb": 76686,
+    "wikidata": "Q1249108"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -426,7 +521,12 @@
    "slug": "Naked_Video",
    "title": "naked - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0204773",
+    "tmdb": 991,
+    "tvdb": 116541,
+    "wikidata": "Q6960502"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -441,7 +541,12 @@
    "slug": "Name_Of_The_Game_(The)",
    "title": "The Name of the Game - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0062591",
+    "tmdb": 11978,
+    "tvdb": 77546,
+    "wikidata": "Q1247960"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -456,7 +561,12 @@
    "slug": "Name_of_the_Game_-_Ending",
    "title": "The Name of the Game - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0062591",
+    "tmdb": 11978,
+    "tvdb": 77546,
+    "wikidata": "Q1247960"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -471,7 +581,12 @@
    "slug": "Name_of_the_Game_-_Full_Version",
    "title": "The Name of the Game - Full Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0062591",
+    "tmdb": 11978,
+    "tvdb": 77546,
+    "wikidata": "Q1247960"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -486,7 +601,12 @@
    "slug": "Name_of_the_Game_-_Short",
    "title": "The Name of the Game - Short",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0062591",
+    "tmdb": 11978,
+    "tvdb": 77546,
+    "wikidata": "Q1247960"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -501,7 +621,12 @@
    "slug": "Name_of_the_Game_-_Short_Version",
    "title": "The Name of the Game - Short Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0062591",
+    "tmdb": 11978,
+    "tvdb": 77546,
+    "wikidata": "Q1247960"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -666,7 +791,10 @@
    "slug": "Nancy",
    "title": "Nancy - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0657140",
+    "wikidata": "Q16387246"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -681,7 +809,12 @@
    "slug": "Nancy_Astor",
    "title": "Nancy Astor - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0086766",
+    "tmdb": 48587,
+    "tvdb": 269303,
+    "wikidata": "Q106091317"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -696,7 +829,12 @@
    "slug": "Nancy_Drew_-_Ending",
    "title": "Nancy Drew - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt10313176",
+    "tmdb": 89572,
+    "tvdb": 363673,
+    "wikidata": "Q63612991"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -711,7 +849,12 @@
    "slug": "Nanny",
    "title": "The Nanny - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106080",
+    "tmdb": 2352,
+    "tvdb": 75675,
+    "wikidata": "Q464865"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -726,7 +869,12 @@
    "slug": "Nanny_-_BBC_Wendy_Craig",
    "title": "The Nanny - BBC Wendy Craig",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106080",
+    "tmdb": 2352,
+    "tvdb": 75675,
+    "wikidata": "Q464865"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -741,7 +889,12 @@
    "slug": "Nanny_-_Ending",
    "title": "The Nanny - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106080",
+    "tmdb": 2352,
+    "tvdb": 75675,
+    "wikidata": "Q464865"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -756,7 +909,12 @@
    "slug": "Nanny_911",
    "title": "Nanny 911 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0433726",
+    "tmdb": 1997,
+    "tvdb": 75253,
+    "wikidata": "Q516510"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -771,7 +929,12 @@
    "slug": "Nanny_And_The_Professor",
    "title": "Nanny and the Professor - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065326",
+    "tmdb": 9768,
+    "tvdb": 71044,
+    "wikidata": "Q3824558"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -786,7 +949,12 @@
    "slug": "Nanny_and_The_Professor_-_TV_Promo",
    "title": "Nanny and the Professor - TV Promo",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065326",
+    "tmdb": 9768,
+    "tvdb": 71044,
+    "wikidata": "Q3824558"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -801,7 +969,12 @@
    "slug": "Nanooks_Great_Hunt",
    "title": "La Grande Chasse de Nanook - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3510734",
+    "tmdb": 21219,
+    "tvdb": 395180,
+    "wikidata": "Q6964087"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -816,7 +989,12 @@
    "slug": "Narcos",
    "title": "Narcos - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2707408",
+    "tmdb": 63351,
+    "tvdb": 282670,
+    "wikidata": "Q20642206"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -831,7 +1009,12 @@
    "slug": "Narcos_-_Opening_-_Extended",
    "title": "Narcos - Opening - Extended",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2707408",
+    "tmdb": 63351,
+    "tvdb": 282670,
+    "wikidata": "Q20642206"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -846,7 +1029,12 @@
    "slug": "Narcos_-_Opening_Theme",
    "title": "Narcos - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2707408",
+    "tmdb": 63351,
+    "tvdb": 282670,
+    "wikidata": "Q20642206"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -861,7 +1049,12 @@
    "slug": "Narcos___2015",
    "title": "Narcos - 2015",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2707408",
+    "tmdb": 63351,
+    "tvdb": 282670,
+    "wikidata": "Q20642206"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -876,7 +1069,12 @@
    "slug": "Naruto",
    "title": "Naruto - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -891,7 +1089,12 @@
    "slug": "Naruto_-_2007",
    "title": "Naruto: Shippūden - 2007",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -906,7 +1109,12 @@
    "slug": "Naruto_-_American",
    "title": "Naruto - American",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -921,7 +1129,12 @@
    "slug": "Naruto_-_Bad_Situation",
    "title": "Naruto - Bad Situation",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -936,7 +1149,12 @@
    "slug": "Naruto_-_Daylight_of_Konoha",
    "title": "Naruto - Daylight of Konoha",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -951,7 +1169,12 @@
    "slug": "Naruto_-_Episode_62_-_1st_Song",
    "title": "Naruto - Episode 62 - 1st Song",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -966,7 +1189,12 @@
    "slug": "Naruto_-_I_Said_Im_Naruto",
    "title": "Naruto - I Said Im Naruto",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -981,7 +1209,12 @@
    "slug": "Naruto_-_Loneliness",
    "title": "Naruto - Loneliness",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -996,7 +1229,12 @@
    "slug": "Naruto_-_Main_Theme",
    "title": "Naruto - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1011,7 +1249,12 @@
    "slug": "Naruto_-_Natsuhiboshi_-_English",
    "title": "Naruto - Natsuhiboshi - English",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1026,7 +1269,12 @@
    "slug": "Naruto_-_Natsuhiboshi_-_Lullaby_-_Japanese",
    "title": "Naruto - Natsuhiboshi - Lullaby - Japanese",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1041,7 +1289,12 @@
    "slug": "Naruto_-_Need_To_Be_Strong",
    "title": "Naruto - Need To Be Strong",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1056,7 +1309,12 @@
    "slug": "Naruto_-_Opening_10",
    "title": "Naruto - Opening 10",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1071,7 +1329,12 @@
    "slug": "Naruto_-_Opening_5",
    "title": "Naruto - Opening 5",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1086,7 +1349,12 @@
    "slug": "Naruto_-_Opening_5_-_Full",
    "title": "Naruto - Opening 5 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1101,7 +1369,12 @@
    "slug": "Naruto_-_Opening_9",
    "title": "Naruto - Opening 9",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1116,7 +1389,12 @@
    "slug": "Naruto_-_Opening__1",
    "title": "Naruto - Opening 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1131,7 +1409,12 @@
    "slug": "Naruto_-_Opening__3",
    "title": "Naruto - Opening 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1146,7 +1429,12 @@
    "slug": "Naruto_-_Opening__4",
    "title": "Naruto - Opening 4",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1161,7 +1449,12 @@
    "slug": "Naruto_-_Opening__7",
    "title": "Naruto - Opening 7",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1176,7 +1469,12 @@
    "slug": "Naruto_-_Opening__8",
    "title": "Naruto - Opening 8",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1191,7 +1489,12 @@
    "slug": "Naruto_-_Sadness_and_Sorrow",
    "title": "Naruto - Sadness and Sorrow",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1206,7 +1509,12 @@
    "slug": "Naruto_-_Sadness_and_Sorrow_-_Electric_Guitar",
    "title": "Naruto - Sadness and Sorrow - Electric Guitar",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1221,7 +1529,12 @@
    "slug": "Naruto_-_Season_1",
    "title": "Naruto - Season 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1236,7 +1549,12 @@
    "slug": "Naruto_-_Season_1_-_Ending",
    "title": "Naruto - Season 1 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1251,7 +1569,12 @@
    "slug": "Naruto_-_Season_2",
    "title": "Naruto - Season 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1266,7 +1589,12 @@
    "slug": "Naruto_-_Season_2_-_Full",
    "title": "Naruto - Season 2 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1281,7 +1609,12 @@
    "slug": "Naruto_-_Season_6",
    "title": "Naruto - Season 6",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1296,7 +1629,12 @@
    "slug": "Naruto_-_Strong_and_Strike",
    "title": "Naruto - Strong and Strike",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1311,7 +1649,12 @@
    "slug": "Naruto_-_The_Rising_Fighting_Spirit",
    "title": "Naruto - The Rising Fighting Spirit",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0409591",
+    "tmdb": 46260,
+    "tvdb": 78857,
+    "wikidata": "Q25929253"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1326,7 +1669,12 @@
    "slug": "Naruto_Shippuden_-_6_-_Full",
    "title": "Naruto: Shippūden - 6 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988824",
+    "tmdb": 31910,
+    "tvdb": 79824,
+    "wikidata": "Q12500134"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1341,7 +1689,12 @@
    "slug": "Naruto_Shippuden_-_Companions",
    "title": "Naruto: Shippūden - Companions",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988824",
+    "tmdb": 31910,
+    "tvdb": 79824,
+    "wikidata": "Q12500134"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1356,7 +1709,12 @@
    "slug": "Naruto_Shippuden_-_Ending_14",
    "title": "Naruto: Shippūden - Ending 14",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988824",
+    "tmdb": 31910,
+    "tvdb": 79824,
+    "wikidata": "Q12500134"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1371,7 +1729,12 @@
    "slug": "Naruto_Shippuden_-_Heros_Come_Back",
    "title": "Naruto: Shippūden - Heros Come Back",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988824",
+    "tmdb": 31910,
+    "tvdb": 79824,
+    "wikidata": "Q12500134"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1386,7 +1749,12 @@
    "slug": "Naruto_Shippuden_-_Naruto_and_Hinatas_love",
    "title": "Naruto: Shippūden - Naruto and Hinatas love",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988824",
+    "tmdb": 31910,
+    "tvdb": 79824,
+    "wikidata": "Q12500134"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1401,7 +1769,12 @@
    "slug": "Naruto_Shippuden_-_Opening_14_-_Full",
    "title": "Naruto: Shippūden - Opening 14 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988824",
+    "tmdb": 31910,
+    "tvdb": 79824,
+    "wikidata": "Q12500134"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1416,7 +1789,12 @@
    "slug": "Naruto_Shippuden_-_Opening_1_-_Full",
    "title": "Naruto: Shippūden - Opening 1 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988824",
+    "tmdb": 31910,
+    "tvdb": 79824,
+    "wikidata": "Q12500134"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1431,7 +1809,12 @@
    "slug": "Naruto_Shippuden_-_Opening_2",
    "title": "Naruto: Shippūden - Opening 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988824",
+    "tmdb": 31910,
+    "tvdb": 79824,
+    "wikidata": "Q12500134"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1446,7 +1829,12 @@
    "slug": "Naruto_Shippuden_-_Opening_2_-_Full",
    "title": "Naruto: Shippūden - Opening 2 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988824",
+    "tmdb": 31910,
+    "tvdb": 79824,
+    "wikidata": "Q12500134"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1461,7 +1849,12 @@
    "slug": "Naruto_Shippuden_-_Opening_3_-_Full",
    "title": "Naruto: Shippūden - Opening 3 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988824",
+    "tmdb": 31910,
+    "tvdb": 79824,
+    "wikidata": "Q12500134"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1476,7 +1869,12 @@
    "slug": "Naruto_Shippuden_-_Opening_4_-_Full",
    "title": "Naruto: Shippūden - Opening 4 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988824",
+    "tmdb": 31910,
+    "tvdb": 79824,
+    "wikidata": "Q12500134"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1491,7 +1889,12 @@
    "slug": "Naruto_Shippuden_-_Opening_5",
    "title": "Naruto: Shippūden - Opening 5",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988824",
+    "tmdb": 31910,
+    "tvdb": 79824,
+    "wikidata": "Q12500134"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1506,7 +1909,12 @@
    "slug": "Naruto_Shippuden_-_Opening_5_-_Full",
    "title": "Naruto: Shippūden - Opening 5 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988824",
+    "tmdb": 31910,
+    "tvdb": 79824,
+    "wikidata": "Q12500134"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1521,7 +1929,12 @@
    "slug": "Naruto_Shippuden_-_Opening_7_-_Full",
    "title": "Naruto: Shippūden - Opening 7 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988824",
+    "tmdb": 31910,
+    "tvdb": 79824,
+    "wikidata": "Q12500134"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1536,7 +1949,12 @@
    "slug": "Naruto_Shippuden_-_Opening_8",
    "title": "Naruto: Shippūden - Opening 8",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988824",
+    "tmdb": 31910,
+    "tvdb": 79824,
+    "wikidata": "Q12500134"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1551,7 +1969,12 @@
    "slug": "Naruto_Shippuden_-_Opening_8_-_Full",
    "title": "Naruto: Shippūden - Opening 8 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988824",
+    "tmdb": 31910,
+    "tvdb": 79824,
+    "wikidata": "Q12500134"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1566,7 +1989,12 @@
    "slug": "Naruto_Shippuden_-_Opening_9",
    "title": "Naruto: Shippūden - Opening 9",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988824",
+    "tmdb": 31910,
+    "tvdb": 79824,
+    "wikidata": "Q12500134"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1581,7 +2009,12 @@
    "slug": "Naruto_Shippuden_-_Sadness_and_Sorrow_-_Full",
    "title": "Naruto: Shippūden - Sadness and Sorrow - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988824",
+    "tmdb": 31910,
+    "tvdb": 79824,
+    "wikidata": "Q12500134"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1596,7 +2029,12 @@
    "slug": "Naruto_Shippuden_-_Season_7",
    "title": "Naruto: Shippūden - Season 7",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988824",
+    "tmdb": 31910,
+    "tvdb": 79824,
+    "wikidata": "Q12500134"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1611,7 +2049,12 @@
    "slug": "Naruto_Shippuden_-_Season_7_-_Full",
    "title": "Naruto: Shippūden - Season 7 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988824",
+    "tmdb": 31910,
+    "tvdb": 79824,
+    "wikidata": "Q12500134"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1626,7 +2069,12 @@
    "slug": "Naruto_Shippuden_-_Sign",
    "title": "Naruto: Shippūden - Sign",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988824",
+    "tmdb": 31910,
+    "tvdb": 79824,
+    "wikidata": "Q12500134"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1641,7 +2089,12 @@
    "slug": "Naruto_Shippuden_-_The_Raising_Fighting_Spirit",
    "title": "Naruto: Shippūden - The Raising Fighting Spirit",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988824",
+    "tmdb": 31910,
+    "tvdb": 79824,
+    "wikidata": "Q12500134"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1656,7 +2109,12 @@
    "slug": "Naruto_Shippuden_-_Tragic",
    "title": "Naruto: Shippūden - Tragic",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0988824",
+    "tmdb": 31910,
+    "tvdb": 79824,
+    "wikidata": "Q12500134"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1926,7 +2384,10 @@
    "slug": "NASCAR_on_FOX_-_2001-2002",
    "title": "NASCAR on Fox - 2001-2002",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0949793",
+    "wikidata": "Q1764128"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1941,7 +2402,10 @@
    "slug": "NASCAR_on_FOX_-_2001-2007",
    "title": "NASCAR on Fox - 2001-2007",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0949793",
+    "wikidata": "Q1764128"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1956,7 +2420,10 @@
    "slug": "NASCAR_on_Fox_-_2010",
    "title": "NASCAR on Fox - 2010",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0949793",
+    "wikidata": "Q1764128"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1971,7 +2438,10 @@
    "slug": "NASCAR_on_FOX_-_2011_-_Sideways",
    "title": "NASCAR on Fox - 2011 - Sideways",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0949793",
+    "wikidata": "Q1764128"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2076,7 +2546,12 @@
    "slug": "NASCAR_Racers",
    "title": "NASCAR Racers - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0236915",
+    "tmdb": 281,
+    "tvdb": 70489,
+    "wikidata": "Q6952487"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2091,7 +2566,12 @@
    "slug": "Nash_Bridges",
    "title": "Nash Bridges - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115285",
+    "tmdb": 474,
+    "tvdb": 70845,
+    "wikidata": "Q1551002"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2106,7 +2586,12 @@
    "slug": "Nash_Bridges_-_Aloha_Nash",
    "title": "Nash Bridges - Aloha Nash",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115285",
+    "tmdb": 474,
+    "tvdb": 70845,
+    "wikidata": "Q1551002"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2121,7 +2606,12 @@
    "slug": "Nash_Bridges_-_Season_6",
    "title": "Nash Bridges - Season 6",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115285",
+    "tmdb": 474,
+    "tvdb": 70845,
+    "wikidata": "Q1551002"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2136,7 +2626,12 @@
    "slug": "Nashville___Ending",
    "title": "Nashville - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2281375",
+    "tmdb": 44549,
+    "tvdb": 259055,
+    "wikidata": "Q210676"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2151,7 +2646,12 @@
    "slug": "Nashville_Star",
    "title": "Nashville Star - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0357388",
+    "tmdb": 1963,
+    "tvdb": 82229,
+    "wikidata": "Q3336186"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2166,7 +2666,12 @@
    "slug": "Nathan_for_You_-_Opening_Theme",
    "title": "Nathan for You - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2297757",
+    "tmdb": 58957,
+    "tvdb": 267002,
+    "wikidata": "Q10935299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2211,7 +2716,12 @@
    "slug": "National_Kid",
    "title": "Kid Nation - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0305075",
+    "tmdb": 19704,
+    "tvdb": 152561,
+    "wikidata": "Q6973915"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2436,7 +2946,12 @@
    "slug": "National_Velvet",
    "title": "National Velvet - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0053526",
+    "tmdb": 13820,
+    "tvdb": 71083,
+    "wikidata": "Q3794520"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2451,7 +2966,12 @@
    "slug": "National_Velvet_-_Ending",
    "title": "National Velvet - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0053526",
+    "tmdb": 13820,
+    "tvdb": 71083,
+    "wikidata": "Q3794520"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2496,7 +3016,12 @@
    "slug": "Naturally_Sadie_-_Season_3",
    "title": "Naturally, Sadie - Season 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0465342",
+    "tmdb": 1557,
+    "tvdb": 75916,
+    "wikidata": "Q2491654"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2511,7 +3036,12 @@
    "slug": "Nature_Cat",
    "title": "Nature Cat - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt4947580",
+    "tmdb": 68046,
+    "tvdb": 303225,
+    "wikidata": "Q21043336"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2601,7 +3131,12 @@
    "slug": "Navy_Log",
    "title": "Navy Log - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0250167",
+    "tmdb": 13813,
+    "tvdb": 72672,
+    "wikidata": "Q3873463"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2736,7 +3271,10 @@
    "slug": "NBA_on_CBS_-_1973",
    "title": "NBA on CBS - 1973",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2104667",
+    "wikidata": "Q17020767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2751,7 +3289,10 @@
    "slug": "NBA_on_CBS_-_2007",
    "title": "NBA on CBS - 2007",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2104667",
+    "wikidata": "Q17020767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2766,7 +3307,10 @@
    "slug": "NBA_on_ESPN_-_2003-2006",
    "title": "NBA on ESPN - 2003-2006",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt5161934",
+    "wikidata": "Q6952708"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2781,7 +3325,10 @@
    "slug": "NBA_on_ESPN_-_2004",
    "title": "NBA on ESPN - 2004",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt5161934",
+    "wikidata": "Q6952708"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2796,7 +3343,10 @@
    "slug": "NBA_on_ESPN_-_2008",
    "title": "NBA on ESPN - 2008",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt5161934",
+    "wikidata": "Q6952708"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2916,7 +3466,10 @@
    "slug": "NBA_on_TNT",
    "title": "NBA On TNT - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1044569",
+    "wikidata": "Q6952720"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2931,7 +3484,10 @@
    "slug": "NBA_on_TNT_-_1995-1998",
    "title": "NBA On TNT - 1995-1998",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1044569",
+    "wikidata": "Q6952720"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2946,7 +3502,10 @@
    "slug": "NBA_on_TNT_-_2000",
    "title": "NBA On TNT - 2000",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1044569",
+    "wikidata": "Q6952720"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2961,7 +3520,10 @@
    "slug": "NBA_on_TNT_-_2008",
    "title": "NBA On TNT - 2008",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1044569",
+    "wikidata": "Q6952720"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2976,7 +3538,10 @@
    "slug": "NBA_on_TNT_-_2010-2011",
    "title": "NBA On TNT - 2010-2011",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1044569",
+    "wikidata": "Q6952720"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2991,7 +3556,10 @@
    "slug": "NBA_on_TNT_-_Excellence",
    "title": "NBA On TNT - Excellence",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1044569",
+    "wikidata": "Q6952720"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3636,7 +4204,11 @@
    "slug": "NBC_Mystery_Movie",
    "title": "The NBC Mystery Movie - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0165051",
+    "tvdb": 360728,
+    "wikidata": "Q1145054"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3651,7 +4223,11 @@
    "slug": "NBC_Mystery_Movie_-_CD_Version",
    "title": "The NBC Mystery Movie - CD Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0165051",
+    "tvdb": 360728,
+    "wikidata": "Q1145054"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3801,7 +4377,10 @@
    "slug": "NBC_Nightly_News",
    "title": "NBC Nightly News with Lester Holt: Kids Edition - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tvdb": 139911,
+    "wikidata": "Q594503"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3816,7 +4395,10 @@
    "slug": "NBC_Nightly_News_-_1989_-_Ending",
    "title": "NBC Nightly News with Lester Holt: Kids Edition - 1989 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tvdb": 139911,
+    "wikidata": "Q594503"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3831,7 +4413,10 @@
    "slug": "NBC_Nightly_News_-_Tom_Brokaw_-_Long_Close",
    "title": "NBC Nightly News with Lester Holt: Kids Edition - Tom Brokaw - Long Close",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tvdb": 139911,
+    "wikidata": "Q594503"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3846,7 +4431,10 @@
    "slug": "NBC_Nightly_News___1972_1977___Ray_Ellis",
    "title": "NBC Nightly News with Lester Holt: Kids Edition - 1972-1977 - Ray Ellis",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tvdb": 139911,
+    "wikidata": "Q594503"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3861,7 +4449,10 @@
    "slug": "NBC_Nightly_News___1977_79___Henry_Mancini",
    "title": "NBC Nightly News with Lester Holt: Kids Edition - 1977-79 - Henry Mancini",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tvdb": 139911,
+    "wikidata": "Q594503"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4251,7 +4842,10 @@
    "slug": "NBC_Sunday_Night_Football",
    "title": "NBC Sunday Night Football - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0905590",
+    "wikidata": "Q6952794"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4266,7 +4860,10 @@
    "slug": "NBC_Sunday_Night_Football_-_2",
    "title": "NBC Sunday Night Football - 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0905590",
+    "wikidata": "Q6952794"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4281,7 +4878,10 @@
    "slug": "NBC_Sunday_Night_Football_-_Faith_Hill_-_Steelers-Browns",
    "title": "NBC Sunday Night Football - Faith Hill - Steelers-Browns",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0905590",
+    "wikidata": "Q6952794"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4296,7 +4896,10 @@
    "slug": "NBC_Sunday_Night_Football_-_Montage",
    "title": "NBC Sunday Night Football - Montage",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0905590",
+    "wikidata": "Q6952794"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4536,7 +5139,10 @@
    "slug": "NCAA_March_Madness_-_2011",
    "title": "NCAA March Madness 360 - 2011",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt8132056",
+    "wikidata": "Q6952970"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4551,7 +5157,10 @@
    "slug": "NCAA_March_Madness_-_2011_-_This_is_UCONNs_Year",
    "title": "NCAA March Madness 360 - 2011 - This is UCONNs Year",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt8132056",
+    "wikidata": "Q6952970"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4566,7 +5175,10 @@
    "slug": "NCAA_March_Madness_-_2011_-_UCONN_Huskies_-_This_Is_Our_Year",
    "title": "NCAA March Madness 360 - 2011 - UCONN Huskies - This Is Our Year",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt8132056",
+    "wikidata": "Q6952970"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4596,7 +5208,12 @@
    "slug": "NCIS",
    "title": "NCIS - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0364845",
+    "tmdb": 4614,
+    "tvdb": 72108,
+    "wikidata": "Q4525"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4611,7 +5228,12 @@
    "slug": "NCIS_-_Ending",
    "title": "NCIS - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0364845",
+    "tmdb": 4614,
+    "tvdb": 72108,
+    "wikidata": "Q4525"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4626,7 +5248,12 @@
    "slug": "NCIS_-_Full",
    "title": "NCIS - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0364845",
+    "tmdb": 4614,
+    "tvdb": 72108,
+    "wikidata": "Q4525"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4641,7 +5268,12 @@
    "slug": "NCIS_-_New_Orleans_-_Season_1",
    "title": "NCIS - New Orleans - Season 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3560084",
+    "tmdb": 61387,
+    "tvdb": 278125,
+    "wikidata": "Q16802335"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4656,7 +5288,12 @@
    "slug": "NCIS_-_Season_2_Opening",
    "title": "NCIS - Season 2 Opening",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0364845",
+    "tmdb": 4614,
+    "tvdb": 72108,
+    "wikidata": "Q4525"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4671,7 +5308,12 @@
    "slug": "NCIS_-_Season_4",
    "title": "NCIS - Season 4",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0364845",
+    "tmdb": 4614,
+    "tvdb": 72108,
+    "wikidata": "Q4525"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4686,7 +5328,12 @@
    "slug": "NCIS_-_Season_4_-_Ending",
    "title": "NCIS - Season 4 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0364845",
+    "tmdb": 4614,
+    "tvdb": 72108,
+    "wikidata": "Q4525"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4701,7 +5348,12 @@
    "slug": "NCIS_-_Season_6",
    "title": "NCIS - Season 6",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0364845",
+    "tmdb": 4614,
+    "tvdb": 72108,
+    "wikidata": "Q4525"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4716,7 +5368,12 @@
    "slug": "NCIS_-_Synthesia",
    "title": "NCIS - Synthesia",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0364845",
+    "tmdb": 4614,
+    "tvdb": 72108,
+    "wikidata": "Q4525"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4746,7 +5403,12 @@
    "slug": "NCIS_Los_Angeles",
    "title": "NCIS: Los Angeles - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1378167",
+    "tmdb": 17610,
+    "tvdb": 95441,
+    "wikidata": "Q6084"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4761,7 +5423,12 @@
    "slug": "NCIS_New_Orleans",
    "title": "NCIS: New Orleans - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3560084",
+    "tmdb": 61387,
+    "tvdb": 278125,
+    "wikidata": "Q16802335"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4776,7 +5443,12 @@
    "slug": "NCIS_New_Orleans_-_Ending",
    "title": "NCIS: New Orleans - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3560084",
+    "tmdb": 61387,
+    "tvdb": 278125,
+    "wikidata": "Q16802335"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4791,7 +5463,12 @@
    "slug": "Nearest_and_Dearest",
    "title": "Nearest and Dearest - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0062592",
+    "tmdb": 10844,
+    "tvdb": 78408,
+    "wikidata": "Q17091414"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4806,7 +5483,11 @@
    "slug": "Nearly_Departed",
    "title": "Nearly Departed - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0096659",
+    "tmdb": 23467,
+    "wikidata": "Q6984438"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4821,7 +5502,12 @@
    "slug": "Necessary_Roughness",
    "title": "Necessary Roughness - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1657505",
+    "tmdb": 35348,
+    "tvdb": 247809,
+    "wikidata": "Q276849"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4836,7 +5522,12 @@
    "slug": "Ned_and_Stacey",
    "title": "Ned and Stacey - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112093",
+    "tmdb": 2624,
+    "tvdb": 77161,
+    "wikidata": "Q652626"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4851,7 +5542,12 @@
    "slug": "Ned_and_Stacey_-_Ending",
    "title": "Ned and Stacey - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112093",
+    "tmdb": 2624,
+    "tvdb": 77161,
+    "wikidata": "Q652626"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4866,7 +5562,12 @@
    "slug": "Neds_Declassified_School_Survival_Guide",
    "title": "Ned's Declassified School Survival Guide - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0405576",
+    "tmdb": 1600,
+    "tvdb": 79821,
+    "wikidata": "Q1535338"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4881,7 +5582,12 @@
    "slug": "Neds_Declassified_School_Survival_Guide_-_Full",
    "title": "Ned's Declassified School Survival Guide - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0405576",
+    "tmdb": 1600,
+    "tvdb": 79821,
+    "wikidata": "Q1535338"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4896,7 +5602,12 @@
    "slug": "Neds_Newt",
    "title": "Ned's Newt - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0163952",
+    "tmdb": 6361,
+    "tvdb": 77024,
+    "wikidata": "Q1660026"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4926,7 +5637,12 @@
    "slug": "Negima_-_A-LY-YA_-_Ending",
    "title": "Mahou Sensei Negima! - A-LY-YA - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1187349",
+    "tmdb": 16950,
+    "tvdb": 305488,
+    "wikidata": "Q1317932"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4941,7 +5657,12 @@
    "slug": "Negima_-_Ending_-_English",
    "title": "Mahou Sensei Negima! - Ending - English",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1187349",
+    "tmdb": 16950,
+    "tvdb": 305488,
+    "wikidata": "Q1317932"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4956,7 +5677,12 @@
    "slug": "Negima_-_Ending_2",
    "title": "Mahou Sensei Negima! - Ending 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1187349",
+    "tmdb": 16950,
+    "tvdb": 305488,
+    "wikidata": "Q1317932"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4971,7 +5697,12 @@
    "slug": "Negima_-_Ending_3",
    "title": "Mahou Sensei Negima! - Ending 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1187349",
+    "tmdb": 16950,
+    "tvdb": 305488,
+    "wikidata": "Q1317932"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4986,7 +5717,12 @@
    "slug": "Negima_-_Happy_Material_1",
    "title": "Mahou Sensei Negima! - Happy Material 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1187349",
+    "tmdb": 16950,
+    "tvdb": 305488,
+    "wikidata": "Q1317932"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5001,7 +5737,12 @@
    "slug": "Negima_-_Happy_Material_2",
    "title": "Mahou Sensei Negima! - Happy Material 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1187349",
+    "tmdb": 16950,
+    "tvdb": 305488,
+    "wikidata": "Q1317932"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5016,7 +5757,12 @@
    "slug": "Negima_-_Happy_Material_3",
    "title": "Mahou Sensei Negima! - Happy Material 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1187349",
+    "tmdb": 16950,
+    "tvdb": 305488,
+    "wikidata": "Q1317932"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5031,7 +5777,12 @@
    "slug": "Negima_-_Happy_Material_4",
    "title": "Mahou Sensei Negima! - Happy Material 4",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1187349",
+    "tmdb": 16950,
+    "tvdb": 305488,
+    "wikidata": "Q1317932"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5046,7 +5797,12 @@
    "slug": "Negima_-_Happy_Material_5",
    "title": "Mahou Sensei Negima! - Happy Material 5",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1187349",
+    "tmdb": 16950,
+    "tvdb": 305488,
+    "wikidata": "Q1317932"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5061,7 +5817,12 @@
    "slug": "Negima_-_Happy_Material_6",
    "title": "Mahou Sensei Negima! - Happy Material 6",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1187349",
+    "tmdb": 16950,
+    "tvdb": 305488,
+    "wikidata": "Q1317932"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5076,7 +5837,12 @@
    "slug": "Negima_-_Happy_Material_7",
    "title": "Mahou Sensei Negima! - Happy Material 7",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1187349",
+    "tmdb": 16950,
+    "tvdb": 305488,
+    "wikidata": "Q1317932"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5091,7 +5857,12 @@
    "slug": "Negima_-_Happy_Material_8",
    "title": "Mahou Sensei Negima! - Happy Material 8",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1187349",
+    "tmdb": 16950,
+    "tvdb": 305488,
+    "wikidata": "Q1317932"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5106,7 +5877,12 @@
    "slug": "Negima_-_Happy_Material_Return",
    "title": "Mahou Sensei Negima! - Happy Material Return",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1187349",
+    "tmdb": 16950,
+    "tvdb": 305488,
+    "wikidata": "Q1317932"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5121,7 +5897,12 @@
    "slug": "Negima_-_Opening",
    "title": "Mahou Sensei Negima! - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1187349",
+    "tmdb": 16950,
+    "tvdb": 305488,
+    "wikidata": "Q1317932"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5136,7 +5917,12 @@
    "slug": "Negima_-_Opening_-_English",
    "title": "Mahou Sensei Negima! - Opening - English",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1187349",
+    "tmdb": 16950,
+    "tvdb": 305488,
+    "wikidata": "Q1317932"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5151,7 +5937,12 @@
    "slug": "Negima_-_Opening_2",
    "title": "Mahou Sensei Negima! - Opening 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1187349",
+    "tmdb": 16950,
+    "tvdb": 305488,
+    "wikidata": "Q1317932"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5211,7 +6002,12 @@
    "slug": "Neighbours_-_1986_-_Suddenly_-_Remastered",
    "title": "Neighbours - 1986 - Suddenly - Remastered",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088580",
+    "tmdb": 2674,
+    "tvdb": 76719,
+    "wikidata": "Q908708"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5226,7 +6022,12 @@
    "slug": "Neighbours_-_1992",
    "title": "Neighbours - 1992",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088580",
+    "tmdb": 2674,
+    "tvdb": 76719,
+    "wikidata": "Q908708"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5241,7 +6042,12 @@
    "slug": "Neighbours_-_1993_-_Ending",
    "title": "Neighbours - 1993 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088580",
+    "tmdb": 2674,
+    "tvdb": 76719,
+    "wikidata": "Q908708"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5256,7 +6062,12 @@
    "slug": "Neighbours_-_1997",
    "title": "Jeremy Clarkson Meets the Neighbours - 1997",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088580",
+    "tmdb": 2674,
+    "tvdb": 76719,
+    "wikidata": "Q908708"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5271,7 +6082,12 @@
    "slug": "Neighbours_-_1997_-_Ending",
    "title": "Jeremy Clarkson Meets the Neighbours - 1997 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088580",
+    "tmdb": 2674,
+    "tvdb": 76719,
+    "wikidata": "Q908708"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5286,7 +6102,12 @@
    "slug": "Neighbours_-_1999",
    "title": "Don't Eat the Neighbours - 1999",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088580",
+    "tmdb": 2674,
+    "tvdb": 76719,
+    "wikidata": "Q908708"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5301,7 +6122,12 @@
    "slug": "Neighbours_-_1999_-_Ending",
    "title": "Don't Eat the Neighbours - 1999 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088580",
+    "tmdb": 2674,
+    "tvdb": 76719,
+    "wikidata": "Q908708"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5316,7 +6142,12 @@
    "slug": "Neighbours_-_2002",
    "title": "Jeremy Clarkson Meets the Neighbours - 2002",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088580",
+    "tmdb": 2674,
+    "tvdb": 76719,
+    "wikidata": "Q908708"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5331,7 +6162,12 @@
    "slug": "Neighbours_-_2002_-_Ending",
    "title": "Jeremy Clarkson Meets the Neighbours - 2002 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088580",
+    "tmdb": 2674,
+    "tvdb": 76719,
+    "wikidata": "Q908708"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5346,7 +6182,12 @@
    "slug": "Neighbours_-_2015",
    "title": "Neighbours VS Time Travel - 2015",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088580",
+    "tmdb": 2674,
+    "tvdb": 76719,
+    "wikidata": "Q908708"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5361,7 +6202,12 @@
    "slug": "Neighbours_-_2015_-_Ending",
    "title": "Neighbours VS Time Travel - 2015 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088580",
+    "tmdb": 2674,
+    "tvdb": 76719,
+    "wikidata": "Q908708"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5376,7 +6222,12 @@
    "slug": "Neighbours_-_Original_-_Full",
    "title": "Neighbours - Original - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088580",
+    "tmdb": 2674,
+    "tvdb": 76719,
+    "wikidata": "Q908708"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5421,7 +6272,12 @@
    "slug": "Nella_the_Princess_Knight",
    "title": "Nella the Princess Knight - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt6415656",
+    "tmdb": 70104,
+    "tvdb": 322934,
+    "wikidata": "Q28312035"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5466,7 +6322,12 @@
    "slug": "Neon_Genesis_Evangelion",
    "title": "Neon Genesis Evangelion - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112159",
+    "tmdb": 890,
+    "tvdb": 70350,
+    "wikidata": "Q662"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5481,7 +6342,12 @@
    "slug": "Neon_Genesis_Evangelion_-_Ending",
    "title": "Neon Genesis Evangelion - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112159",
+    "tmdb": 890,
+    "tvdb": 70350,
+    "wikidata": "Q662"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5496,7 +6362,12 @@
    "slug": "Neon_Genesis_Evangelion_-_Full",
    "title": "Neon Genesis Evangelion - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112159",
+    "tmdb": 890,
+    "tvdb": 70350,
+    "wikidata": "Q662"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5511,7 +6382,12 @@
    "slug": "Neon_Rider",
    "title": "Neon Rider - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098869",
+    "tmdb": 2984,
+    "tvdb": 76242,
+    "wikidata": "Q3379649"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5526,7 +6402,12 @@
    "slug": "Nerima_Daikon_Brothers_-_Alternate_Opening",
    "title": "Nerima Daikon Brothers - Alternate Opening",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0981247",
+    "tmdb": 26868,
+    "tvdb": 122291,
+    "wikidata": "Q636704"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5541,7 +6422,12 @@
    "slug": "Nerima_Daikon_Brothers_-_Berima_-_Full",
    "title": "Nerima Daikon Brothers - Berima - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0981247",
+    "tmdb": 26868,
+    "tvdb": 122291,
+    "wikidata": "Q636704"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5556,7 +6442,12 @@
    "slug": "Nerima_Daikon_Brothers_-_Blood_Song",
    "title": "Nerima Daikon Brothers - Blood Song",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0981247",
+    "tmdb": 26868,
+    "tvdb": 122291,
+    "wikidata": "Q636704"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5571,7 +6462,12 @@
    "slug": "Nerima_Daikon_Brothers_-_Brothers_Blood_Song",
    "title": "Nerima Daikon Brothers - Brothers Blood Song",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0981247",
+    "tmdb": 26868,
+    "tvdb": 122291,
+    "wikidata": "Q636704"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5586,7 +6482,12 @@
    "slug": "Nerima_Daikon_Brothers_-_Changing_the_Law",
    "title": "Nerima Daikon Brothers - Changing the Law",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0981247",
+    "tmdb": 26868,
+    "tvdb": 122291,
+    "wikidata": "Q636704"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5601,7 +6502,12 @@
    "slug": "Nerima_Daikon_Brothers_-_Creepy_Pachinko_Owner",
    "title": "Nerima Daikon Brothers - Creepy Pachinko Owner",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0981247",
+    "tmdb": 26868,
+    "tvdb": 122291,
+    "wikidata": "Q636704"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5616,7 +6522,12 @@
    "slug": "Nerima_Daikon_Brothers_-_Ending_-_English",
    "title": "Nerima Daikon Brothers - Ending - English",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0981247",
+    "tmdb": 26868,
+    "tvdb": 122291,
+    "wikidata": "Q636704"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5631,7 +6542,12 @@
    "slug": "Nerima_Daikon_Brothers_-_English_Ending",
    "title": "Nerima Daikon Brothers - English Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0981247",
+    "tmdb": 26868,
+    "tvdb": 122291,
+    "wikidata": "Q636704"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5646,7 +6562,12 @@
    "slug": "Nerima_Daikon_Brothers_-_English_Opening",
    "title": "Nerima Daikon Brothers - English Opening",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0981247",
+    "tmdb": 26868,
+    "tvdb": 122291,
+    "wikidata": "Q636704"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5661,7 +6582,12 @@
    "slug": "Nerima_Daikon_Brothers_-_English_Opening_-_Full",
    "title": "Nerima Daikon Brothers - English Opening - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0981247",
+    "tmdb": 26868,
+    "tvdb": 122291,
+    "wikidata": "Q636704"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5676,7 +6602,12 @@
    "slug": "Nerima_Daikon_Brothers_-_Expensive_Money",
    "title": "Nerima Daikon Brothers - Expensive Money",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0981247",
+    "tmdb": 26868,
+    "tvdb": 122291,
+    "wikidata": "Q636704"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5691,7 +6622,12 @@
    "slug": "Nerima_Daikon_Brothers_-_Hidekis_Mako_Song",
    "title": "Nerima Daikon Brothers - Hidekis Mako Song",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0981247",
+    "tmdb": 26868,
+    "tvdb": 122291,
+    "wikidata": "Q636704"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5706,7 +6642,12 @@
    "slug": "Nerima_Daikon_Brothers_-_Hidekis_Photoshoot",
    "title": "Nerima Daikon Brothers - Hidekis Photoshoot",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0981247",
+    "tmdb": 26868,
+    "tvdb": 122291,
+    "wikidata": "Q636704"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5721,7 +6662,12 @@
    "slug": "Nerima_Daikon_Brothers_-_Madame_Kasukabushi",
    "title": "Nerima Daikon Brothers - Madame Kasukabushi",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0981247",
+    "tmdb": 26868,
+    "tvdb": 122291,
+    "wikidata": "Q636704"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5736,7 +6682,12 @@
    "slug": "Nerima_Daikon_Brothers_-_Makos_Champagne_Song",
    "title": "Nerima Daikon Brothers - Makos Champagne Song",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0981247",
+    "tmdb": 26868,
+    "tvdb": 122291,
+    "wikidata": "Q636704"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5751,7 +6702,12 @@
    "slug": "Nerima_Daikon_Brothers_-_Makos_Ichiro",
    "title": "Nerima Daikon Brothers - Makos Ichiro",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0981247",
+    "tmdb": 26868,
+    "tvdb": 122291,
+    "wikidata": "Q636704"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5766,7 +6722,12 @@
    "slug": "Nerima_Daikon_Brothers_-_Money_Song",
    "title": "Nerima Daikon Brothers - Money Song",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0981247",
+    "tmdb": 26868,
+    "tvdb": 122291,
+    "wikidata": "Q636704"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5781,7 +6742,12 @@
    "slug": "Nerima_Daikon_Brothers_-_Pachinko_Ballad",
    "title": "Nerima Daikon Brothers - Pachinko Ballad",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0981247",
+    "tmdb": 26868,
+    "tvdb": 122291,
+    "wikidata": "Q636704"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5796,7 +6762,12 @@
    "slug": "Nerima_Daikon_Brothers_-_Panda_Song",
    "title": "Nerima Daikon Brothers - Panda Song",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0981247",
+    "tmdb": 26868,
+    "tvdb": 122291,
+    "wikidata": "Q636704"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5886,7 +6857,11 @@
    "slug": "Network_7",
    "title": "Seven on 7 with Cameron Coleman - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1223180",
+    "tmdb": 9587,
+    "wikidata": "Q7000725"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5901,7 +6876,12 @@
    "slug": "Never_Ever_Do_This_at_Home",
    "title": "Never Ever Do This at Home - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2901828",
+    "tmdb": 59685,
+    "tvdb": 269059,
+    "wikidata": "Q16238075"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5946,7 +6926,12 @@
    "slug": "Never_The_Twain",
    "title": "Never the Twain - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0081907",
+    "tmdb": 4563,
+    "tvdb": 73173,
+    "wikidata": "Q3874586"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5961,7 +6946,12 @@
    "slug": "Neverending_Story_-_Atreju_Meets_Falkor",
    "title": "The NeverEnding Story - Atreju Meets Falkor",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115406",
+    "tmdb": 10986,
+    "tvdb": 77007,
+    "wikidata": "Q1763378"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5976,7 +6966,12 @@
    "slug": "Neverending_Story_-_Atrejus_Quest",
    "title": "The NeverEnding Story - Atrejus Quest",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115406",
+    "tmdb": 10986,
+    "tvdb": 77007,
+    "wikidata": "Q1763378"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5991,7 +6986,12 @@
    "slug": "Neverending_Story_-_Gmork",
    "title": "The NeverEnding Story - Gmork",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115406",
+    "tmdb": 10986,
+    "tvdb": 77007,
+    "wikidata": "Q1763378"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6006,7 +7006,12 @@
    "slug": "Neverending_Story_-_Ivory_Tower_(The)",
    "title": "The NeverEnding Story - Ivory Tower",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115406",
+    "tmdb": 10986,
+    "tvdb": 77007,
+    "wikidata": "Q1763378"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6021,7 +7026,12 @@
    "slug": "Neverending_Story_-_Ivory_Tower_Theme",
    "title": "The NeverEnding Story - Ivory Tower Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115406",
+    "tmdb": 10986,
+    "tvdb": 77007,
+    "wikidata": "Q1763378"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6036,7 +7046,12 @@
    "slug": "Neverending_Story_-_Limahl_-_Extended",
    "title": "The NeverEnding Story - Limahl - Extended",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115406",
+    "tmdb": 10986,
+    "tvdb": 77007,
+    "wikidata": "Q1763378"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6051,7 +7066,12 @@
    "slug": "Neverending_Story_-_Main_Theme_-_German_Version",
    "title": "The NeverEnding Story - Main Theme - German Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115406",
+    "tmdb": 10986,
+    "tvdb": 77007,
+    "wikidata": "Q1763378"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6066,7 +7086,12 @@
    "slug": "Neverending_Story_-_Mirrorgate_-_Southern_Oracle",
    "title": "The NeverEnding Story - Mirrorgate - Southern Oracle",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115406",
+    "tmdb": 10986,
+    "tvdb": 77007,
+    "wikidata": "Q1763378"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6081,7 +7106,12 @@
    "slug": "Neverending_Story_-_Moonchild",
    "title": "The NeverEnding Story - Moonchild",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115406",
+    "tmdb": 10986,
+    "tvdb": 77007,
+    "wikidata": "Q1763378"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6096,7 +7126,12 @@
    "slug": "Neverending_Story_-_Ruined_Landscape",
    "title": "The NeverEnding Story - Ruined Landscape",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115406",
+    "tmdb": 10986,
+    "tvdb": 77007,
+    "wikidata": "Q1763378"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6111,7 +7146,12 @@
    "slug": "Neverending_Story_-_Swamps_Of_Sadness",
    "title": "The NeverEnding Story - Swamps Of Sadness",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115406",
+    "tmdb": 10986,
+    "tvdb": 77007,
+    "wikidata": "Q1763378"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6126,7 +7166,12 @@
    "slug": "Neverending_Story_-_Theme_Of_Sadness",
    "title": "The NeverEnding Story - Theme Of Sadness",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115406",
+    "tmdb": 10986,
+    "tvdb": 77007,
+    "wikidata": "Q1763378"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6186,7 +7231,12 @@
    "slug": "New_Adventures_of_Batman_-_1977_(The)",
    "title": "The New Adventures of Batman - 1977",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0075543",
+    "tmdb": 10502,
+    "tvdb": 70909,
+    "wikidata": "Q1304456"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6201,7 +7251,12 @@
    "slug": "New_Adventures_of_Batman_-_1977_-_Closing_(The)",
    "title": "The New Adventures of Batman - 1977 - Closing",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0075543",
+    "tmdb": 10502,
+    "tvdb": 70909,
+    "wikidata": "Q1304456"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6216,7 +7271,12 @@
    "slug": "New_Adventures_of_Beans_Baxter_(The)",
    "title": "The New Adventures of Beans Baxter - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0092412",
+    "tmdb": 11007,
+    "tvdb": 77127,
+    "wikidata": "Q3230775"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6231,7 +7291,12 @@
    "slug": "New_Adventures_of_Gilligan_(The)",
    "title": "The New Adventures of Gilligan - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0071022",
+    "tmdb": 2982,
+    "tvdb": 73523,
+    "wikidata": "Q1973691"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6246,7 +7311,12 @@
    "slug": "New_Adventures_of_Gilligan_-_Ending_(The)",
    "title": "The New Adventures of Gilligan - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0071022",
+    "tmdb": 2982,
+    "tvdb": 73523,
+    "wikidata": "Q1973691"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6291,7 +7361,12 @@
    "slug": "New_Adventures_of_Old_Christine_(The)",
    "title": "The New Adventures of Old Christine - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0462128",
+    "tmdb": 4402,
+    "tvdb": 75756,
+    "wikidata": "Q1247170"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6321,7 +7396,12 @@
    "slug": "New_Adventures_of_Robin_Hood_-_1997_(The)",
    "title": "The New Adventures of Robin Hood - 1997",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115289",
+    "tmdb": 5315,
+    "tvdb": 73680,
+    "wikidata": "Q2722244"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6336,7 +7416,12 @@
    "slug": "New_Adventures_Of_Superman_-_Cartoon_(The)",
    "title": "The New Adventures of Superman - Cartoon",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0060012",
+    "tmdb": 10786,
+    "tvdb": 71451,
+    "wikidata": "Q1304696"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6351,7 +7436,12 @@
    "slug": "New_Adventures_of_Superman___1966",
    "title": "The New Adventures of Superman - 1966",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0060012",
+    "tmdb": 10786,
+    "tvdb": 71451,
+    "wikidata": "Q1304696"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6366,7 +7456,12 @@
    "slug": "New_Adventures_of_Winnie_the_Pooh",
    "title": "The New Adventures of Winnie the Pooh - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0165052",
+    "tmdb": 2005,
+    "tvdb": 78442,
+    "wikidata": "Q1470724"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6381,7 +7476,12 @@
    "slug": "New_Adventures_of_Winnie_the_Pooh_-_Bulgarian_(The)",
    "title": "The New Adventures of Winnie the Pooh - Bulgarian",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0165052",
+    "tmdb": 2005,
+    "tvdb": 78442,
+    "wikidata": "Q1470724"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6396,7 +7496,12 @@
    "slug": "New_Adventures_of_Winnie_the_Pooh_-_Dutch_(The)",
    "title": "The New Adventures of Winnie the Pooh - Dutch",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0165052",
+    "tmdb": 2005,
+    "tvdb": 78442,
+    "wikidata": "Q1470724"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6411,7 +7516,12 @@
    "slug": "New_Adventures_of_Winnie_the_Pooh_-_Ending_(The)",
    "title": "The New Adventures of Winnie the Pooh - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0165052",
+    "tmdb": 2005,
+    "tvdb": 78442,
+    "wikidata": "Q1470724"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6426,7 +7536,12 @@
    "slug": "New_Adventures_of_Winnie_the_Pooh_-_Polish_(The)",
    "title": "The New Adventures of Winnie the Pooh - Polish",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0165052",
+    "tmdb": 2005,
+    "tvdb": 78442,
+    "wikidata": "Q1470724"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6441,7 +7556,12 @@
    "slug": "New_Adventures_of_Winnie_the_Pooh_-_Spanish_(The)",
    "title": "The New Adventures of Winnie the Pooh - Spanish",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0165052",
+    "tmdb": 2005,
+    "tvdb": 78442,
+    "wikidata": "Q1470724"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6456,7 +7576,12 @@
    "slug": "New_Adventures_of_Winnie_the_Pooh_-_Swedish_(The)",
    "title": "The New Adventures of Winnie the Pooh - Swedish",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0165052",
+    "tmdb": 2005,
+    "tvdb": 78442,
+    "wikidata": "Q1470724"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6471,7 +7596,12 @@
    "slug": "New_Adventures_of_Zorro_-_1981_-_Filmation_(The)",
    "title": "The New Adventures of Zorro - 1981 - Filmation",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0149547",
+    "tmdb": 14677,
+    "tvdb": 78737,
+    "wikidata": "Q2530652"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6486,7 +7616,12 @@
    "slug": "New_Adventures_of_Zorro___1997",
    "title": "Zorro - 1997",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0149548",
+    "tmdb": 15841,
+    "tvdb": 78738,
+    "wikidata": "Q2204568"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6501,7 +7636,12 @@
    "slug": "New_Adventures_of_Zorro___1997___Ending",
    "title": "Zorro - 1997 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0149548",
+    "tmdb": 15841,
+    "tvdb": 78738,
+    "wikidata": "Q2204568"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6546,7 +7686,12 @@
    "slug": "New_Andy_Griffith_Show_(The)",
    "title": "The New Andy Griffith Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0066688",
+    "tmdb": 2086,
+    "tvdb": 72308,
+    "wikidata": "Q7753505"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6561,7 +7706,12 @@
    "slug": "New_Andy_Griffith_Show_-_Ending_(The)",
    "title": "The New Andy Griffith Show - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0066688",
+    "tmdb": 2086,
+    "tvdb": 72308,
+    "wikidata": "Q7753505"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6576,7 +7726,12 @@
    "slug": "New_Andy_Griffith_Show_-_Ending_Transition_(The)",
    "title": "The New Andy Griffith Show - Ending Transition",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0066688",
+    "tmdb": 2086,
+    "tvdb": 72308,
+    "wikidata": "Q7753505"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6591,7 +7746,12 @@
    "slug": "New_Avengers",
    "title": "The New Avengers - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074031",
+    "tmdb": 10360,
+    "tvdb": 76360,
+    "wikidata": "Q11722688"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6606,7 +7766,12 @@
    "slug": "New_Avengers_(alternate_long_version)_(The)",
    "title": "The New Avengers - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074031",
+    "tmdb": 10360,
+    "tvdb": 76360,
+    "wikidata": "Q11722688"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6621,7 +7786,12 @@
    "slug": "New_Breed_(The)",
    "title": "The New Breed - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0054558",
+    "tmdb": 14167,
+    "tvdb": 76525,
+    "wikidata": "Q3223044"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6651,7 +7821,12 @@
    "slug": "New_Detectives_(The)",
    "title": "The New Detectives: Case Studies in Forensic Science - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0279573",
+    "tmdb": 14132,
+    "tvdb": 83283,
+    "wikidata": "Q7753574"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6726,7 +7901,12 @@
    "slug": "New_Gidget_-_Season_1_(The)",
    "title": "The New Gidget - Season 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090488",
+    "tmdb": 10028,
+    "tvdb": 78724,
+    "wikidata": "Q7753610"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6741,7 +7921,12 @@
    "slug": "New_Girl",
    "title": "New Girl - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1826940",
+    "tmdb": 1420,
+    "tvdb": 248682,
+    "wikidata": "Q844059"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6756,7 +7941,12 @@
    "slug": "New_Girl_-_Full",
    "title": "New Girl - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1826940",
+    "tmdb": 1420,
+    "tvdb": 248682,
+    "wikidata": "Q844059"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6801,7 +7991,12 @@
    "slug": "New_Kids_On_The_Block",
    "title": "New Kids on the Block - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0124956",
+    "tmdb": 21019,
+    "tvdb": 77071,
+    "wikidata": "Q507923"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6816,7 +8011,12 @@
    "slug": "New_Kids_on_the_Block_-_Cartoon",
    "title": "New Kids on the Block - Cartoon",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0124956",
+    "tmdb": 21019,
+    "tvdb": 77071,
+    "wikidata": "Q507923"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6846,7 +8046,12 @@
    "slug": "New_Monkees_(The)",
    "title": "The New Legends of Monkey - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0092413",
+    "tmdb": 12852,
+    "tvdb": 71636,
+    "wikidata": "Q7010453"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6906,7 +8111,12 @@
    "slug": "New_People_-_Promo_(The)",
    "title": "The New People - Promo",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0063935",
+    "tmdb": 10652,
+    "tvdb": 77947,
+    "wikidata": "Q7753709"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6921,7 +8131,12 @@
    "slug": "New_Perry_Mason_(The)",
    "title": "The New Perry Mason - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0069615",
+    "tmdb": 13642,
+    "tvdb": 78474,
+    "wikidata": "Q3988461"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6936,7 +8151,11 @@
    "slug": "New_Scooby_Doo_Mysteries_-_Ending",
    "title": "The New Scooby-Doo Mysteries - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0086767",
+    "tmdb": 64016,
+    "wikidata": "Q137439569"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6951,7 +8170,12 @@
    "slug": "New_Scotland_Yard",
    "title": "New Scotland Yard - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0161175",
+    "tmdb": 32160,
+    "tvdb": 77837,
+    "wikidata": "Q128265"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6966,7 +8190,12 @@
    "slug": "New_Shmoo_(The)",
    "title": "The New Shmoo - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0292415",
+    "tmdb": 19766,
+    "tvdb": 256392,
+    "wikidata": "Q15055110"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7011,7 +8240,12 @@
    "slug": "New_Three_Stooges_-_1965_(The)",
    "title": "The New 3 Stooges - 1965",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0058832",
+    "tmdb": 13592,
+    "tvdb": 72314,
+    "wikidata": "Q7753766"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7026,7 +8260,12 @@
    "slug": "New_Tricks",
    "title": "New Tricks - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0362357",
+    "tmdb": 13335,
+    "tvdb": 78823,
+    "wikidata": "Q1748791"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7041,7 +8280,12 @@
    "slug": "New_Tricks_-_Dennis_Waterman",
    "title": "New Tricks - Dennis Waterman",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0362357",
+    "tmdb": 13335,
+    "tvdb": 78823,
+    "wikidata": "Q1748791"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7056,7 +8300,12 @@
    "slug": "New_Tricks_-_Full",
    "title": "New Tricks - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0362357",
+    "tmdb": 13335,
+    "tvdb": 78823,
+    "wikidata": "Q1748791"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7131,7 +8380,12 @@
    "slug": "New_Yankee_Workshop",
    "title": "The New Yankee Workshop - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0184144",
+    "tmdb": 10086,
+    "tvdb": 72938,
+    "wikidata": "Q7753794"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7146,7 +8400,12 @@
    "slug": "New_Yogi_Bear_Show_(The)",
    "title": "The New Yogi Bear Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0450931",
+    "tmdb": 12454,
+    "tvdb": 90151,
+    "wikidata": "Q1612838"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7176,7 +8435,12 @@
    "slug": "New_York_Undercover",
    "title": "New York Undercover - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0108876",
+    "tmdb": 4040,
+    "tvdb": 76233,
+    "wikidata": "Q39719"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7206,7 +8470,12 @@
    "slug": "New_Zoo_Revue",
    "title": "New Zoo Revue - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0296385",
+    "tmdb": 5476,
+    "tvdb": 72540,
+    "wikidata": "Q17104782"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7236,7 +8505,12 @@
    "slug": "Newhart",
    "title": "Newhart - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083455",
+    "tmdb": 3004,
+    "tvdb": 76896,
+    "wikidata": "Q3643961"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7251,7 +8525,12 @@
    "slug": "Newhart_-_1985_-_Short",
    "title": "Newhart - 1985 - Short",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083455",
+    "tmdb": 3004,
+    "tvdb": 76896,
+    "wikidata": "Q3643961"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7266,7 +8545,12 @@
    "slug": "Newhart_-_CD_Version",
    "title": "Newhart - CD Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083455",
+    "tmdb": 3004,
+    "tvdb": 76896,
+    "wikidata": "Q3643961"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7281,7 +8565,12 @@
    "slug": "Newhart_-_Closing",
    "title": "Newhart - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083455",
+    "tmdb": 3004,
+    "tvdb": 76896,
+    "wikidata": "Q3643961"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7296,7 +8585,12 @@
    "slug": "Newhart_-_Ending",
    "title": "Newhart - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083455",
+    "tmdb": 3004,
+    "tvdb": 76896,
+    "wikidata": "Q3643961"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7311,7 +8605,12 @@
    "slug": "Newhart_-_TV_version",
    "title": "Newhart - TV version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083455",
+    "tmdb": 3004,
+    "tvdb": 76896,
+    "wikidata": "Q3643961"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7326,7 +8625,12 @@
    "slug": "Newlywed_Game_(The)",
    "title": "The Newlywed Game - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0129702",
+    "tmdb": 5662,
+    "tvdb": 77078,
+    "wikidata": "Q1248618"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7341,7 +8645,12 @@
    "slug": "Newlywed_Game_-_1966",
    "title": "The Newlywed Game - 1966",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0129702",
+    "tmdb": 5662,
+    "tvdb": 77078,
+    "wikidata": "Q1248618"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7356,7 +8665,12 @@
    "slug": "Newlywed_Game_-_1966_-_Commercial",
    "title": "The Newlywed Game - 1966 - Commercial",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0129702",
+    "tmdb": 5662,
+    "tvdb": 77078,
+    "wikidata": "Q1248618"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7371,7 +8685,12 @@
    "slug": "Newlywed_Game_-_1966_-_Prize_Cue_1",
    "title": "The Newlywed Game - 1966 - Prize Cue 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0129702",
+    "tmdb": 5662,
+    "tvdb": 77078,
+    "wikidata": "Q1248618"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7386,7 +8705,12 @@
    "slug": "Newlywed_Game_-_1966_-_Prize_Cue_2",
    "title": "The Newlywed Game - 1966 - Prize Cue 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0129702",
+    "tmdb": 5662,
+    "tvdb": 77078,
+    "wikidata": "Q1248618"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7401,7 +8725,12 @@
    "slug": "Newlywed_Game_-_1966_-_Prize_Cue_3",
    "title": "The Newlywed Game - 1966 - Prize Cue 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0129702",
+    "tmdb": 5662,
+    "tvdb": 77078,
+    "wikidata": "Q1248618"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7416,7 +8745,12 @@
    "slug": "Newlywed_Game_-_1966_-_Win_Cue",
    "title": "The Newlywed Game - 1966 - Win Cue",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0129702",
+    "tmdb": 5662,
+    "tvdb": 77078,
+    "wikidata": "Q1248618"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7431,7 +8765,12 @@
    "slug": "Newlywed_Game_-_1988_(The)",
    "title": "The Newlywed Game - 1988",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0129702",
+    "tmdb": 5662,
+    "tvdb": 77078,
+    "wikidata": "Q1248618"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7446,7 +8785,12 @@
    "slug": "Newlywed_Game_-_1990s",
    "title": "The Newlywed Game - 1990s",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0129702",
+    "tmdb": 5662,
+    "tvdb": 77078,
+    "wikidata": "Q1248618"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7461,7 +8805,12 @@
    "slug": "Newlywed_Game_-_1997_(The)",
    "title": "The Newlywed Game - 1997",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0129702",
+    "tmdb": 5662,
+    "tvdb": 77078,
+    "wikidata": "Q1248618"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7476,7 +8825,12 @@
    "slug": "Newlywed_Game_-_Full_(The_New)",
    "title": "The Newlywed Game - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0129702",
+    "tmdb": 5662,
+    "tvdb": 77078,
+    "wikidata": "Q1248618"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7506,7 +8860,12 @@
    "slug": "Newlywed_Game_-_Remastered_(The)",
    "title": "The Newlywed Game - Remastered",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0129702",
+    "tmdb": 5662,
+    "tvdb": 77078,
+    "wikidata": "Q1248618"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7521,7 +8880,12 @@
    "slug": "Newlyweds-_Nick_and_Jessica",
    "title": "Newlyweds: Nick and Jessica - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0380934",
+    "tmdb": 56,
+    "tvdb": 78059,
+    "wikidata": "Q2520237"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7611,7 +8975,12 @@
    "slug": "Newsroom_(The)",
    "title": "The Newsroom - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1870479",
+    "tmdb": 15621,
+    "tvdb": 256227,
+    "wikidata": "Q276180"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7626,7 +8995,12 @@
    "slug": "Newsroom_-_Season_2_(The)",
    "title": "The Newsroom - Season 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1870479",
+    "tmdb": 15621,
+    "tvdb": 256227,
+    "wikidata": "Q276180"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7641,7 +9015,12 @@
    "slug": "Newsround",
    "title": "Newsround - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0229153",
+    "tmdb": 839,
+    "tvdb": 355413,
+    "wikidata": "Q3234400"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7656,7 +9035,12 @@
    "slug": "Newsround_-_Closing",
    "title": "Newsround - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0229153",
+    "tmdb": 839,
+    "tvdb": 355413,
+    "wikidata": "Q3234400"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7671,7 +9055,12 @@
    "slug": "Newsround_-_Full_Length",
    "title": "Newsround - Full Length",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0229153",
+    "tmdb": 839,
+    "tvdb": 355413,
+    "wikidata": "Q3234400"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7686,7 +9075,12 @@
    "slug": "Newsround_-_Recent",
    "title": "Newsround - Recent",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0229153",
+    "tmdb": 839,
+    "tvdb": 355413,
+    "wikidata": "Q3234400"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7716,7 +9110,12 @@
    "slug": "Newtons_Apple",
    "title": "Newton's Apple - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0131678",
+    "tmdb": 4528,
+    "tvdb": 71848,
+    "wikidata": "Q7020003"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7731,7 +9130,12 @@
    "slug": "Newtons_Apple_-_2",
    "title": "Newton's Apple - 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0131678",
+    "tmdb": 4528,
+    "tvdb": 71848,
+    "wikidata": "Q7020003"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7746,7 +9150,12 @@
    "slug": "Next_Step_-_CBBC_(The)",
    "title": "The Next Step - CBBC",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2374744",
+    "tmdb": 62404,
+    "tvdb": 269537,
+    "wikidata": "Q7754006"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7881,7 +9290,11 @@
    "slug": "NFL_on_CBS_-_1970",
    "title": "NFL on CBS - 1970",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0407423",
+    "tmdb": 280518,
+    "wikidata": "Q6953770"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7896,7 +9309,11 @@
    "slug": "NFL_on_CBS_-_1976",
    "title": "NFL on CBS - 1976",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0407423",
+    "tmdb": 280518,
+    "wikidata": "Q6953770"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7911,7 +9328,11 @@
    "slug": "NFL_on_CBS_-_1986-1988",
    "title": "NFL on CBS - 1986-1988",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0407423",
+    "tmdb": 280518,
+    "wikidata": "Q6953770"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7926,7 +9347,11 @@
    "slug": "NFL_on_CBS_-_1990-1991",
    "title": "NFL on CBS - 1990-1991",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0407423",
+    "tmdb": 280518,
+    "wikidata": "Q6953770"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7941,7 +9366,11 @@
    "slug": "NFL_on_CBS_-_1992_-_1993",
    "title": "NFL on CBS - 1992 - 1993",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0407423",
+    "tmdb": 280518,
+    "wikidata": "Q6953770"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7956,7 +9385,11 @@
    "slug": "NFL_on_CBS_-_1992_-_1993_-_Long",
    "title": "NFL on CBS - 1992 - 1993 - Long",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0407423",
+    "tmdb": 280518,
+    "wikidata": "Q6953770"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7971,7 +9404,11 @@
    "slug": "NFL_on_CBS_-_1992_-_Short",
    "title": "NFL on CBS - 1992 - Short",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0407423",
+    "tmdb": 280518,
+    "wikidata": "Q6953770"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7986,7 +9423,11 @@
    "slug": "NFL_on_CBS_-_1998",
    "title": "NFL on CBS - 1998",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0407423",
+    "tmdb": 280518,
+    "wikidata": "Q6953770"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8001,7 +9442,11 @@
    "slug": "NFL_on_CBS_-_1998-2002_-_Full",
    "title": "NFL on CBS - 1998-2002 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0407423",
+    "tmdb": 280518,
+    "wikidata": "Q6953770"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8016,7 +9461,11 @@
    "slug": "NFL_on_CBS_-_1998-2002_-_Short",
    "title": "NFL on CBS - 1998-2002 - Short",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0407423",
+    "tmdb": 280518,
+    "wikidata": "Q6953770"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8031,7 +9480,11 @@
    "slug": "NFL_on_CBS_-_2010",
    "title": "NFL Thursday Night Football on CBS - 2010",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0407423",
+    "tmdb": 280518,
+    "wikidata": "Q6953770"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8046,7 +9499,11 @@
    "slug": "NFL_on_CBS_-_First_on_Field",
    "title": "NFL on CBS - First on Field",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0407423",
+    "tmdb": 280518,
+    "wikidata": "Q6953770"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8076,7 +9533,11 @@
    "slug": "NFL_on_FOX_-_Replay_Track_1",
    "title": "NFL on Fox - Replay Track 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0896893",
+    "tvdb": 464448,
+    "wikidata": "Q6953774"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8091,7 +9552,11 @@
    "slug": "NFL_on_FOX_-_Version_2",
    "title": "NFL on Fox - Version 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0896893",
+    "tvdb": 464448,
+    "wikidata": "Q6953774"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8106,7 +9571,11 @@
    "slug": "NFL_on_NBC_-_1973",
    "title": "NFL on NBC - 1973",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0407424",
+    "tmdb": 280473,
+    "wikidata": "Q6953776"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8121,7 +9590,11 @@
    "slug": "NFL_on_NBC_-_1980_-_Intro",
    "title": "NFL on NBC - 1980 - Opening",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0407424",
+    "tmdb": 280473,
+    "wikidata": "Q6953776"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8136,7 +9609,11 @@
    "slug": "NFL_on_NBC_-_1994",
    "title": "NFL on NBC - 1994",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0407424",
+    "tmdb": 280473,
+    "wikidata": "Q6953776"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8151,7 +9628,11 @@
    "slug": "NFL_on_NBC_-_1995-1997",
    "title": "NFL on NBC - 1995-1997",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0407424",
+    "tmdb": 280473,
+    "wikidata": "Q6953776"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8166,7 +9647,11 @@
    "slug": "NFL_on_NBC_-_1995_-_1997_-_Long",
    "title": "NFL on NBC - 1995 - 1997 - Long",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0407424",
+    "tmdb": 280473,
+    "wikidata": "Q6953776"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8436,7 +9921,12 @@
    "slug": "NFL_Rush_Zone___Series_2___Season_of_the_Guardians",
    "title": "NFL Rush Zone - Series 2 - Season of the Guardians",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2553232",
+    "tmdb": 52264,
+    "tvdb": 278986,
+    "wikidata": "Q6953748"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8451,7 +9941,12 @@
    "slug": "NFL_Rush_Zone___Series_2___Season_of_the_Guardians___Ending",
    "title": "NFL Rush Zone - Series 2 - Season of the Guardians - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2553232",
+    "tmdb": 52264,
+    "tvdb": 278986,
+    "wikidata": "Q6953748"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8466,7 +9961,11 @@
    "slug": "NFL_Today_-_1978",
    "title": "The NFL Today - 1978",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0472017",
+    "tvdb": 467741,
+    "wikidata": "Q7752981"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8511,7 +10010,10 @@
    "slug": "NHL_on_ABC_-_2000_-_2004_-_Full",
    "title": "NHL on ABC - 2000 - 2004 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt10804234",
+    "wikidata": "Q6954070"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8541,7 +10043,10 @@
    "slug": "NHL_on_Fox_-_1995",
    "title": "NFL on Fox - 1995",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0978772",
+    "wikidata": "Q6954074"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8571,7 +10076,10 @@
    "slug": "NHL_on_NBC",
    "title": "NHL on NBC - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0772213",
+    "wikidata": "Q6954079"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8706,7 +10214,12 @@
    "slug": "Nichols",
    "title": "Nichols - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0066690",
+    "tmdb": 11548,
+    "tvdb": 75667,
+    "wikidata": "Q4004135"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8736,7 +10249,12 @@
    "slug": "Nick_Arcade",
    "title": "Nick Arcade - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0300828",
+    "tmdb": 6758,
+    "tvdb": 73937,
+    "wikidata": "Q17042640"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8751,7 +10269,12 @@
    "slug": "Nick_Arcade_-_Wager_Cue",
    "title": "Nick Arcade - Wager Cue",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0300828",
+    "tmdb": 6758,
+    "tvdb": 73937,
+    "wikidata": "Q17042640"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8811,7 +10334,11 @@
    "slug": "Nick_News",
    "title": "Nick News - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0266165",
+    "tmdb": 3959,
+    "wikidata": "Q7027604"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8946,7 +10473,12 @@
    "slug": "Nicky_Ricky_Dicky_and_Dawn",
    "title": "Nicky, Ricky, Dicky & Dawn - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3596176",
+    "tmdb": 61854,
+    "tvdb": 280882,
+    "wikidata": "Q18152910"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8961,7 +10493,12 @@
    "slug": "Nicky_Ricky_Dicky_and_Dawn___2",
    "title": "Nicky, Ricky, Dicky & Dawn - 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3596176",
+    "tmdb": 61854,
+    "tvdb": 280882,
+    "wikidata": "Q18152910"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9051,7 +10588,12 @@
    "slug": "Night_Flight",
    "title": "Night Flight - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0283764",
+    "tmdb": 1959,
+    "tvdb": 218171,
+    "wikidata": "Q17071792"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9066,7 +10608,12 @@
    "slug": "Night_Gallery",
    "title": "Night Gallery - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065327",
+    "tmdb": 4318,
+    "tvdb": 70382,
+    "wikidata": "Q639433"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9081,7 +10628,12 @@
    "slug": "Night_Gallery_-_Ending",
    "title": "Night Gallery - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065327",
+    "tmdb": 4318,
+    "tvdb": 70382,
+    "wikidata": "Q639433"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9096,7 +10648,12 @@
    "slug": "Night_Heat",
    "title": "Night Heat - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088582",
+    "tmdb": 3180,
+    "tvdb": 76108,
+    "wikidata": "Q2925279"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9111,7 +10668,12 @@
    "slug": "Night_Heat_-_Ending",
    "title": "Night Heat - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088582",
+    "tmdb": 3180,
+    "tvdb": 76108,
+    "wikidata": "Q2925279"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9126,7 +10688,12 @@
    "slug": "Night_Hood",
    "title": "Food Fight - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115293",
+    "tmdb": 11816,
+    "tvdb": 260180,
+    "wikidata": "Q3232495"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9141,7 +10708,12 @@
    "slug": "Night_Shift_-_Series_2_(The)",
    "title": "The Night Shift - Series 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2477230",
+    "tmdb": 60804,
+    "tvdb": 269640,
+    "wikidata": "Q15072845"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9156,7 +10728,12 @@
    "slug": "Night_Stalker",
    "title": "Night Stalker - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0460665",
+    "tmdb": 1684,
+    "tvdb": 78952,
+    "wikidata": "Q540370"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9171,7 +10748,12 @@
    "slug": "Night_Stalker_(ABC_9-2005)_-_nstalk1c",
    "title": "Night Stalker - nstalk1c",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0460665",
+    "tmdb": 1684,
+    "tvdb": 78952,
+    "wikidata": "Q540370"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9186,7 +10768,12 @@
    "slug": "Night_Stalker_-_Ending",
    "title": "Night Stalker - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0460665",
+    "tmdb": 1684,
+    "tvdb": 78952,
+    "wikidata": "Q540370"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9201,7 +10788,12 @@
    "slug": "Night_Stalker_-_Version_2",
    "title": "Night Stalker - Version 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0460665",
+    "tmdb": 1684,
+    "tvdb": 78952,
+    "wikidata": "Q540370"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9231,7 +10823,12 @@
    "slug": "Night_Visions",
    "title": "Night Visions - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0247120",
+    "tmdb": 4531,
+    "tvdb": 94731,
+    "wikidata": "Q2269054"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9291,7 +10888,12 @@
    "slug": "Nightingales_-_1989",
    "title": "Nightingales - 1989",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0096664",
+    "tmdb": 24309,
+    "tvdb": 76256,
+    "wikidata": "Q3798486"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9321,7 +10923,11 @@
    "slug": "Nightline_(2006)",
    "title": "Nightline - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 278,
+    "tvdb": 71392,
+    "wikidata": "Q1768706"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9336,7 +10942,11 @@
    "slug": "Nightline_-_1997_-_2005",
    "title": "Nightline - 1997 - 2005",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 278,
+    "tvdb": 71392,
+    "wikidata": "Q1768706"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9456,7 +11066,12 @@
    "slug": "Nightmare_Ned",
    "title": "Nightmare Ned - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0239181",
+    "tmdb": 11050,
+    "tvdb": 78143,
+    "wikidata": "Q1622772"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9486,7 +11101,12 @@
    "slug": "Nightmares_and_Dreamscapes_-_From_The_Stories_Of_Stephen_King",
    "title": "Nightmares & Dreamscapes - From The Stories Of Stephen King",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0481452",
+    "tmdb": 4340,
+    "tvdb": 79389,
+    "wikidata": "Q1989813"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9516,7 +11136,12 @@
    "slug": "Nikita",
    "title": "Nikita - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1592154",
+    "tmdb": 32868,
+    "tvdb": 164301,
+    "wikidata": "Q390405"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9531,7 +11156,12 @@
    "slug": "Nikita_-_2010",
    "title": "Nikita - 2010",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1592154",
+    "tmdb": 32868,
+    "tvdb": 164301,
+    "wikidata": "Q390405"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9546,7 +11176,12 @@
    "slug": "Nikita_-_Ending",
    "title": "Nikita - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1592154",
+    "tmdb": 32868,
+    "tvdb": 164301,
+    "wikidata": "Q390405"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9561,7 +11196,12 @@
    "slug": "Nikki_-_Burt_Bacharach",
    "title": "Nikki - Burt Bacharach",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0247121",
+    "tmdb": 6727,
+    "tvdb": 80874,
+    "wikidata": "Q663813"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9576,7 +11216,12 @@
    "slug": "Nilus_the_Sandman_-_Santas_Song",
    "title": "Nilus the Sandman - Santas Song",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0187354",
+    "tmdb": 40159,
+    "tvdb": 77849,
+    "wikidata": "Q7037485"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9591,7 +11236,12 @@
    "slug": "Nilus_the_Sandman_-_Santas_Song.tmp",
    "title": "Nilus the Sandman - Santas Song.tmp",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0187354",
+    "tmdb": 40159,
+    "tvdb": 77849,
+    "wikidata": "Q7037485"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9621,7 +11271,12 @@
    "slug": "Nine_Lives_Of_Chloe_King_(The)",
    "title": "The Nine Lives of Chloe King - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0499400",
+    "tmdb": 37646,
+    "tvdb": 474005,
+    "wikidata": "Q1784774"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9636,7 +11291,12 @@
    "slug": "Nine_Lives_Of_Chloe_King_-_Full_(The)",
    "title": "The Nine Lives of Chloe King - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0499400",
+    "tmdb": 37646,
+    "tvdb": 474005,
+    "wikidata": "Q1784774"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9651,7 +11311,10 @@
    "slug": "Nine_Lives_of_Elfego_Baca",
    "title": "Nine Lives of Elfego Baca - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0561046",
+    "wikidata": "Q3522037"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9666,7 +11329,10 @@
    "slug": "Nine_Lives_of_Elfego_Baca_(The)",
    "title": "Elfego Baca - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0561046",
+    "wikidata": "Q3522037"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9711,7 +11377,12 @@
    "slug": "Nine_Perfect_Strangers_-_Opening_-_Extended",
    "title": "Nine Perfect Strangers - Opening - Extended",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt8760932",
+    "tmdb": 88989,
+    "tvdb": 376815,
+    "wikidata": "Q98315446"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9726,7 +11397,12 @@
    "slug": "Nine_Perfect_Strangers_-_Opening_Theme",
    "title": "Nine Perfect Strangers - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt8760932",
+    "tmdb": 88989,
+    "tvdb": 376815,
+    "wikidata": "Q98315446"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9786,7 +11462,12 @@
    "slug": "Ninja_Sentai_KakuRanger",
    "title": "Super Sentai - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0108880",
+    "tmdb": 1394,
+    "tvdb": 264647,
+    "wikidata": "Q785951"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9801,7 +11482,12 @@
    "slug": "Ninja_Sentai_KakuRanger_-_Ending",
    "title": "Super Sentai - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0108880",
+    "tmdb": 1394,
+    "tvdb": 264647,
+    "wikidata": "Q785951"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9816,7 +11502,12 @@
    "slug": "Ninja_Sentai_KakuRanger_-_Full",
    "title": "Super Sentai - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0108880",
+    "tmdb": 1394,
+    "tvdb": 264647,
+    "wikidata": "Q785951"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9846,7 +11537,12 @@
    "slug": "Ninja_Turtles_-_Next_Mutation_-_2_next_mutation_2nd",
    "title": "Teenage Mutant Ninja Turtles - Next Mutation - 2 next mutation 2nd",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0127388",
+    "tmdb": 3909,
+    "tvdb": 78064,
+    "wikidata": "Q1215214"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9861,7 +11557,12 @@
    "slug": "Ninja_Turtles_-_Next_Mutation_-_Early",
    "title": "Teenage Mutant Ninja Turtles - Next Mutation - Early",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0127388",
+    "tmdb": 3909,
+    "tvdb": 78064,
+    "wikidata": "Q1215214"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9876,7 +11577,12 @@
    "slug": "Ninja_Turtles_the_Next_Mutation",
    "title": "Ninja Turtles: The Next Mutation - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0127388",
+    "tmdb": 3909,
+    "tvdb": 78064,
+    "wikidata": "Q1215214"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9891,7 +11597,12 @@
    "slug": "Ninja_Turtles_The_Next_Mutation___Ending",
    "title": "Ninja Turtles: The Next Mutation - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0127388",
+    "tmdb": 3909,
+    "tvdb": 78064,
+    "wikidata": "Q1215214"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9906,7 +11617,12 @@
    "slug": "Ninjago",
    "title": "Ninjago: Dragons Rising - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1871731",
+    "tmdb": 38693,
+    "tvdb": 253323,
+    "wikidata": "Q851818"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9951,7 +11667,12 @@
    "slug": "Nip_Tuck",
    "title": "Nip/Tuck - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0361217",
+    "tmdb": 3750,
+    "tvdb": 72201,
+    "wikidata": "Q221230"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9966,7 +11687,12 @@
    "slug": "Nip_Tuck_-_Full",
    "title": "Nip/Tuck - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0361217",
+    "tmdb": 3750,
+    "tvdb": 72201,
+    "wikidata": "Q221230"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9981,7 +11707,12 @@
    "slug": "nisekoi___1",
    "title": "Nisekoi - 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3115338",
+    "tmdb": 62640,
+    "tvdb": 275670,
+    "wikidata": "Q131472736"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -9996,7 +11727,12 @@
    "slug": "nisekoi___2",
    "title": "Nisekoi - 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3115338",
+    "tmdb": 62640,
+    "tvdb": 275670,
+    "wikidata": "Q131472736"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10041,7 +11777,12 @@
    "slug": "No_1_Ladies_Detective_Agency_(The)",
    "title": "The No. 1 Ladies' Detective Agency - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1356380",
+    "tmdb": 7154,
+    "tvdb": 81606,
+    "wikidata": "Q481349"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10056,7 +11797,12 @@
    "slug": "No_Hiding_Place",
    "title": "No Hiding Place - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0159898",
+    "tmdb": 11843,
+    "tvdb": 251611,
+    "wikidata": "Q7044288"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10071,7 +11817,12 @@
    "slug": "No_Hiding_Place_-_Full",
    "title": "No Hiding Place - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0159898",
+    "tmdb": 11843,
+    "tvdb": 251611,
+    "wikidata": "Q7044288"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10086,7 +11837,12 @@
    "slug": "No_Hiding_Place___1959_1967",
    "title": "No Hiding Place - 1959-1967",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0159898",
+    "tmdb": 11843,
+    "tvdb": 251611,
+    "wikidata": "Q7044288"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10101,7 +11857,12 @@
    "slug": "No_Honestly",
    "title": "No, Honestly - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0072551",
+    "tmdb": 14258,
+    "tvdb": 72422,
+    "wikidata": "Q7042737"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10116,7 +11877,12 @@
    "slug": "No_Honestly_-_TV_Version",
    "title": "No, Honestly - TV Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0072551",
+    "tmdb": 14258,
+    "tvdb": 72422,
+    "wikidata": "Q7042737"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10131,7 +11897,12 @@
    "slug": "No_Ordinary_Family",
    "title": "No Ordinary Family - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1591493",
+    "tmdb": 32729,
+    "tvdb": 163851,
+    "wikidata": "Q1066688"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10176,7 +11947,10 @@
    "slug": "No_Soap_Radio",
    "title": "No Soap, Radio - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083457",
+    "wikidata": "Q17039465"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10191,7 +11965,10 @@
    "slug": "No_Time_for_Sergeants",
    "title": "No Time for Sergeants - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0057776",
+    "wikidata": "Q3877542"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10221,7 +11998,12 @@
    "slug": "Noahs_Arc",
    "title": "Noah's Arc - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0478079",
+    "tmdb": 2234,
+    "tvdb": 79562,
+    "wikidata": "Q1148176"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10311,7 +12093,12 @@
    "slug": "Noahs_Island",
    "title": "Noah's Island - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0454733",
+    "tmdb": 3435,
+    "tvdb": 204061,
+    "wikidata": "Q1717699"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10326,7 +12113,12 @@
    "slug": "Noahs_Island_-_Ending",
    "title": "Noah's Island - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0454733",
+    "tmdb": 3435,
+    "tvdb": 204061,
+    "wikidata": "Q1717699"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10341,7 +12133,12 @@
    "slug": "Nobodys_House",
    "title": "Nobody's House - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0286376",
+    "tmdb": 204299,
+    "tvdb": 363576,
+    "wikidata": "Q70776736"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10371,7 +12168,12 @@
    "slug": "Nobunagun",
    "title": "Nobunagun - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3358442",
+    "tmdb": 65615,
+    "tvdb": 275581,
+    "wikidata": "Q104244492"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10386,7 +12188,12 @@
    "slug": "Noddy",
    "title": "Noddy - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0199253",
+    "tmdb": 30563,
+    "tvdb": 76491,
+    "wikidata": "Q7046647"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10416,7 +12223,12 @@
    "slug": "Noddy_-_Original",
    "title": "Noddy - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0199253",
+    "tmdb": 30563,
+    "tvdb": 76491,
+    "wikidata": "Q7046647"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10431,7 +12243,12 @@
    "slug": "Noels_House_Party",
    "title": "Noel's House Party - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0101155",
+    "tmdb": 2523,
+    "tvdb": 71268,
+    "wikidata": "Q7046803"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10446,7 +12263,12 @@
    "slug": "Noels_House_Party_-_Ending",
    "title": "Noel's House Party - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0101155",
+    "tmdb": 2523,
+    "tvdb": 71268,
+    "wikidata": "Q7046803"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10881,7 +12703,10 @@
    "slug": "Noodle_and_Doodle",
    "title": "Noodle and Doodle - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1989973",
+    "wikidata": "Q7049672"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10896,7 +12721,11 @@
    "slug": "Noonbory_and_the_Super_Seven",
    "title": "Noonbory and the Super Seven - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1486379",
+    "tvdb": 269080,
+    "wikidata": "Q9348182"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10911,7 +12740,12 @@
    "slug": "Noozles",
    "title": "Noozles - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0302211",
+    "tmdb": 3149,
+    "tvdb": 259392,
+    "wikidata": "Q2910384"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10926,7 +12760,12 @@
    "slug": "Noozles_-_Ending",
    "title": "Noozles - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0302211",
+    "tmdb": 3149,
+    "tvdb": 259392,
+    "wikidata": "Q2910384"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10941,7 +12780,12 @@
    "slug": "Noragami",
    "title": "Noragami - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3225270",
+    "tmdb": 64710,
+    "tvdb": 275610,
+    "wikidata": "Q50621313"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10956,7 +12800,12 @@
    "slug": "Noragami___2",
    "title": "Noragami - 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3225270",
+    "tmdb": 64710,
+    "tvdb": 275610,
+    "wikidata": "Q50621313"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -10986,7 +12835,12 @@
    "slug": "Normal_Life",
    "title": "Normal Life - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098877",
+    "tmdb": 28462,
+    "tvdb": 71907,
+    "wikidata": "Q7051774"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11001,7 +12855,12 @@
    "slug": "Normal_Ohio",
    "title": "Normal, Ohio - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0247090",
+    "tmdb": 10101,
+    "tvdb": 81696,
+    "wikidata": "Q2697049"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11106,7 +12965,12 @@
    "slug": "North_of_60",
    "title": "North of 60 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106087",
+    "tmdb": 55,
+    "tvdb": 76109,
+    "wikidata": "Q1214862"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11151,7 +13015,12 @@
    "slug": "Northern_Exposure",
    "title": "Northern Exposure - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098878",
+    "tmdb": 4396,
+    "tvdb": 71383,
+    "wikidata": "Q301345"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11166,7 +13035,12 @@
    "slug": "Northern_Exposure_(extended_version)",
    "title": "Northern Exposure - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098878",
+    "tmdb": 4396,
+    "tvdb": 71383,
+    "wikidata": "Q301345"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11181,7 +13055,12 @@
    "slug": "Northwest_Passage",
    "title": "Northwest Passage - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051299",
+    "tmdb": 8631,
+    "tvdb": 78469,
+    "wikidata": "Q2001213"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11196,7 +13075,12 @@
    "slug": "Northwest_Passage_-_Ending",
    "title": "Northwest Passage - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051299",
+    "tmdb": 8631,
+    "tvdb": 78469,
+    "wikidata": "Q2001213"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11241,7 +13125,11 @@
    "slug": "NOS_Journaal_-_1983",
    "title": "NOS Journaal 20:00 - 1983",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2164417",
+    "tmdb": 51905,
+    "wikidata": "Q979697"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11256,7 +13144,11 @@
    "slug": "NOS_Journaal_-_1984_-_1986",
    "title": "NOS Journaal 20:00 - 1984 - 1986",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2164417",
+    "tmdb": 51905,
+    "wikidata": "Q979697"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11271,7 +13163,11 @@
    "slug": "NOS_Journaal_-_1987",
    "title": "NOS Journaal 20:00 - 1987",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2164417",
+    "tmdb": 51905,
+    "wikidata": "Q979697"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11286,7 +13182,11 @@
    "slug": "NOS_Journaal_-_1989",
    "title": "NOS Journaal 20:00 - 1989",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2164417",
+    "tmdb": 51905,
+    "wikidata": "Q979697"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11301,7 +13201,11 @@
    "slug": "NOS_Journaal_-_2001",
    "title": "NOS Journaal 20:00 - 2001",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2164417",
+    "tmdb": 51905,
+    "wikidata": "Q979697"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11316,7 +13220,11 @@
    "slug": "NOS_Journaal_-_2007",
    "title": "NOS Journaal 20:00 - 2007",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2164417",
+    "tmdb": 51905,
+    "wikidata": "Q979697"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11331,7 +13239,11 @@
    "slug": "NOS_Journaal_-_2012",
    "title": "NOS Journaal 20:00 - 2012",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2164417",
+    "tmdb": 51905,
+    "wikidata": "Q979697"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11361,7 +13273,11 @@
    "slug": "Nostalgia_Critic_-_Dougs_First_Movie_-_Dougs_Theme_Song_Changes",
    "title": "Nostalgia Critic - Dougs First Movie - Dougs Theme Song Changes",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1635327",
+    "tvdb": 151121,
+    "wikidata": "Q3131006"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11376,7 +13292,11 @@
    "slug": "Nostalgia_Critic_-_Piano",
    "title": "Nostalgia Critic - Piano",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1635327",
+    "tvdb": 151121,
+    "wikidata": "Q3131006"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11391,7 +13311,11 @@
    "slug": "Nostalgia_Critic_-_The_Review_Must_Go_On_-_Semi-Orchestrated_Version",
    "title": "Nostalgia Critic - The Review Must Go On - Semi-Orchestrated Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1635327",
+    "tvdb": 151121,
+    "wikidata": "Q3131006"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11406,7 +13330,11 @@
    "slug": "Nostalgia_Critic_-_Theme_Tune",
    "title": "Nostalgia Critic - Theme Tune",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1635327",
+    "tvdb": 151121,
+    "wikidata": "Q3131006"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11421,7 +13349,11 @@
    "slug": "Nostalgia_Critic_-_Version_1",
    "title": "Nostalgia Critic - Version 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1635327",
+    "tvdb": 151121,
+    "wikidata": "Q3131006"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11436,7 +13368,11 @@
    "slug": "Nostalgia_Critic_-_Version_2",
    "title": "Nostalgia Critic - Version 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1635327",
+    "tvdb": 151121,
+    "wikidata": "Q3131006"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11451,7 +13387,11 @@
    "slug": "Nostalgia_Critic_-_Version_3_-_Extended",
    "title": "Nostalgia Critic - Version 3 - Extended",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1635327",
+    "tvdb": 151121,
+    "wikidata": "Q3131006"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11481,7 +13421,10 @@
    "slug": "Not_For_Hire_-_Pilot",
    "title": "Not For Hire - Pilot",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0052497",
+    "wikidata": "Q3878673"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11496,7 +13439,12 @@
    "slug": "Not_Going_Out",
    "title": "Not Going Out - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0862614",
+    "tmdb": 1393,
+    "tvdb": 80411,
+    "wikidata": "Q7062104"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11571,7 +13519,11 @@
    "slug": "Nothing_in_Common",
    "title": "Nothing in Common - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0092415",
+    "tmdb": 30562,
+    "wikidata": "Q7062869"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11646,7 +13598,11 @@
    "slug": "Nova_-_1992",
    "title": "Star Trek: The Next Generation - 1992",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1063009",
+    "tmdb": 15694,
+    "wikidata": "Q2160871"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11706,7 +13662,12 @@
    "slug": "Now_and_Again",
    "title": "Now and Again - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0212395",
+    "tmdb": 165,
+    "tvdb": 71115,
+    "wikidata": "Q3548297"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11781,7 +13742,12 @@
    "slug": "NTSF-SD-SUV_-_Christmas",
    "title": "NTSF:SD:SUV - Christmas",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1783495",
+    "tmdb": 39106,
+    "tvdb": 248261,
+    "wikidata": "Q2020071"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11796,7 +13762,12 @@
    "slug": "NTSF_SD_SUV_-_Adult_Swim",
    "title": "NTSF:SD:SUV - Adult Swim",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1783495",
+    "tmdb": 39106,
+    "tvdb": 248261,
+    "wikidata": "Q2020071"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11841,7 +13812,12 @@
    "slug": "Number_96",
    "title": "Number 96 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0068114",
+    "tmdb": 3229,
+    "tvdb": 76723,
+    "wikidata": "Q3346281"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11856,7 +13832,12 @@
    "slug": "Numberjacks",
    "title": "Numberjacks - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1695622",
+    "tmdb": 3278,
+    "tvdb": 83265,
+    "wikidata": "Q3790387"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11871,7 +13852,12 @@
    "slug": "Numberjacks_-_Number_Taker",
    "title": "Numberjacks - Number Taker",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1695622",
+    "tmdb": 3278,
+    "tvdb": 83265,
+    "wikidata": "Q3790387"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11886,7 +13872,12 @@
    "slug": "Numberjacks_-_Problem_Blob",
    "title": "Numberjacks - Problem Blob",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1695622",
+    "tmdb": 3278,
+    "tvdb": 83265,
+    "wikidata": "Q3790387"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11901,7 +13892,12 @@
    "slug": "Numberjacks_-_Spooky_Spoon",
    "title": "Numberjacks - Spooky Spoon",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1695622",
+    "tmdb": 3278,
+    "tvdb": 83265,
+    "wikidata": "Q3790387"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11916,7 +13912,12 @@
    "slug": "Nura_Rise_of_the_Yokai_Clan_-_Ending_1",
    "title": "Nurarihyon no Mago - Ending 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2716982",
+    "tmdb": 37471,
+    "tvdb": 171731,
+    "wikidata": "Q131378386"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11931,7 +13932,12 @@
    "slug": "Nura_Rise_of_the_Yokai_Clan_-_Opening_1",
    "title": "Nurarihyon no Mago - Opening 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2716982",
+    "tmdb": 37471,
+    "tvdb": 171731,
+    "wikidata": "Q131378386"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -11991,7 +13997,12 @@
    "slug": "Nurse_Jackie",
    "title": "Nurse Jackie - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1190689",
+    "tmdb": 18053,
+    "tvdb": 95731,
+    "wikidata": "Q23614"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12006,7 +14017,12 @@
    "slug": "Nurses",
    "title": "Nurses - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt11434706",
+    "tmdb": 122623,
+    "tvdb": 373923,
+    "wikidata": "Q72100361"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12036,7 +14052,12 @@
    "slug": "Nurses_-_2nd_Version",
    "title": "Nurses - 2nd Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt11434706",
+    "tmdb": 122623,
+    "tvdb": 373923,
+    "wikidata": "Q72100361"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12051,7 +14072,12 @@
    "slug": "Nurses_-_3rd_Version",
    "title": "Nurses - 3rd Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt11434706",
+    "tmdb": 122623,
+    "tvdb": 373923,
+    "wikidata": "Q72100361"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12081,7 +14107,12 @@
    "slug": "NY_Ink",
    "title": "NY Ink - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1840051",
+    "tmdb": 39576,
+    "tvdb": 249028,
+    "wikidata": "Q6956127"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12096,7 +14127,12 @@
    "slug": "NYC_22",
    "title": "NYC 22 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1825122",
+    "tmdb": 43077,
+    "tvdb": 248933,
+    "wikidata": "Q2518379"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12141,7 +14177,12 @@
    "slug": "NYPD_Blue",
    "title": "NYPD Blue - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106079",
+    "tmdb": 194,
+    "tvdb": 73132,
+    "wikidata": "Q609274"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -12156,7 +14197,12 @@
    "slug": "NYPD_Blue_-_Full",
    "title": "NYPD Blue - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106079",
+    "tmdb": 194,
+    "tvdb": 73132,
+    "wikidata": "Q609274"
+   },
    "sources": [
     {
      "provider": "televisiontunes",

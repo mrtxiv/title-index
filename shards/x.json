@@ -21,7 +21,11 @@
    "slug": "X-Files",
    "title": "X-Files - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 4087,
+    "tvdb": 77398,
+    "wikidata": "Q2744"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -36,7 +40,11 @@
    "slug": "X-Files_-_1993",
    "title": "X-Files - 1993",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 4087,
+    "tvdb": 77398,
+    "wikidata": "Q2744"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -51,7 +59,11 @@
    "slug": "X-Files_-_1994",
    "title": "X-Files - 1994",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 4087,
+    "tvdb": 77398,
+    "wikidata": "Q2744"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -66,7 +78,11 @@
    "slug": "X-Files_-_Bernice_Johnson_Reagon_-_Come_And_Go_With_Me_To_That_Land",
    "title": "X-Files - Bernice Johnson Reagon - Come And Go With Me To That Land",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 4087,
+    "tvdb": 77398,
+    "wikidata": "Q2744"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -81,7 +97,11 @@
    "slug": "X-Files_-_CD_Version",
    "title": "X-Files - CD Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 4087,
+    "tvdb": 77398,
+    "wikidata": "Q2744"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -96,7 +116,11 @@
    "slug": "X-Files_-_Ending",
    "title": "X-Files - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 4087,
+    "tvdb": 77398,
+    "wikidata": "Q2744"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -111,7 +135,11 @@
    "slug": "X-Files_-_Full",
    "title": "X-Files - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 4087,
+    "tvdb": 77398,
+    "wikidata": "Q2744"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -126,7 +154,11 @@
    "slug": "X-Files_-_Full_(The)",
    "title": "X-Files - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 4087,
+    "tvdb": 77398,
+    "wikidata": "Q2744"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -141,7 +173,11 @@
    "slug": "X-Files_-_God_Knows",
    "title": "X-Files - God Knows",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 4087,
+    "tvdb": 77398,
+    "wikidata": "Q2744"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -156,7 +192,11 @@
    "slug": "X-Files_-_Saba_Saba",
    "title": "X-Files - Saba Saba",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 4087,
+    "tvdb": 77398,
+    "wikidata": "Q2744"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -171,7 +211,11 @@
    "slug": "X-Files_-_Season_9",
    "title": "X-Files - Season 9",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 4087,
+    "tvdb": 77398,
+    "wikidata": "Q2744"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -186,7 +230,11 @@
    "slug": "X-Files_-_Secret_of_the_X-Files",
    "title": "X-Files - Secret of the X-Files",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 4087,
+    "tvdb": 77398,
+    "wikidata": "Q2744"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -201,7 +249,11 @@
    "slug": "X-Files_-_William",
    "title": "X-Files - William",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 4087,
+    "tvdb": 77398,
+    "wikidata": "Q2744"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -216,7 +268,11 @@
    "slug": "X-Files_-_Wonderful_Wonderful",
    "title": "X-Files - Wonderful Wonderful",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 4087,
+    "tvdb": 77398,
+    "wikidata": "Q2744"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -321,7 +377,12 @@
    "slug": "X-Men_-_Evolution",
    "title": "X-Men - Evolution",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0247827",
+    "tmdb": 668,
+    "tvdb": 71168,
+    "wikidata": "Q369286"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -336,7 +397,12 @@
    "slug": "X-Men_-_Evolution_-_Defend_Us",
    "title": "X-Men - Evolution - Defend Us",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0247827",
+    "tmdb": 668,
+    "tvdb": 71168,
+    "wikidata": "Q369286"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -351,7 +417,12 @@
    "slug": "X-Men_-_Evolution_-_Ending",
    "title": "X-Men - Evolution - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0247827",
+    "tmdb": 668,
+    "tvdb": 71168,
+    "wikidata": "Q369286"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -366,7 +437,12 @@
    "slug": "X-Men_-_Evolution_-_Intro",
    "title": "X-Men - Evolution - Opening",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0247827",
+    "tmdb": 668,
+    "tvdb": 71168,
+    "wikidata": "Q369286"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -381,7 +457,12 @@
    "slug": "X-Men_-_Evolution_-_Magneto",
    "title": "X-Men - Evolution - Magneto",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0247827",
+    "tmdb": 668,
+    "tvdb": 71168,
+    "wikidata": "Q369286"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -396,7 +477,12 @@
    "slug": "X-Men_-_Evolution_-_Magneto_Mix",
    "title": "X-Men - Evolution - Magneto Mix",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0247827",
+    "tmdb": 668,
+    "tvdb": 71168,
+    "wikidata": "Q369286"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -411,7 +497,12 @@
    "slug": "X-Men_-_Evolution_-_Magneto_Persuades",
    "title": "X-Men - Evolution - Magneto Persuades",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0247827",
+    "tmdb": 668,
+    "tvdb": 71168,
+    "wikidata": "Q369286"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -426,7 +517,12 @@
    "slug": "X-Men_-_Evolution_-_Mags_Great_Mstr",
    "title": "X-Men - Evolution - Mags Great Mstr",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0247827",
+    "tmdb": 668,
+    "tvdb": 71168,
+    "wikidata": "Q369286"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -441,7 +537,12 @@
    "slug": "X-Men_-_Evolution_-_No_Petons",
    "title": "X-Men - Evolution - No Petons",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0247827",
+    "tmdb": 668,
+    "tvdb": 71168,
+    "wikidata": "Q369286"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -456,7 +557,12 @@
    "slug": "X-Men_-_Evolution_-_Reunion_-_Magneto",
    "title": "X-Men - Evolution - Reunion - Magneto",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0247827",
+    "tmdb": 668,
+    "tvdb": 71168,
+    "wikidata": "Q369286"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -471,7 +577,12 @@
    "slug": "X-Men_-_Evolution_-_Rogues_Theme_-_Who_Am_I_Now",
    "title": "X-Men - Evolution - Rogues Theme - Who Am I Now",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0247827",
+    "tmdb": 668,
+    "tvdb": 71168,
+    "wikidata": "Q369286"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -486,7 +597,12 @@
    "slug": "X-Men_-_Evolution_-_She_Wolf",
    "title": "X-Men - Evolution - She Wolf",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0247827",
+    "tmdb": 668,
+    "tvdb": 71168,
+    "wikidata": "Q369286"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -501,7 +617,12 @@
    "slug": "X-Men_-_Evolution_-_Stokes",
    "title": "X-Men - Evolution - Stokes",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0247827",
+    "tmdb": 668,
+    "tvdb": 71168,
+    "wikidata": "Q369286"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -516,7 +637,12 @@
    "slug": "X-Men_-_Evolution_-_Street_Skater",
    "title": "X-Men - Evolution - Street Skater",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0247827",
+    "tmdb": 668,
+    "tvdb": 71168,
+    "wikidata": "Q369286"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -531,7 +657,12 @@
    "slug": "X-Men_-_Evolution_-_Toad_Office",
    "title": "X-Men - Evolution - Toad Office",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0247827",
+    "tmdb": 668,
+    "tvdb": 71168,
+    "wikidata": "Q369286"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -546,7 +677,12 @@
    "slug": "X-Men_-_Evolution_-_Toadii_Thru_Magneto",
    "title": "X-Men - Evolution - Toadii Thru Magneto",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0247827",
+    "tmdb": 668,
+    "tvdb": 71168,
+    "wikidata": "Q369286"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -561,7 +697,12 @@
    "slug": "X-Men_-_Evolution_-_Toads_Theme_-_T-O-A-D",
    "title": "X-Men - Evolution - Toads Theme - T-O-A-D",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0247827",
+    "tmdb": 668,
+    "tvdb": 71168,
+    "wikidata": "Q369286"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -576,7 +717,12 @@
    "slug": "X-Men_-_Evolution_-_Velocity_to_Sky_Jump",
    "title": "X-Men - Evolution - Velocity to Sky Jump",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0247827",
+    "tmdb": 668,
+    "tvdb": 71168,
+    "wikidata": "Q369286"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -636,7 +782,12 @@
    "slug": "X-Men_97_-_Opening_Theme",
    "title": "X-Men '97 - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt16026746",
+    "tmdb": 138502,
+    "tvdb": 412432,
+    "wikidata": "Q109558622"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -651,7 +802,12 @@
    "slug": "X-Men_Evolution_-_Season_3-4",
    "title": "X-Men: Evolution - Season 3-4",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0247827",
+    "tmdb": 668,
+    "tvdb": 71168,
+    "wikidata": "Q369286"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -666,7 +822,12 @@
    "slug": "X_Company_-_Pilot",
    "title": "X Company - Pilot",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt4338336",
+    "tmdb": 61933,
+    "tvdb": 289965,
+    "wikidata": "Q18844735"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -681,7 +842,12 @@
    "slug": "X_Company_-_Pilot_-_Ending",
    "title": "X Company - Pilot - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt4338336",
+    "tmdb": 61933,
+    "tvdb": 289965,
+    "wikidata": "Q18844735"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -696,7 +862,11 @@
    "slug": "X_Effect_(The)",
    "title": "The X-Effect - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0493198",
+    "tvdb": 277745,
+    "wikidata": "Q11704442"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -771,7 +941,12 @@
    "slug": "Xcalibur",
    "title": "Xcalibur - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0305143",
+    "tmdb": 4886,
+    "tvdb": 71132,
+    "wikidata": "Q1054160"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -786,7 +961,12 @@
    "slug": "Xena",
    "title": "Xena: Warrior Princess - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -801,7 +981,12 @@
    "slug": "Xena_-_Dead_-_Hearts_Are_Hurting",
    "title": "Xena: Warrior Princess - Dead - Hearts Are Hurting",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -816,7 +1001,12 @@
    "slug": "Xena_-_Hate_is_the_Star",
    "title": "Xena: Warrior Princess - Hate is the Star",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -831,7 +1021,12 @@
    "slug": "Xena_-_Hearts_are_Hurting_Part_2",
    "title": "Xena: Warrior Princess - Hearts are Hurting Part 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -846,7 +1041,12 @@
    "slug": "Xena_-_Melt_Into_Me_-_Let_Go",
    "title": "Xena: Warrior Princess - Melt Into Me - Let Go",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -861,7 +1061,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._1_-_Bloodlust",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 1 - Bloodlust",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -876,7 +1081,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._1_-_Burial",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 1 - Burial",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -891,7 +1101,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._1_-_Burying_The_Past",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 1 - Burying The Past",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -906,7 +1121,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._1_-_Darfus",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 1 - Darfus",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -921,7 +1141,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._1_-_Gauntlet",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 1 - Gauntlet",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -936,7 +1161,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._1_-_Goodbye",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 1 - Goodbye",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -951,7 +1181,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._1_-_Hail_Xena",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 1 - Hail Xena",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -966,7 +1201,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._1_-_Joxer_The_Mighty",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 1 - Joxer The Mighty",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -981,7 +1221,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._1_-_Ladder_Fight",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 1 - Ladder Fight",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -996,7 +1241,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._1_-_Soul_Mates",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 1 - Soul Mates",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1011,7 +1261,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._1_-_Soulmate",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 1 - Soulmate",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1026,7 +1281,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._1_-_The_Oracle",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 1 - The Oracle",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1041,7 +1301,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._1_-_The_Warrior_Princess",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 1 - The Warrior Princess",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1056,7 +1321,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._2_-_Friend",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 2 - Friend",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1071,7 +1341,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._2_-_Homeland",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 2 - Homeland",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1086,7 +1361,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._2_-_Xena_Kicks_Bacchae_Butt",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 2 - Xena Kicks Bacchae Butt",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1101,7 +1381,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._4_-_Krishna",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 4 - Krishna",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1116,7 +1401,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._4_-_Leaping_For_Tataka",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 4 - Leaping For Tataka",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1131,7 +1421,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._4_-_Naima_On_The_Scene",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 4 - Naima On The Scene",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1146,7 +1441,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._4_-_Now_Or_Never",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 4 - Now Or Never",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1161,7 +1461,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._4_-_ReleasedSpirit_Dance",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 4 - ReleasedSpirit Dance",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1176,7 +1481,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._4_-_Tataka",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 4 - Tataka",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1191,7 +1501,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._4_-_Traveling_With_Eli",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 4 - Traveling With Eli",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1206,7 +1521,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._4_-_You_Will_Dance",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 4 - You Will Dance",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1221,7 +1541,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._6_-_Back_From_The_Dead",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 6 - Back From The Dead",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1236,7 +1561,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._6_-_Battling_Arch_Angels",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 6 - Battling Arch Angels",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1251,7 +1581,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._6_-_Body_Snatch",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 6 - Body Snatch",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1266,7 +1601,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._6_-_Gabs_Trial",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 6 - Gabs Trial",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1281,7 +1621,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._6_-_Love_Is_A_Weapon",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 6 - Love Is A Weapon",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1296,7 +1641,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._6_-_Pas_De_Deux_Femmes",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 6 - Pas De Deux Femmes",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1311,7 +1661,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._6_-_Reality_of_Dreams",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 6 - Reality of Dreams",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1326,7 +1681,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._6_-_Sounds_of_Life_and_Death",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 6 - Sounds of Life and Death",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1341,7 +1701,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._6_-_Sounds_of_War",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 6 - Sounds of War",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1356,7 +1721,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._6_-_The_Kiss",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 6 - The Kiss",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1371,7 +1741,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._6_-_The_Ring",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 6 - The Ring",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1386,7 +1761,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._6_-_United_In_Love",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 6 - United In Love",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1401,7 +1781,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._6_-_Way_of_Pain",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 6 - Way of Pain",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1416,7 +1801,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._6_-_With_The_Angels",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 6 - With The Angels",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1431,7 +1821,12 @@
    "slug": "Xena_-_Soundtrack_-_Vol._6_-_Xena_vs_Yodoshi",
    "title": "Xena: Warrior Princess - Soundtrack - Vol. 6 - Xena vs Yodoshi",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1446,7 +1841,12 @@
    "slug": "Xena_-_The_Deliverer",
    "title": "Xena: Warrior Princess - The Deliverer",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1461,7 +1861,12 @@
    "slug": "Xena_-_The_Way_Out_-_The_Love_Of_Your_Love_-_Passing_Through",
    "title": "Xena: Warrior Princess - The Way Out - The Love Of Your Love - Passing Through",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1476,7 +1881,12 @@
    "slug": "Xena_-_War_and_Peace",
    "title": "Xena: Warrior Princess - War and Peace",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1491,7 +1901,12 @@
    "slug": "Xena_-_Whats_Still_Unwritten",
    "title": "Xena: Warrior Princess - Whats Still Unwritten",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1506,7 +1921,12 @@
    "slug": "Xena_Warrior_Princess_-_1995",
    "title": "Xena: Warrior Princess - 1995",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1521,7 +1941,12 @@
    "slug": "Xena_Warrior_Princess_-_CD_Version",
    "title": "Xena: Warrior Princess - CD Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1536,7 +1961,12 @@
    "slug": "Xena_Warrior_Princess_-_Joxer_The_Mighty",
    "title": "Xena: Warrior Princess - Joxer The Mighty",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1551,7 +1981,12 @@
    "slug": "Xena_Warrior_Princess_-_The_Talisman_of_Fate",
    "title": "Xena: Warrior Princess - The Talisman of Fate",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112230",
+    "tmdb": 4616,
+    "tvdb": 77799,
+    "wikidata": "Q38497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1596,7 +2031,12 @@
    "slug": "Xiaolin_Showdown",
    "title": "Xiaolin Showdown - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0386993",
+    "tmdb": 679,
+    "tvdb": 72245,
+    "wikidata": "Q720473"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1611,7 +2051,12 @@
    "slug": "Xiaolin_Showdown_-_Obstacle_Course",
    "title": "Xiaolin Showdown - Obstacle Course",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0386993",
+    "tmdb": 679,
+    "tvdb": 72245,
+    "wikidata": "Q720473"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1626,7 +2071,12 @@
    "slug": "Xiaolin_Showdown_-_Rodeo_Showdown",
    "title": "Xiaolin Showdown - Rodeo Showdown",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0386993",
+    "tmdb": 679,
+    "tvdb": 72245,
+    "wikidata": "Q720473"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1641,7 +2091,12 @@
    "slug": "Xplay",
    "title": "X-Play - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0240267",
+    "tmdb": 4304,
+    "tvdb": 72806,
+    "wikidata": "Q795602"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1656,7 +2111,12 @@
    "slug": "Xs_(The)",
    "title": "The X's - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0443418",
+    "tmdb": 4511,
+    "tvdb": 271003,
+    "wikidata": "Q2915453"
+   },
    "sources": [
     {
      "provider": "televisiontunes",

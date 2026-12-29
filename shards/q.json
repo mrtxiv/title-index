@@ -6,7 +6,12 @@
    "slug": "Q._T._Hush",
    "title": "Q. T. Hush - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0286382",
+    "tmdb": 16155,
+    "tvdb": 453942,
+    "wikidata": "Q7265325"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -21,7 +26,12 @@
    "slug": "Q._T._Hush_-_Ending",
    "title": "Q. T. Hush - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0286382",
+    "tmdb": 16155,
+    "tvdb": 453942,
+    "wikidata": "Q7265325"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -111,7 +121,12 @@
    "slug": "QI",
    "title": "QI - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0380136",
+    "tmdb": 1554,
+    "tvdb": 72716,
+    "wikidata": "Q1286698"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -126,7 +141,12 @@
    "slug": "QI_-_Buzzer",
    "title": "QI - Buzzer",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0380136",
+    "tmdb": 1554,
+    "tvdb": 72716,
+    "wikidata": "Q1286698"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -141,7 +161,12 @@
    "slug": "QI_-_Christmas",
    "title": "QI - Christmas",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0380136",
+    "tmdb": 1554,
+    "tvdb": 72716,
+    "wikidata": "Q1286698"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -156,7 +181,12 @@
    "slug": "Quack_Pack",
    "title": "Quack Pack - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0136658",
+    "tmdb": 1863,
+    "tvdb": 76599,
+    "wikidata": "Q1122047"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -171,7 +201,12 @@
    "slug": "Quack_Pack___Hebrew",
    "title": "Quack Pack - Hebrew",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0136658",
+    "tmdb": 1863,
+    "tvdb": 76599,
+    "wikidata": "Q1122047"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -201,7 +236,12 @@
    "slug": "Quantum_Leap_-_1989",
    "title": "Quantum Leap - 1989",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0096684",
+    "tmdb": 4018,
+    "tvdb": 72248,
+    "wikidata": "Q230506"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -216,7 +256,12 @@
    "slug": "Quantum_Leap_-_1989_-_Ending",
    "title": "Quantum Leap - 1989 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0096684",
+    "tmdb": 4018,
+    "tvdb": 72248,
+    "wikidata": "Q230506"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -411,7 +456,12 @@
    "slug": "Quatermass_and_The_Pit___Opening_and_Closing",
    "title": "Quatermass and the Pit - Opening and Closing",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051305",
+    "tmdb": 6143,
+    "tvdb": 94431,
+    "wikidata": "Q1248690"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -426,7 +476,12 @@
    "slug": "Quatermass_Experiment_-_TV_of_the_50s_Version_(The)",
    "title": "The Quatermass Experiment - TV of the 50s Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0045436",
+    "tmdb": 352,
+    "tvdb": 77791,
+    "wikidata": "Q1249333"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -441,7 +496,11 @@
    "slug": "Queen_for_a_Day",
    "title": "List of programs broadcast by Lifetime - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0043947",
+    "tmdb": 1671,
+    "wikidata": "Q7270570"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -456,7 +515,12 @@
    "slug": "Queen_Latifah_Show_-_Full_(The)",
    "title": "The Queen Latifah Show - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0196286",
+    "tmdb": 13992,
+    "tvdb": 76227,
+    "wikidata": "Q7758995"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -471,7 +535,12 @@
    "slug": "Queen_Millennia_-_Cosmos_Dream",
    "title": "Shin Taketori Monogatari: 1000-nen Joou - Cosmos Dream",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0185110",
+    "tmdb": 34839,
+    "tvdb": 85146,
+    "wikidata": "Q115947485"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -516,7 +585,12 @@
    "slug": "Queen_of_Swords",
    "title": "Queen of Swords - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0252781",
+    "tmdb": 4433,
+    "tvdb": 75440,
+    "wikidata": "Q2321497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -531,7 +605,12 @@
    "slug": "Queen_of_Swords_(The)",
    "title": "Queen of Swords - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0252781",
+    "tmdb": 4433,
+    "tvdb": 75440,
+    "wikidata": "Q2321497"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -546,7 +625,12 @@
    "slug": "Queen_of_the_South",
    "title": "Queen of the South - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1064899",
+    "tmdb": 66676,
+    "tvdb": 306719,
+    "wikidata": "Q23665360"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -576,7 +660,12 @@
    "slug": "Queens_Nose_(The)",
    "title": "The Queen's Nose - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112133",
+    "tmdb": 35439,
+    "tvdb": 71752,
+    "wikidata": "Q16955433"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -591,7 +680,12 @@
    "slug": "Queens_Nose_-_Ending_(The)",
    "title": "The Queen's Nose - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112133",
+    "tmdb": 35439,
+    "tvdb": 71752,
+    "wikidata": "Q16955433"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -606,7 +700,12 @@
    "slug": "Queens_Supreme",
    "title": "Queens Supreme - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0318005",
+    "tmdb": 18505,
+    "tvdb": 70380,
+    "wikidata": "Q2649688"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -711,7 +810,11 @@
    "slug": "Quest_-_1982_(The)",
    "title": "The Quest - 1982",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083469",
+    "tmdb": 26354,
+    "wikidata": "Q15072860"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -741,7 +844,12 @@
    "slug": "Question_of_Sport_(A)",
    "title": "Question of Sport - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0239185",
+    "tmdb": 616,
+    "tvdb": 72914,
+    "wikidata": "Q4659097"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -756,7 +864,12 @@
    "slug": "Question_of_Sport_-_2_(A)",
    "title": "Question of Sport - 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0239185",
+    "tmdb": 616,
+    "tvdb": 72914,
+    "wikidata": "Q4659097"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -771,7 +884,12 @@
    "slug": "Question_Time",
    "title": "Question Time - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0267212",
+    "tmdb": 13354,
+    "tvdb": 248469,
+    "wikidata": "Q2581397"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -786,7 +904,12 @@
    "slug": "Quick_Draw",
    "title": "Quick Draw - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2883562",
+    "tmdb": 57285,
+    "tvdb": 270913,
+    "wikidata": "Q17112841"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -831,7 +954,12 @@
    "slug": "Quiller_-_Opening_and_Ending",
    "title": "Chiller - Opening and Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0163484",
+    "tmdb": 21519,
+    "tvdb": 74506,
+    "wikidata": "Q128251"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -846,7 +974,12 @@
    "slug": "Quinceanera",
    "title": "Sweet 15: Quinceañera - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0211851",
+    "tmdb": 12976,
+    "tvdb": 358251,
+    "wikidata": "Q898048"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -861,7 +994,12 @@
    "slug": "Quincy_M.E.",
    "title": "Quincy, M.E. - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074042",
+    "tmdb": 2179,
+    "tvdb": 77236,
+    "wikidata": "Q1247732"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -876,7 +1014,12 @@
    "slug": "Quincy_M.E._-_2nd_Version",
    "title": "Quincy, M.E. - 2nd Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074042",
+    "tmdb": 2179,
+    "tvdb": 77236,
+    "wikidata": "Q1247732"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -891,7 +1034,12 @@
    "slug": "Quincy_M.E._-_Ending",
    "title": "Quincy, M.E. - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074042",
+    "tmdb": 2179,
+    "tvdb": 77236,
+    "wikidata": "Q1247732"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -906,7 +1054,12 @@
    "slug": "Quincy_M.E_-__-_High_Quality",
    "title": "Quincy, M.E. - - High Quality",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0074042",
+    "tmdb": 2179,
+    "tvdb": 77236,
+    "wikidata": "Q1247732"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -936,7 +1089,12 @@
    "slug": "Quinn_Martins_Tales_of_the_Unexpected",
    "title": "Tales of the Unexpected - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0125648",
+    "tmdb": 23628,
+    "tvdb": 360536,
+    "wikidata": "Q3607041"
+   },
    "sources": [
     {
      "provider": "televisiontunes",

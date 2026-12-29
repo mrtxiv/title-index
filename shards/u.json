@@ -21,7 +21,12 @@
    "slug": "UC_Undercover_-_Roger_Neill",
    "title": "UC: Undercover - Roger Neill",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0280344",
+    "tmdb": 3597,
+    "tvdb": 75899,
+    "wikidata": "Q6126572"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -261,7 +266,12 @@
    "slug": "Ugliest_Girl_in_Town_(The)",
    "title": "The Ugliest Girl in Town - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0062608",
+    "tmdb": 9969,
+    "tvdb": 78634,
+    "wikidata": "Q7771042"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -276,7 +286,12 @@
    "slug": "Ugliest_Girl_in_Town_-_Ending_(The)",
    "title": "The Ugliest Girl in Town - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0062608",
+    "tmdb": 9969,
+    "tvdb": 78634,
+    "wikidata": "Q7771042"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -291,7 +306,12 @@
    "slug": "Ugly_Americans",
    "title": "Ugly Americans - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1621748",
+    "tmdb": 32351,
+    "tvdb": 150051,
+    "wikidata": "Q1004381"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -306,7 +326,12 @@
    "slug": "Ugly_Americans_-_Ending",
    "title": "Ugly Americans - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1621748",
+    "tmdb": 32351,
+    "tvdb": 150051,
+    "wikidata": "Q1004381"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -321,7 +346,12 @@
    "slug": "Ugly_Americans_-_New",
    "title": "Ugly Americans - New",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1621748",
+    "tmdb": 32351,
+    "tvdb": 150051,
+    "wikidata": "Q1004381"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -336,7 +366,12 @@
    "slug": "Ugly_Americans_-_Season_1",
    "title": "Ugly Americans - Season 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1621748",
+    "tmdb": 32351,
+    "tvdb": 150051,
+    "wikidata": "Q1004381"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -351,7 +386,12 @@
    "slug": "Ugly_Americans_-_Were_All_Living_in_America",
    "title": "Ugly Americans - Were All Living in America",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1621748",
+    "tmdb": 32351,
+    "tvdb": 150051,
+    "wikidata": "Q1004381"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -366,7 +406,12 @@
    "slug": "Ugly_Betty",
    "title": "Ugly Betty - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0805669",
+    "tmdb": 4626,
+    "tvdb": 79352,
+    "wikidata": "Q276528"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -381,7 +426,12 @@
    "slug": "Ugly_Betty_-_2",
    "title": "Ugly Betty - 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0805669",
+    "tmdb": 4626,
+    "tvdb": 79352,
+    "wikidata": "Q276528"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -396,7 +446,12 @@
    "slug": "Uh_Oh",
    "title": "Uh Oh! - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0368552",
+    "tmdb": 5699,
+    "tvdb": 287877,
+    "wikidata": "Q7877970"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -411,7 +466,12 @@
    "slug": "Uh_Oh___2003",
    "title": "Uh Oh! - 2003",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0368552",
+    "tmdb": 5699,
+    "tvdb": 287877,
+    "wikidata": "Q7877970"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -666,7 +726,12 @@
    "slug": "Ultimate_Force",
    "title": "Ultimate Force - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0334874",
+    "tmdb": 347,
+    "tvdb": 71606,
+    "wikidata": "Q2535174"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -681,7 +746,11 @@
    "slug": "Ultimate_Gamer",
    "title": "WCG Ultimate Gamer - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0458513",
+    "tmdb": 35542,
+    "wikidata": "Q7771186"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -726,7 +795,12 @@
    "slug": "Ultimate_Spider-Man_-_Main",
    "title": "Marvel's Ultimate Spider-Man - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1722512",
+    "tmdb": 34391,
+    "tvdb": 257645,
+    "wikidata": "Q401601"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -741,7 +815,12 @@
    "slug": "Ultimate_Spider_Man_-_2011_-_Ending",
    "title": "Marvel's Ultimate Spider-Man - 2011 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1722512",
+    "tmdb": 34391,
+    "tvdb": 257645,
+    "wikidata": "Q401601"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -756,7 +835,12 @@
    "slug": "Ultimate_Spider_Man___Ending",
    "title": "Marvel's Ultimate Spider-Man - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1722512",
+    "tmdb": 34391,
+    "tvdb": 257645,
+    "wikidata": "Q401601"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -771,7 +855,12 @@
    "slug": "Ultraforce",
    "title": "UltraForce - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0484812",
+    "tmdb": 29807,
+    "tvdb": 70518,
+    "wikidata": "Q4003267"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -786,7 +875,12 @@
    "slug": "Ultraforce___1995",
    "title": "UltraForce - 1995",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0484812",
+    "tmdb": 29807,
+    "tvdb": 70518,
+    "wikidata": "Q4003267"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -876,7 +970,12 @@
    "slug": "Ultraman_Gaia_-_Ending_1",
    "title": "Ultraman Gaia - Ending 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0184168",
+    "tmdb": 4426,
+    "tvdb": 449537,
+    "wikidata": "Q3275734"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -891,7 +990,12 @@
    "slug": "Ultraman_Gaia_-_Ending_2_-_Beat_On_Dream_On",
    "title": "Ultraman Gaia - Ending 2 - Beat On Dream On",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0184168",
+    "tmdb": 4426,
+    "tvdb": 449537,
+    "wikidata": "Q3275734"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -906,7 +1010,12 @@
    "slug": "Ultraman_Gaia_-_Full",
    "title": "Ultraman Gaia - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0184168",
+    "tmdb": 4426,
+    "tvdb": 449537,
+    "wikidata": "Q3275734"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -936,7 +1045,12 @@
    "slug": "Ultraman_Mebius",
    "title": "Ultraman Mebius - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1205892",
+    "tmdb": 5646,
+    "tvdb": 90261,
+    "wikidata": "Q3270546"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -981,7 +1095,12 @@
    "slug": "UltraMan_Tiga",
    "title": "UltraMan Tiga - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0182647",
+    "tmdb": 2253,
+    "tvdb": 372128,
+    "wikidata": "Q2531930"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1011,7 +1130,12 @@
    "slug": "Ulysses_31",
    "title": "Ulysses 31 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0131190",
+    "tmdb": 4025,
+    "tvdb": 72219,
+    "wikidata": "Q1637108"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1026,7 +1150,12 @@
    "slug": "Ulysses_31_-_Spanish",
    "title": "Ulysses 31 - Spanish",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0131190",
+    "tmdb": 4025,
+    "tvdb": 72219,
+    "wikidata": "Q1637108"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1041,7 +1170,12 @@
    "slug": "Ulysses_31_-_Spanish_America",
    "title": "Ulysses 31 - Spanish America",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0131190",
+    "tmdb": 4025,
+    "tvdb": 72219,
+    "wikidata": "Q1637108"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1101,7 +1235,12 @@
    "slug": "Unbreakable_Kimmy_Schmidt",
    "title": "Unbreakable Kimmy Schmidt - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3339966",
+    "tmdb": 61671,
+    "tvdb": 281593,
+    "wikidata": "Q16889037"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1116,7 +1255,12 @@
    "slug": "Unbreakable_Kimmy_Schmidt_-_Opening_-_Extended",
    "title": "Unbreakable Kimmy Schmidt - Opening - Extended",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3339966",
+    "tmdb": 61671,
+    "tvdb": 281593,
+    "wikidata": "Q16889037"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1131,7 +1275,12 @@
    "slug": "Unbreakable_Kimmy_Schmidt_-_Opening_Theme",
    "title": "Unbreakable Kimmy Schmidt - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3339966",
+    "tmdb": 61671,
+    "tvdb": 281593,
+    "wikidata": "Q16889037"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1146,7 +1295,12 @@
    "slug": "Unbreakable_Kimmy_Schmidt___Full",
    "title": "Unbreakable Kimmy Schmidt - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3339966",
+    "tmdb": 61671,
+    "tvdb": 281593,
+    "wikidata": "Q16889037"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1176,7 +1330,12 @@
    "slug": "Uncle_Crocs_Block",
    "title": "Uncle Croc's Block - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0128011",
+    "tmdb": 12743,
+    "tvdb": 341253,
+    "wikidata": "Q7882715"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1191,7 +1350,12 @@
    "slug": "Uncle_Grandpa_-_Pilot",
    "title": "Uncle Grandpa - Pilot",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3042608",
+    "tmdb": 47035,
+    "tvdb": 263941,
+    "wikidata": "Q15440507"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1206,7 +1370,12 @@
    "slug": "Uncle_Grandpa_-_Pilot_-_Ending",
    "title": "Uncle Grandpa - Pilot - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3042608",
+    "tmdb": 47035,
+    "tvdb": 263941,
+    "wikidata": "Q15440507"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1221,7 +1390,12 @@
    "slug": "Uncle_Grandpa___Uncle_Grandpa_Babies",
    "title": "Uncle Grandpa - Uncle Grandpa Babies",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3042608",
+    "tmdb": 47035,
+    "tvdb": 263941,
+    "wikidata": "Q15440507"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1236,7 +1410,12 @@
    "slug": "Undateable",
    "title": "Undateable - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2788780",
+    "tmdb": 51345,
+    "tvdb": 269618,
+    "wikidata": "Q15982347"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1251,7 +1430,12 @@
    "slug": "Undeclared",
    "title": "Undeclared - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0273028",
+    "tmdb": 3948,
+    "tvdb": 73557,
+    "wikidata": "Q463655"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1311,7 +1495,12 @@
    "slug": "Under_the_Dome",
    "title": "Under the Dome - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1553656",
+    "tmdb": 46331,
+    "tvdb": 264492,
+    "wikidata": "Q2947967"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1326,7 +1515,12 @@
    "slug": "Under_the_Dome_-_Ending",
    "title": "Under the Dome - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1553656",
+    "tmdb": 46331,
+    "tvdb": 264492,
+    "wikidata": "Q2947967"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1341,7 +1535,12 @@
    "slug": "Under_The_Dome_-_Hip_Hop_Kids",
    "title": "Under the Dome - Hip Hop Kids",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1553656",
+    "tmdb": 46331,
+    "tvdb": 264492,
+    "wikidata": "Q2947967"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1356,7 +1555,12 @@
    "slug": "Under_The_Dome_-_Inner_Ninja",
    "title": "Under the Dome - Inner Ninja",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1553656",
+    "tmdb": 46331,
+    "tvdb": 264492,
+    "wikidata": "Q2947967"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1371,7 +1575,12 @@
    "slug": "Under_The_Dome_-_It_Aint_Over",
    "title": "Under the Dome - It Aint Over",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1553656",
+    "tmdb": 46331,
+    "tvdb": 264492,
+    "wikidata": "Q2947967"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1386,7 +1595,12 @@
    "slug": "Under_The_Dome_-_The_End_of_the_World",
    "title": "Under the Dome - The End of the World",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1553656",
+    "tmdb": 46331,
+    "tvdb": 264492,
+    "wikidata": "Q2947967"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1401,7 +1615,12 @@
    "slug": "Under_The_Dome_-_Wait",
    "title": "Under the Dome - Wait",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1553656",
+    "tmdb": 46331,
+    "tvdb": 264492,
+    "wikidata": "Q2947967"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1416,7 +1635,12 @@
    "slug": "Under_the_Umbrella_Tree",
    "title": "Under the Umbrella Tree - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0302203",
+    "tmdb": 2708,
+    "tvdb": 70654,
+    "wikidata": "Q7883416"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1431,7 +1655,12 @@
    "slug": "Underbelly",
    "title": "Underbelly - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1119176",
+    "tmdb": 13796,
+    "tvdb": 81346,
+    "wikidata": "Q14848728"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1476,7 +1705,12 @@
    "slug": "Undercovers_-_Season_1",
    "title": "Undercovers - Season 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1568769",
+    "tmdb": 31865,
+    "tvdb": 160851,
+    "wikidata": "Q1658062"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1581,7 +1815,12 @@
    "slug": "Undergrads",
    "title": "Undergrads - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0292861",
+    "tmdb": 3547,
+    "tvdb": 76776,
+    "wikidata": "Q2390062"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1596,7 +1835,12 @@
    "slug": "Undersea_World_of_Jacques_Cousteau_(The)",
    "title": "The Undersea World of Jacques Cousteau - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0192937",
+    "tmdb": 44103,
+    "tvdb": 186581,
+    "wikidata": "Q11882086"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1611,7 +1855,12 @@
    "slug": "Undersea_World_Of_Jacques_Cousteau_-_Trailer_(The)",
    "title": "The Undersea World of Jacques Cousteau - Trailer",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0192937",
+    "tmdb": 44103,
+    "tvdb": 186581,
+    "wikidata": "Q11882086"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1641,7 +1890,12 @@
    "slug": "Unfabulous",
    "title": "Unfabulous - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0416435",
+    "tmdb": 2967,
+    "tvdb": 74706,
+    "wikidata": "Q745464"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1656,7 +1910,12 @@
    "slug": "Unfabulous_-_Ending",
    "title": "Unfabulous - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0416435",
+    "tmdb": 2967,
+    "tvdb": 74706,
+    "wikidata": "Q745464"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1671,7 +1930,12 @@
    "slug": "Unforgettable",
    "title": "The Unforgettable... - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1842530",
+    "tmdb": 39276,
+    "tvdb": 248861,
+    "wikidata": "Q590572"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1701,7 +1965,12 @@
    "slug": "Unhappily_Ever_After",
    "title": "Unhappily Ever After - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112206",
+    "tmdb": 6515,
+    "tvdb": 77604,
+    "wikidata": "Q759477"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1731,7 +2000,12 @@
    "slug": "Union_Pacific",
    "title": "Union Pacific - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051325",
+    "tmdb": 6841,
+    "tvdb": 70384,
+    "wikidata": "Q7885889"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1746,7 +2020,12 @@
    "slug": "Union_Pacific_-_Ending",
    "title": "Union Pacific - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051325",
+    "tmdb": 6841,
+    "tvdb": 70384,
+    "wikidata": "Q7885889"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1761,7 +2040,12 @@
    "slug": "Unit",
    "title": "The Unit - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0460690",
+    "tmdb": 2321,
+    "tvdb": 75707,
+    "wikidata": "Q676544"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1776,7 +2060,12 @@
    "slug": "Unit_(The)",
    "title": "The Unit - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0460690",
+    "tmdb": 2321,
+    "tvdb": 75707,
+    "wikidata": "Q676544"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1791,7 +2080,12 @@
    "slug": "Unit_-_2",
    "title": "The Unit - 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0460690",
+    "tmdb": 2321,
+    "tvdb": 75707,
+    "wikidata": "Q676544"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1806,7 +2100,12 @@
    "slug": "Unit_-_2006_-_Extended_Version_(The)",
    "title": "The Unit - 2006 - Extended Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0460690",
+    "tmdb": 2321,
+    "tvdb": 75707,
+    "wikidata": "Q676544"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1821,7 +2120,12 @@
    "slug": "Unit_-_2007_(The)",
    "title": "The Unit - 2007",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0460690",
+    "tmdb": 2321,
+    "tvdb": 75707,
+    "wikidata": "Q676544"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1836,7 +2140,12 @@
    "slug": "Unit_-_Extended_Remix_(The)",
    "title": "The Unit - Extended Remix",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0460690",
+    "tmdb": 2321,
+    "tvdb": 75707,
+    "wikidata": "Q676544"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1911,7 +2220,12 @@
    "slug": "United_States_of_Tara",
    "title": "United States of Tara - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1001482",
+    "tmdb": 7097,
+    "tvdb": 83463,
+    "wikidata": "Q1247235"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1926,7 +2240,12 @@
    "slug": "United_States_Steel_Hour_(The)",
    "title": "The United States Steel Hour - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0045449",
+    "tmdb": 12450,
+    "tvdb": 78415,
+    "wikidata": "Q1930063"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2181,7 +2500,12 @@
    "slug": "Universe_(The)",
    "title": "The Universe - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1051155",
+    "tmdb": 2622,
+    "tvdb": 80198,
+    "wikidata": "Q626953"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2196,7 +2520,12 @@
    "slug": "University_Challenge",
    "title": "University Challenge - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0177465",
+    "tmdb": 5266,
+    "tvdb": 72746,
+    "wikidata": "Q287137"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2211,7 +2540,12 @@
    "slug": "University_Challenge_-_1962",
    "title": "University Challenge - 1962",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0177465",
+    "tmdb": 5266,
+    "tvdb": 72746,
+    "wikidata": "Q287137"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2226,7 +2560,12 @@
    "slug": "University_Challenge_-_2",
    "title": "University Challenge - 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0177465",
+    "tmdb": 5266,
+    "tvdb": 72746,
+    "wikidata": "Q287137"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2241,7 +2580,12 @@
    "slug": "University_Challenge_-_Funky",
    "title": "University Challenge - Funky",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0177465",
+    "tmdb": 5266,
+    "tvdb": 72746,
+    "wikidata": "Q287137"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2256,7 +2600,12 @@
    "slug": "University_Challenge_-_Original",
    "title": "University Challenge - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0177465",
+    "tmdb": 5266,
+    "tvdb": 72746,
+    "wikidata": "Q287137"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2271,7 +2620,12 @@
    "slug": "Unnatural_History",
    "title": "Unnatural History - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1494829",
+    "tmdb": 32616,
+    "tvdb": 168591,
+    "wikidata": "Q323818"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2286,7 +2640,12 @@
    "slug": "Unnatural_History_-_Intro",
    "title": "Unnatural History - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1494829",
+    "tmdb": 32616,
+    "tvdb": 168591,
+    "wikidata": "Q323818"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2316,7 +2675,12 @@
    "slug": "Unreal",
    "title": "UnREAL - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3314218",
+    "tmdb": 62335,
+    "tvdb": 278264,
+    "wikidata": "Q15724865"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2331,7 +2695,12 @@
    "slug": "Unsolved_History",
    "title": "Unsolved History - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0357400",
+    "tmdb": 15725,
+    "tvdb": 73482,
+    "wikidata": "Q7897480"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2346,7 +2715,12 @@
    "slug": "Unsolved_History_-_Ending",
    "title": "Unsolved History - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0357400",
+    "tmdb": 15725,
+    "tvdb": 73482,
+    "wikidata": "Q7897480"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2466,7 +2840,12 @@
    "slug": "Unstable_-_Opening_Theme",
    "title": "Unstable - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt19394168",
+    "tmdb": 219788,
+    "tvdb": 418721,
+    "wikidata": "Q116814673"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2481,7 +2860,12 @@
    "slug": "Unsub",
    "title": "Unsub - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0096720",
+    "tmdb": 14244,
+    "tvdb": 70519,
+    "wikidata": "Q3697196"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2496,7 +2880,10 @@
    "slug": "Untamed_World_-_1970s_-_Ending",
    "title": "Untamed World - 1970s - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0063964",
+    "wikidata": "Q42377044"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2511,7 +2898,10 @@
    "slug": "Untamed_World_-_Ending",
    "title": "Untamed World - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0063964",
+    "wikidata": "Q42377044"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2676,7 +3066,12 @@
    "slug": "Unusuals",
    "title": "The Unusuals - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1240976",
+    "tmdb": 17385,
+    "tvdb": 83661,
+    "wikidata": "Q1139660"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2691,7 +3086,12 @@
    "slug": "Unwrapped",
    "title": "Unwrapped - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0331800",
+    "tmdb": 8862,
+    "tvdb": 71142,
+    "wikidata": "Q7897841"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2721,7 +3121,12 @@
    "slug": "Up_All_Night",
    "title": "Up All Night - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1843323",
+    "tmdb": 39354,
+    "tvdb": 248943,
+    "wikidata": "Q1806765"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2736,7 +3141,12 @@
    "slug": "Up_All_Night_-_Music",
    "title": "Up All Night - Music",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1843323",
+    "tmdb": 39354,
+    "tvdb": 248943,
+    "wikidata": "Q1806765"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2751,7 +3161,12 @@
    "slug": "Up_Pompeii",
    "title": "Up Pompeii! - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0125650",
+    "tmdb": 2021,
+    "tvdb": 76162,
+    "wikidata": "Q7897988"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2781,7 +3196,12 @@
    "slug": "Upper_Hand_(The)",
    "title": "The Upper Hand - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098939",
+    "tmdb": 2272,
+    "tvdb": 76341,
+    "wikidata": "Q7771784"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2796,7 +3216,12 @@
    "slug": "Upper_Hand_-_Ending_(The)",
    "title": "The Upper Hand - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098939",
+    "tmdb": 2272,
+    "tvdb": 76341,
+    "wikidata": "Q7771784"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2826,7 +3251,12 @@
    "slug": "Upright_Citizens_Brigade",
    "title": "Upright Citizens Brigade - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0167739",
+    "tmdb": 5396,
+    "tvdb": 76823,
+    "wikidata": "Q23001879"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2841,7 +3271,12 @@
    "slug": "Upside_Down_Show_(The)",
    "title": "The Upside Down Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0819085",
+    "tmdb": 10676,
+    "tvdb": 85125,
+    "wikidata": "Q7771795"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2856,7 +3291,12 @@
    "slug": "Upstairs_Downstairs",
    "title": "Upstairs, Downstairs - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0066722",
+    "tmdb": 492,
+    "tvdb": 71000,
+    "wikidata": "Q1168760"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2871,7 +3311,12 @@
    "slug": "Upstairs_Downstairs_-_Close",
    "title": "Upstairs, Downstairs - Close",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0066722",
+    "tmdb": 492,
+    "tvdb": 71000,
+    "wikidata": "Q1168760"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2886,7 +3331,12 @@
    "slug": "Upstairs_Downstairs_-_Intro",
    "title": "Upstairs, Downstairs - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0066722",
+    "tmdb": 492,
+    "tvdb": 71000,
+    "wikidata": "Q1168760"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2901,7 +3351,12 @@
    "slug": "Urban_Angel",
    "title": "Urban Angel - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0101230",
+    "tmdb": 29608,
+    "tvdb": 75447,
+    "wikidata": "Q7899847"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3006,7 +3461,12 @@
    "slug": "USA_High",
    "title": "USA High - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0118500",
+    "tmdb": 1792,
+    "tvdb": 70658,
+    "wikidata": "Q685679"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3021,7 +3481,12 @@
    "slug": "Uta_no_Prince-sama_-_Brand_New_Melody",
    "title": "Uta no Prince Sama - Brand New Melody",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2362887",
+    "tmdb": 46095,
+    "tvdb": 250070,
+    "wikidata": "Q66366745"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3036,7 +3501,12 @@
    "slug": "Uta_no_Prince-sama_-_Brand_New_Melody_-_Instrumental",
    "title": "Uta no Prince Sama - Brand New Melody - Instrumental",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2362887",
+    "tmdb": 46095,
+    "tvdb": 250070,
+    "wikidata": "Q66366745"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3051,7 +3521,12 @@
    "slug": "Uta_no_Prince-sama_-_Dear_-_Burning_My_Lady",
    "title": "Uta no Prince Sama - Dear - Burning My Lady",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2362887",
+    "tmdb": 46095,
+    "tvdb": 250070,
+    "wikidata": "Q66366745"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3066,7 +3541,12 @@
    "slug": "Uta_no_Prince-sama_-_Ending",
    "title": "Uta no Prince Sama - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2362887",
+    "tmdb": 46095,
+    "tvdb": 250070,
+    "wikidata": "Q66366745"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3081,7 +3561,12 @@
    "slug": "Uta_no_Prince-sama_-_Ending_-_Full",
    "title": "Uta no Prince Sama - Ending - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2362887",
+    "tmdb": 46095,
+    "tvdb": 250070,
+    "wikidata": "Q66366745"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3096,7 +3581,12 @@
    "slug": "Uta_no_Prince-sama_-_Knocking_on_the_Mind",
    "title": "Uta no Prince Sama - Knocking on the Mind",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2362887",
+    "tmdb": 46095,
+    "tvdb": 250070,
+    "wikidata": "Q66366745"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3111,7 +3601,12 @@
    "slug": "Uta_no_Prince-sama_-_Knocking_on_the_Mind_-_Instrumental",
    "title": "Uta no Prince Sama - Knocking on the Mind - Instrumental",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2362887",
+    "tmdb": 46095,
+    "tvdb": 250070,
+    "wikidata": "Q66366745"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3126,7 +3621,12 @@
    "slug": "Uta_no_Prince-sama_-_Maji_Love",
    "title": "Uta no Prince Sama - Maji Love",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2362887",
+    "tmdb": 46095,
+    "tvdb": 250070,
+    "wikidata": "Q66366745"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3141,7 +3641,12 @@
    "slug": "Uta_no_Prince-sama_-_Maji_LOVE_-_Instrumental",
    "title": "Uta no Prince Sama - Maji LOVE - Instrumental",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2362887",
+    "tmdb": 46095,
+    "tvdb": 250070,
+    "wikidata": "Q66366745"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3156,7 +3661,12 @@
    "slug": "Uta_no_Prince-sama_-_Maji_LOVE_1000",
    "title": "Uta no Prince Sama - Maji LOVE 1000",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2362887",
+    "tmdb": 46095,
+    "tvdb": 250070,
+    "wikidata": "Q66366745"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3171,7 +3681,12 @@
    "slug": "Uta_no_Prince-sama_-_Most_Fortissimo",
    "title": "Uta no Prince Sama - Most Fortissimo",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2362887",
+    "tmdb": 46095,
+    "tvdb": 250070,
+    "wikidata": "Q66366745"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3186,7 +3701,12 @@
    "slug": "Uta_no_Prince-sama_-_Most_Fortissimo_-_Instrumental",
    "title": "Uta no Prince Sama - Most Fortissimo - Instrumental",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2362887",
+    "tmdb": 46095,
+    "tvdb": 250070,
+    "wikidata": "Q66366745"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3201,7 +3721,12 @@
    "slug": "Uta_no_Prince-sama_-_My_Sweetest_Love",
    "title": "Uta no Prince Sama - My Sweetest Love",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2362887",
+    "tmdb": 46095,
+    "tvdb": 250070,
+    "wikidata": "Q66366745"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3216,7 +3741,12 @@
    "slug": "Uta_no_Prince-sama_-_Over_the_Rainbow_-_Instrumental",
    "title": "Uta no Prince Sama - Over the Rainbow - Instrumental",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2362887",
+    "tmdb": 46095,
+    "tvdb": 250070,
+    "wikidata": "Q66366745"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3231,7 +3761,12 @@
    "slug": "Uta_no_Prince-sama_-_Sekai_No_Hate_Made_Believe_Heart",
    "title": "Uta no Prince Sama - Sekai No Hate Made Believe Heart",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2362887",
+    "tmdb": 46095,
+    "tvdb": 250070,
+    "wikidata": "Q66366745"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3246,7 +3781,12 @@
    "slug": "Uta_no_Prince-sama_-_Sekai_No_Hate_Made_Believe_Heart_-_Instrumental",
    "title": "Uta no Prince Sama - Sekai No Hate Made Believe Heart - Instrumental",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2362887",
+    "tmdb": 46095,
+    "tvdb": 250070,
+    "wikidata": "Q66366745"
+   },
    "sources": [
     {
      "provider": "televisiontunes",

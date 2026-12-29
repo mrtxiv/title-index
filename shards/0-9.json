@@ -126,7 +126,12 @@
    "slug": "009-1",
    "title": "009-1 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1025104",
+    "tmdb": 34835,
+    "tvdb": 80814,
+    "wikidata": "Q136099096"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -141,7 +146,12 @@
    "slug": "009-1_-_Closing_Mix",
    "title": "009-1 - Closing Mix",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1025104",
+    "tmdb": 34835,
+    "tvdb": 80814,
+    "wikidata": "Q136099096"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -156,7 +166,12 @@
    "slug": "009-1_-_Suddenly_Last_Night",
    "title": "009-1 - Suddenly Last Night",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1025104",
+    "tmdb": 34835,
+    "tvdb": 80814,
+    "wikidata": "Q136099096"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -171,7 +186,12 @@
    "slug": "07_Ghost",
    "title": "07-Ghost - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1424033",
+    "tmdb": 21855,
+    "tvdb": 88651,
+    "wikidata": "Q104218124"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -186,7 +206,11 @@
    "slug": "1.98_Beauty_Show_(The)",
    "title": "The 1.98 Beauty Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0076971",
+    "tmdb": 5538,
+    "wikidata": "Q7711685"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -291,7 +315,12 @@
    "slug": "1000_Heartbeats",
    "title": "1000 Heartbeats - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt5270484",
+    "tmdb": 286044,
+    "tvdb": 316159,
+    "wikidata": "Q17508207"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -441,7 +470,12 @@
    "slug": "1000_Ways_To_Die",
    "title": "1000 Ways to Die - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1105711",
+    "tmdb": 15826,
+    "tvdb": 82083,
+    "wikidata": "Q27261"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -456,7 +490,12 @@
    "slug": "100_(The)",
    "title": "The 100 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2661044",
+    "tmdb": 48866,
+    "tvdb": 268592,
+    "wikidata": "Q13098946"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -471,7 +510,12 @@
    "slug": "100_-_All_The_Pretty_Horses_(The)",
    "title": "The 100 - All The Pretty Horses",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2661044",
+    "tmdb": 48866,
+    "tvdb": 268592,
+    "wikidata": "Q13098946"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -486,7 +530,12 @@
    "slug": "100_-_Exit_Music_(The)",
    "title": "The 100 - Exit Music",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2661044",
+    "tmdb": 48866,
+    "tvdb": 268592,
+    "wikidata": "Q13098946"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -501,7 +550,12 @@
    "slug": "100_-_For_My_Help_(The)",
    "title": "The 100 - For My Help",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2661044",
+    "tmdb": 48866,
+    "tvdb": 268592,
+    "wikidata": "Q13098946"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -516,7 +570,12 @@
    "slug": "100_-_I_Cant_Pretend_(The)",
    "title": "The 100 - I Cant Pretend",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2661044",
+    "tmdb": 48866,
+    "tvdb": 268592,
+    "wikidata": "Q13098946"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -531,7 +590,12 @@
    "slug": "100_-_Kettering_(The)",
    "title": "The 100 - Kettering",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2661044",
+    "tmdb": 48866,
+    "tvdb": 268592,
+    "wikidata": "Q13098946"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -546,7 +610,12 @@
    "slug": "100_-_Promise_(The)",
    "title": "The 100 - Promise",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2661044",
+    "tmdb": 48866,
+    "tvdb": 268592,
+    "wikidata": "Q13098946"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -561,7 +630,12 @@
    "slug": "100_-_The_Other_Side_(The)",
    "title": "The 100 - The Other Side",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2661044",
+    "tmdb": 48866,
+    "tvdb": 268592,
+    "wikidata": "Q13098946"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -576,7 +650,12 @@
    "slug": "100_-_The_Waves_Have_Come_(The)",
    "title": "The 100 - The Waves Have Come",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2661044",
+    "tmdb": 48866,
+    "tvdb": 268592,
+    "wikidata": "Q13098946"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -591,7 +670,12 @@
    "slug": "100_-_When_A_Fire_Starts_To_Burn_(The)",
    "title": "The 100 - When A Fire Starts To Burn",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2661044",
+    "tmdb": 48866,
+    "tvdb": 268592,
+    "wikidata": "Q13098946"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -606,7 +690,12 @@
    "slug": "100__-_We_Come_Running_(The)",
    "title": "The 100 - We Come Running",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2661044",
+    "tmdb": 48866,
+    "tvdb": 268592,
+    "wikidata": "Q13098946"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -621,7 +710,12 @@
    "slug": "100_Code",
    "title": "100 Code - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3515512",
+    "tmdb": 62146,
+    "tvdb": 286193,
+    "wikidata": "Q21072431"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -636,7 +730,12 @@
    "slug": "100_Questions",
    "title": "100 Questions - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1441093",
+    "tmdb": 18469,
+    "tvdb": 94581,
+    "wikidata": "Q2806676"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -651,7 +750,12 @@
    "slug": "101_Dalmatians_The_Series",
    "title": "101 Dalmatians: The Series - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0144700",
+    "tmdb": 2198,
+    "tvdb": 73719,
+    "wikidata": "Q165515"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -681,7 +785,11 @@
    "slug": "101_Ways_To_Leave_A_Gameshow",
    "title": "101 Ways to Leave a Gameshow - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1702030",
+    "tmdb": 33096,
+    "wikidata": "Q4546337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -696,7 +804,11 @@
    "slug": "101_Ways_To_Leave_a_Gameshow_-_Short",
    "title": "101 Ways to Leave a Gameshow - Short",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1702030",
+    "tmdb": 33096,
+    "wikidata": "Q4546337"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -711,7 +823,12 @@
    "slug": "10_Items_or_Less_-_2006",
    "title": "10 Items or Less - 2006",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0826254",
+    "tmdb": 4892,
+    "tvdb": 79599,
+    "wikidata": "Q3281226"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -726,7 +843,12 @@
    "slug": "10_Items_or_Less_-_2008",
    "title": "10 Items or Less - 2008",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0826254",
+    "tmdb": 4892,
+    "tvdb": 79599,
+    "wikidata": "Q3281226"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -801,7 +923,12 @@
    "slug": "11_22_63",
    "title": "11.22.63 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2879552",
+    "tmdb": 64464,
+    "tvdb": 301824,
+    "wikidata": "Q21528692"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -816,7 +943,12 @@
    "slug": "11_22_63___Full",
    "title": "11.22.63 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2879552",
+    "tmdb": 64464,
+    "tvdb": 301824,
+    "wikidata": "Q21528692"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -861,7 +993,12 @@
    "slug": "12_Monkeys___The_Series",
    "title": "12 Monkeys - The Series",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3148266",
+    "tmdb": 60948,
+    "tvdb": 272644,
+    "wikidata": "Q18421127"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -966,7 +1103,12 @@
    "slug": "15_Love",
    "title": "15/Love - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0377134",
+    "tmdb": 2200,
+    "tvdb": 72941,
+    "wikidata": "Q777734"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -996,7 +1138,12 @@
    "slug": "1600_Penn",
    "title": "1600 Penn - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2266639",
+    "tmdb": 43243,
+    "tvdb": 259016,
+    "wikidata": "Q80217"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1026,7 +1173,12 @@
    "slug": "1883_-_Opening_Theme",
    "title": "1883 - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt13991232",
+    "tmdb": 118357,
+    "tvdb": 396390,
+    "wikidata": "Q110124251"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1041,7 +1193,12 @@
    "slug": "18_to_Life",
    "title": "18 to Life - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1411254",
+    "tmdb": 31489,
+    "tvdb": 132781,
+    "wikidata": "Q204536"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1056,7 +1213,12 @@
    "slug": "18_Wheels_of_Justice",
    "title": "18 Wheels of Justice - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0221728",
+    "tmdb": 25405,
+    "tvdb": 71937,
+    "wikidata": "Q3210107"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1071,7 +1233,12 @@
    "slug": "18_Wheels_of_Justice_-_Ending",
    "title": "18 Wheels of Justice - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0221728",
+    "tmdb": 25405,
+    "tvdb": 71937,
+    "wikidata": "Q3210107"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1131,7 +1298,12 @@
    "slug": "1923_-_Opening_Theme",
    "title": "1923 - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt18335752",
+    "tmdb": 157744,
+    "tvdb": 416491,
+    "wikidata": "Q112862420"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1221,7 +1393,10 @@
    "slug": "1_Vs._100_-_Main",
    "title": "1 vs. 100 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 60016,
+    "wikidata": "Q160896"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1236,7 +1411,10 @@
    "slug": "1_VS_100_-_Full",
    "title": "1 vs. 100 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 60016,
+    "wikidata": "Q160896"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1251,7 +1429,10 @@
    "slug": "1_vs_100_-_Main",
    "title": "1 vs. 100 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 60016,
+    "wikidata": "Q160896"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1266,7 +1447,10 @@
    "slug": "1_vs_100_-_Mob_Lock-in_Cue",
    "title": "1 vs. 100 - Mob Lock-in Cue",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 60016,
+    "wikidata": "Q160896"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1281,7 +1465,10 @@
    "slug": "1_vs_100_-_Unknown_Cue",
    "title": "1 vs. 100 - Unknown Cue",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 60016,
+    "wikidata": "Q160896"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1416,7 +1603,12 @@
    "slug": "2000_Malibu_Road",
    "title": "2000 Malibu Road - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0103346",
+    "tmdb": 9761,
+    "tvdb": 77348,
+    "wikidata": "Q211184"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1506,7 +1698,11 @@
    "slug": "20_Minute_Workout",
    "title": "20 Minute Workout - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0300709",
+    "tmdb": 12913,
+    "wikidata": "Q4630590"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1521,7 +1717,12 @@
    "slug": "20th_Century_(The)",
    "title": "Mark Lamarr Leaving the 20th Century - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0050072",
+    "tmdb": 19194,
+    "tvdb": 405364,
+    "wikidata": "Q7711830"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1536,7 +1737,12 @@
    "slug": "20th_Century_-_Ending_(The)",
    "title": "Mark Lamarr Leaving the 20th Century - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0050072",
+    "tmdb": 19194,
+    "tvdb": 405364,
+    "wikidata": "Q7711830"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1821,7 +2027,12 @@
    "slug": "21_Jump_Street",
    "title": "21 Jump Street - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0092312",
+    "tmdb": 1486,
+    "tvdb": 77585,
+    "wikidata": "Q214016"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1836,7 +2047,12 @@
    "slug": "21_Jump_Street_-_CD_Version",
    "title": "21 Jump Street - CD Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0092312",
+    "tmdb": 1486,
+    "tvdb": 77585,
+    "wikidata": "Q214016"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1851,7 +2067,12 @@
    "slug": "21_Jump_Street_-_Version_1",
    "title": "21 Jump Street - Version 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0092312",
+    "tmdb": 1486,
+    "tvdb": 77585,
+    "wikidata": "Q214016"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1866,7 +2087,12 @@
    "slug": "21_Jump_Street_-_Version_1_-_Closing",
    "title": "21 Jump Street - Version 1 - Closing",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0092312",
+    "tmdb": 1486,
+    "tvdb": 77585,
+    "wikidata": "Q214016"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1881,7 +2107,12 @@
    "slug": "21_Jump_Street_-_Version_2",
    "title": "21 Jump Street - Version 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0092312",
+    "tmdb": 1486,
+    "tvdb": 77585,
+    "wikidata": "Q214016"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1896,7 +2127,12 @@
    "slug": "21_Jump_Street_-_Version_2_-_Closing",
    "title": "21 Jump Street - Version 2 - Closing",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0092312",
+    "tmdb": 1486,
+    "tvdb": 77585,
+    "wikidata": "Q214016"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1911,7 +2147,10 @@
    "slug": "21st_Century",
    "title": "Love in the 21st Century - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0287889",
+    "wikidata": "Q132996768"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1941,7 +2180,12 @@
    "slug": "227",
    "title": "227 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088470",
+    "tmdb": 1938,
+    "tvdb": 77864,
+    "wikidata": "Q1248238"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1956,7 +2200,12 @@
    "slug": "227_-_Ending",
    "title": "227 - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0088470",
+    "tmdb": 1938,
+    "tvdb": 77864,
+    "wikidata": "Q1248238"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1971,7 +2220,12 @@
    "slug": "24",
    "title": "24 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0285331",
+    "tmdb": 1973,
+    "tvdb": 76290,
+    "wikidata": "Q56194"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1986,7 +2240,12 @@
    "slug": "240_Robert",
    "title": "240-Robert - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078558",
+    "tmdb": 3761,
+    "tvdb": 71213,
+    "wikidata": "Q3598220"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2001,7 +2260,12 @@
    "slug": "240_Robert_-_Ending",
    "title": "240-Robert - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078558",
+    "tmdb": 3761,
+    "tvdb": 71213,
+    "wikidata": "Q3598220"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2016,7 +2280,12 @@
    "slug": "24_(Premiere_Episode)",
    "title": "24 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0285331",
+    "tmdb": 1973,
+    "tvdb": 76290,
+    "wikidata": "Q56194"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2031,7 +2300,12 @@
    "slug": "24_-_Clock_Effect",
    "title": "24 - Clock Effect",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0285331",
+    "tmdb": 1973,
+    "tvdb": 76290,
+    "wikidata": "Q56194"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2046,7 +2320,12 @@
    "slug": "24_-_Collettes_Arrest",
    "title": "24 - Collettes Arrest",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0285331",
+    "tmdb": 1973,
+    "tvdb": 76290,
+    "wikidata": "Q56194"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2061,7 +2340,12 @@
    "slug": "24_-_CTU_Phone_Ring",
    "title": "24 - CTU Phone Ring",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0285331",
+    "tmdb": 1973,
+    "tvdb": 76290,
+    "wikidata": "Q56194"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2076,7 +2360,12 @@
    "slug": "24_-_Ending",
    "title": "24 - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0285331",
+    "tmdb": 1973,
+    "tvdb": 76290,
+    "wikidata": "Q56194"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2091,7 +2380,12 @@
    "slug": "24_-_Extended_Version",
    "title": "24 - Extended Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0285331",
+    "tmdb": 1973,
+    "tvdb": 76290,
+    "wikidata": "Q56194"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2106,7 +2400,12 @@
    "slug": "24_-_Full_Orchestra",
    "title": "24 - Full Orchestra",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0285331",
+    "tmdb": 1973,
+    "tvdb": 76290,
+    "wikidata": "Q56194"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2121,7 +2420,12 @@
    "slug": "24_-_Jacks_Humanity",
    "title": "24 - Jacks Humanity",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0285331",
+    "tmdb": 1973,
+    "tvdb": 76290,
+    "wikidata": "Q56194"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2136,7 +2440,12 @@
    "slug": "24_-_The_Following_Takes_Place_Between",
    "title": "24 - The Following Takes Place Between",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0285331",
+    "tmdb": 1973,
+    "tvdb": 76290,
+    "wikidata": "Q56194"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2151,7 +2460,12 @@
    "slug": "24_-_Version_2",
    "title": "24 - Version 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0285331",
+    "tmdb": 1973,
+    "tvdb": 76290,
+    "wikidata": "Q56194"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2256,7 +2570,12 @@
    "slug": "26_Men",
    "title": "26 Men - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0049991",
+    "tmdb": 17555,
+    "tvdb": 77519,
+    "wikidata": "Q3598420"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2271,7 +2590,12 @@
    "slug": "26_Men_-_CD_Version",
    "title": "26 Men - CD Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0049991",
+    "tmdb": 17555,
+    "tvdb": 77519,
+    "wikidata": "Q3598420"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2286,7 +2610,12 @@
    "slug": "26_Men_-_Ending",
    "title": "26 Men - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0049991",
+    "tmdb": 17555,
+    "tvdb": 77519,
+    "wikidata": "Q3598420"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2316,7 +2645,12 @@
    "slug": "2_Broke_Girls",
    "title": "2 Broke Girls - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1845307",
+    "tmdb": 39340,
+    "tvdb": 248741,
+    "wikidata": "Q32488"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2331,7 +2665,12 @@
    "slug": "2_Broke_Girls_-_Full",
    "title": "2 Broke Girls - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1845307",
+    "tmdb": 39340,
+    "tvdb": 248741,
+    "wikidata": "Q32488"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2346,7 +2685,12 @@
    "slug": "2_Broke_Girls__-_Full",
    "title": "2 Broke Girls - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1845307",
+    "tmdb": 39340,
+    "tvdb": 248741,
+    "wikidata": "Q32488"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2361,7 +2705,10 @@
    "slug": "2_Minute_Drill",
    "title": "Hurry-up offense - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0273327",
+    "wikidata": "Q4633350"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2421,7 +2768,12 @@
    "slug": "2_Stupid_Dogs",
    "title": "2 Stupid Dogs - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0105928",
+    "tmdb": 1916,
+    "tvdb": 76297,
+    "wikidata": "Q657305"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2436,7 +2788,12 @@
    "slug": "2_Stupid_Dogs_-_Ending",
    "title": "2 Stupid Dogs - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0105928",
+    "tmdb": 1916,
+    "tvdb": 76297,
+    "wikidata": "Q657305"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2451,7 +2808,12 @@
    "slug": "2_Stupid_Dogs_-_Outro",
    "title": "2 Stupid Dogs - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0105928",
+    "tmdb": 1916,
+    "tvdb": 76297,
+    "wikidata": "Q657305"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2466,7 +2828,12 @@
    "slug": "2DTV_-_Series_3-5",
    "title": "2DTV - Series 3-5",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0298617",
+    "tmdb": 1852,
+    "tvdb": 77935,
+    "wikidata": "Q4633087"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2481,7 +2848,12 @@
    "slug": "2point4_Children",
    "title": "2point4 Children - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0101032",
+    "tmdb": 2704,
+    "tvdb": 76760,
+    "wikidata": "Q4633989"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2526,7 +2898,12 @@
    "slug": "3-2-1",
    "title": "3-2-1 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0127369",
+    "tmdb": 2572,
+    "tvdb": 76004,
+    "wikidata": "Q4634102"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2541,7 +2918,12 @@
    "slug": "3-2-1_Contact",
    "title": "3-2-1 Contact - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0190169",
+    "tmdb": 3131,
+    "tvdb": 73584,
+    "wikidata": "Q2903687"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2556,7 +2938,12 @@
    "slug": "3-2-1_Contact_-_1980",
    "title": "3-2-1 Contact - 1980",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0190169",
+    "tmdb": 3131,
+    "tvdb": 73584,
+    "wikidata": "Q2903687"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2571,7 +2958,12 @@
    "slug": "3-2-1_Contact_-_1983-1986",
    "title": "3-2-1 Contact - 1983-1986",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0190169",
+    "tmdb": 3131,
+    "tvdb": 73584,
+    "wikidata": "Q2903687"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2586,7 +2978,12 @@
    "slug": "3-2-1_Contact_-_1983-1986_-_Extended",
    "title": "3-2-1 Contact - 1983-1986 - Exteneded",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0190169",
+    "tmdb": 3131,
+    "tvdb": 73584,
+    "wikidata": "Q2903687"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2601,7 +2998,12 @@
    "slug": "3-2-1_Contact_-_1983-1986_-_Exteneded",
    "title": "3-2-1 Contact - 1983-1986 - Exteneded",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0190169",
+    "tmdb": 3131,
+    "tvdb": 73584,
+    "wikidata": "Q2903687"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2616,7 +3018,12 @@
    "slug": "3-2-1_Contact_-_1987-1988",
    "title": "3-2-1 Contact - 1987-1988",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0190169",
+    "tmdb": 3131,
+    "tvdb": 73584,
+    "wikidata": "Q2903687"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2631,7 +3038,12 @@
    "slug": "3-2-1_Contact_-_1987_Version",
    "title": "3-2-1 Contact - 1987 Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0190169",
+    "tmdb": 3131,
+    "tvdb": 73584,
+    "wikidata": "Q2903687"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2661,7 +3073,12 @@
    "slug": "30_Minute_Meals",
    "title": "30 Minute Meals - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0337534",
+    "tmdb": 2123,
+    "tvdb": 73246,
+    "wikidata": "Q4634510"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2676,7 +3093,12 @@
    "slug": "30_Rock",
    "title": "30 Rock - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0496424",
+    "tmdb": 4608,
+    "tvdb": 79488,
+    "wikidata": "Q189350"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2751,7 +3173,12 @@
    "slug": "3_Body_Problem_-_Opening_-_Extended",
    "title": "3 Body Problem - Opening - Extended",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt13016388",
+    "tmdb": 108545,
+    "tvdb": 411959,
+    "wikidata": "Q110652727"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2766,7 +3193,12 @@
    "slug": "3_Body_Problem_-_Opening_Theme",
    "title": "3 Body Problem - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt13016388",
+    "tmdb": 108545,
+    "tvdb": 411959,
+    "wikidata": "Q110652727"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2781,7 +3213,12 @@
    "slug": "3_LBS",
    "title": "3 lbs. - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0775558",
+    "tmdb": 3239,
+    "tvdb": 75555,
+    "wikidata": "Q551602"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2811,7 +3248,12 @@
    "slug": "3_South",
    "title": "3-South - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0338684",
+    "tmdb": 612,
+    "tvdb": 71712,
+    "wikidata": "Q2815986"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2856,7 +3298,12 @@
    "slug": "3rd_and_Bird",
    "title": "3rd & Bird - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1601975",
+    "tmdb": 17565,
+    "tvdb": 112041,
+    "wikidata": "Q3599015"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2871,7 +3318,12 @@
    "slug": "3rd_Rock_From_the_Sun",
    "title": "3rd Rock from the Sun - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115082",
+    "tmdb": 155,
+    "tvdb": 72389,
+    "wikidata": "Q870490"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2886,7 +3338,12 @@
    "slug": "3rd_Rock_from_the_Sun_-_1st_Version",
    "title": "3rd Rock from the Sun - 1st Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115082",
+    "tmdb": 155,
+    "tvdb": 72389,
+    "wikidata": "Q870490"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2901,7 +3358,12 @@
    "slug": "3rd_Rock_from_The_Sun_-_2000",
    "title": "3rd Rock from the Sun - 2000",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115082",
+    "tmdb": 155,
+    "tvdb": 72389,
+    "wikidata": "Q870490"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2916,7 +3378,12 @@
    "slug": "3rd_Rock_From_the_Sun_-_Christmas",
    "title": "3rd Rock from the Sun - Christmas",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115082",
+    "tmdb": 155,
+    "tvdb": 72389,
+    "wikidata": "Q870490"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2931,7 +3398,12 @@
    "slug": "3rd_Rock_from_the_Sun_-_James_Earl_Jones",
    "title": "3rd Rock from the Sun - James Earl Jones",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115082",
+    "tmdb": 155,
+    "tvdb": 72389,
+    "wikidata": "Q870490"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2946,7 +3418,12 @@
    "slug": "3rd_Rock_from_the_Sun_-_Jazzier_Version",
    "title": "3rd Rock from the Sun - Jazzier Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115082",
+    "tmdb": 155,
+    "tvdb": 72389,
+    "wikidata": "Q870490"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2976,7 +3453,12 @@
    "slug": "4400_(The)",
    "title": "The 4400 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0389564",
+    "tmdb": 1481,
+    "tvdb": 73507,
+    "wikidata": "Q234386"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2991,7 +3473,12 @@
    "slug": "4400_-_3rd_Season_(The)",
    "title": "The 4400 - 3rd Season",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0389564",
+    "tmdb": 1481,
+    "tvdb": 73507,
+    "wikidata": "Q234386"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3006,7 +3493,12 @@
    "slug": "4400_-_Full_(The)",
    "title": "The 4400 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0389564",
+    "tmdb": 1481,
+    "tvdb": 73507,
+    "wikidata": "Q234386"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3021,7 +3513,12 @@
    "slug": "4400_-_John_Van_Tongeren_(The)",
    "title": "The 4400 - John Van Tongeren",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0389564",
+    "tmdb": 1481,
+    "tvdb": 73507,
+    "wikidata": "Q234386"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3036,7 +3533,10 @@
    "slug": "48_Hours",
    "title": "Travel Man: 48 Hours in... - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tvdb": 138551,
+    "wikidata": "Q4031546"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3051,7 +3551,10 @@
    "slug": "48_Hours_-_2014",
    "title": "Travel Man: 48 Hours in... - 2014",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tvdb": 138551,
+    "wikidata": "Q4031546"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3186,7 +3689,11 @@
    "slug": "50_Grand_Slam",
    "title": "50 Grand Slam - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0135076",
+    "tmdb": 11810,
+    "wikidata": "Q4639864"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3216,7 +3723,12 @@
    "slug": "55_Degrees_North",
    "title": "55 Degrees North - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0397756",
+    "tmdb": 11880,
+    "tvdb": 73801,
+    "wikidata": "Q4640606"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3261,7 +3773,11 @@
    "slug": "5th_Wheel_-_Ending",
    "title": "5th Wheel - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0300706",
+    "tmdb": 292884,
+    "wikidata": "Q7711962"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3276,7 +3792,12 @@
    "slug": "60_Minutes_(with_Narration)",
    "title": "60 Minutes - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0123338",
+    "tmdb": 651,
+    "tvdb": 73290,
+    "wikidata": "Q247869"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3291,7 +3812,12 @@
    "slug": "60_Minutes_-_With_Voice_Intro",
    "title": "60 Minutes - With Voice Opening",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0123338",
+    "tmdb": 651,
+    "tvdb": 73290,
+    "wikidata": "Q247869"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3321,7 +3847,12 @@
    "slug": "64_Zoo_Lane",
    "title": "64 Zoo Lane - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1817311",
+    "tmdb": 13910,
+    "tvdb": 75496,
+    "wikidata": "Q2817988"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3336,7 +3867,12 @@
    "slug": "64_Zoo_Lane_-_Ending",
    "title": "64 Zoo Lane - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1817311",
+    "tmdb": 13910,
+    "tvdb": 75496,
+    "wikidata": "Q2817988"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3351,7 +3887,12 @@
    "slug": "666_Park_Avenue",
    "title": "666 Park Avenue - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2197797",
+    "tmdb": 43188,
+    "tvdb": 256204,
+    "wikidata": "Q254964"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3366,7 +3907,12 @@
    "slug": "666_Park_Avenue_-_Season_Premiere",
    "title": "666 Park Avenue - Season Premiere",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2197797",
+    "tmdb": 43188,
+    "tvdb": 256204,
+    "wikidata": "Q254964"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3381,7 +3927,12 @@
    "slug": "6teen",
    "title": "6Teen - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0439341",
+    "tmdb": 4355,
+    "tvdb": 75444,
+    "wikidata": "Q772183"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3396,7 +3947,12 @@
    "slug": "6teen_-_6teen",
    "title": "6Teen - 6teen",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0439341",
+    "tmdb": 4355,
+    "tvdb": 75444,
+    "wikidata": "Q772183"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3411,7 +3967,12 @@
    "slug": "6teen_-_Ending",
    "title": "6Teen - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0439341",
+    "tmdb": 4355,
+    "tvdb": 75444,
+    "wikidata": "Q772183"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3426,7 +3987,12 @@
    "slug": "6teen_-_Get_Ready",
    "title": "6Teen - Get Ready",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0439341",
+    "tmdb": 4355,
+    "tvdb": 75444,
+    "wikidata": "Q772183"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3441,7 +4007,12 @@
    "slug": "6teen_-_Impulse",
    "title": "6Teen - Impulse",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0439341",
+    "tmdb": 4355,
+    "tvdb": 75444,
+    "wikidata": "Q772183"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3456,7 +4027,12 @@
    "slug": "6teen_-_Instrumental",
    "title": "6Teen - Instrumental",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0439341",
+    "tmdb": 4355,
+    "tvdb": 75444,
+    "wikidata": "Q772183"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3471,7 +4047,12 @@
    "slug": "6teen_-_Karaoke",
    "title": "6Teen - Karaoke",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0439341",
+    "tmdb": 4355,
+    "tvdb": 75444,
+    "wikidata": "Q772183"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3486,7 +4067,12 @@
    "slug": "6teen_-_Mastered_-_English",
    "title": "6Teen - Mastered - English",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0439341",
+    "tmdb": 4355,
+    "tvdb": 75444,
+    "wikidata": "Q772183"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3501,7 +4087,12 @@
    "slug": "6teen_-_Mastered_-_French",
    "title": "6Teen - Mastered - French",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0439341",
+    "tmdb": 4355,
+    "tvdb": 75444,
+    "wikidata": "Q772183"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3516,7 +4107,12 @@
    "slug": "6teen_-_My_Everything",
    "title": "6Teen - My Everything",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0439341",
+    "tmdb": 4355,
+    "tvdb": 75444,
+    "wikidata": "Q772183"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3531,7 +4127,12 @@
    "slug": "6teen_-_My_Friends",
    "title": "6Teen - My Friends",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0439341",
+    "tmdb": 4355,
+    "tvdb": 75444,
+    "wikidata": "Q772183"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3546,7 +4147,12 @@
    "slug": "6teen_-_My_Friends_-_Rock",
    "title": "6Teen - My Friends - Rock",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0439341",
+    "tmdb": 4355,
+    "tvdb": 75444,
+    "wikidata": "Q772183"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3561,7 +4167,12 @@
    "slug": "6teen_-_The_Interview",
    "title": "6Teen - The Interview",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0439341",
+    "tmdb": 4355,
+    "tvdb": 75444,
+    "wikidata": "Q772183"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3591,7 +4202,12 @@
    "slug": "77_Sunset_Strip",
    "title": "77 Sunset Strip - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051247",
+    "tmdb": 925,
+    "tvdb": 73384,
+    "wikidata": "Q268543"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3606,7 +4222,12 @@
    "slug": "77_Sunset_Strip_-_5th_Season",
    "title": "77 Sunset Strip - 5th Season",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051247",
+    "tmdb": 925,
+    "tvdb": 73384,
+    "wikidata": "Q268543"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3621,7 +4242,12 @@
    "slug": "77_Sunset_Strip_-_Another_Version",
    "title": "77 Sunset Strip - Another Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051247",
+    "tmdb": 925,
+    "tvdb": 73384,
+    "wikidata": "Q268543"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3636,7 +4262,12 @@
    "slug": "77_Sunset_Strip_-_Closing",
    "title": "77 Sunset Strip - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051247",
+    "tmdb": 925,
+    "tvdb": 73384,
+    "wikidata": "Q268543"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3651,7 +4282,12 @@
    "slug": "77_Sunset_Strip_-_Closing_-_Version_2",
    "title": "77 Sunset Strip - Closing - Version 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051247",
+    "tmdb": 925,
+    "tvdb": 73384,
+    "wikidata": "Q268543"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3666,7 +4302,12 @@
    "slug": "77_Sunset_Strip_-_Intro",
    "title": "77 Sunset Strip - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051247",
+    "tmdb": 925,
+    "tvdb": 73384,
+    "wikidata": "Q268543"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3681,7 +4322,12 @@
    "slug": "77_Sunset_Strip_-_Jack_Halloran",
    "title": "77 Sunset Strip - Jack Halloran",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051247",
+    "tmdb": 925,
+    "tvdb": 73384,
+    "wikidata": "Q268543"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3696,7 +4342,12 @@
    "slug": "77_Sunset_Strip_-_Short",
    "title": "77 Sunset Strip - Short",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051247",
+    "tmdb": 925,
+    "tvdb": 73384,
+    "wikidata": "Q268543"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3711,7 +4362,12 @@
    "slug": "77_Sunset_Strip_-_Theme",
    "title": "77 Sunset Strip - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051247",
+    "tmdb": 925,
+    "tvdb": 73384,
+    "wikidata": "Q268543"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3726,7 +4382,12 @@
    "slug": "77_Sunset_Strip___Season_6___Rare",
    "title": "77 Sunset Strip - Season 6 - Rare",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0051247",
+    "tmdb": 925,
+    "tvdb": 73384,
+    "wikidata": "Q268543"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3801,7 +4462,12 @@
    "slug": "7D_(The)",
    "title": "The 7D - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2219622",
+    "tmdb": 61119,
+    "tvdb": 283115,
+    "wikidata": "Q17183708"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3816,7 +4482,12 @@
    "slug": "7de_Laan_-_Afrikaans",
    "title": "7de Laan - Afrikaans",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0375446",
+    "tmdb": 17887,
+    "tvdb": 422740,
+    "wikidata": "Q3480857"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3831,7 +4502,12 @@
    "slug": "7th_Heaven",
    "title": "7th Heaven - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115083",
+    "tmdb": 4550,
+    "tvdb": 73928,
+    "wikidata": "Q504023"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3846,7 +4522,12 @@
    "slug": "7th_Heaven_(Closing)",
    "title": "7th Heaven - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115083",
+    "tmdb": 4550,
+    "tvdb": 73928,
+    "wikidata": "Q504023"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3861,7 +4542,12 @@
    "slug": "7th_Heaven_-_100th_Episode_Vocal",
    "title": "7th Heaven - 100th Episode Vocal",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115083",
+    "tmdb": 4550,
+    "tvdb": 73928,
+    "wikidata": "Q504023"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3876,7 +4562,12 @@
    "slug": "7th_Heaven_-_Ending",
    "title": "7th Heaven - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115083",
+    "tmdb": 4550,
+    "tvdb": 73928,
+    "wikidata": "Q504023"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3906,7 +4597,12 @@
    "slug": "87th_Precinct",
    "title": "87th Precinct - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0054510",
+    "tmdb": 7472,
+    "tvdb": 72581,
+    "wikidata": "Q4645007"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3921,7 +4617,12 @@
    "slug": "87th_Precinct_-_Ending",
    "title": "87th Precinct - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0054510",
+    "tmdb": 7472,
+    "tvdb": 72581,
+    "wikidata": "Q4645007"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4011,7 +4712,12 @@
    "slug": "8_out_of_10_Cats",
    "title": "8 Out of 10 Cats - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0465315",
+    "tmdb": 4020,
+    "tvdb": 79556,
+    "wikidata": "Q2144186"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4041,7 +4747,12 @@
    "slug": "8th_and_Ocean",
    "title": "8th & Ocean - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0770441",
+    "tmdb": 702,
+    "tvdb": 80200,
+    "wikidata": "Q4645288"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4071,7 +4782,12 @@
    "slug": "9-1-1_-_Opening_-_Extended",
    "title": "9-1-1 - Opening - Extended",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt7235466",
+    "tmdb": 75219,
+    "tvdb": 337907,
+    "wikidata": "Q30611820"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4086,7 +4802,12 @@
    "slug": "9-1-1_-_Opening_Theme",
    "title": "9-1-1 - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt7235466",
+    "tmdb": 75219,
+    "tvdb": 337907,
+    "wikidata": "Q30611820"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4101,7 +4822,12 @@
    "slug": "90210_(New)",
    "title": "90210 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1225901",
+    "tmdb": 5917,
+    "tvdb": 82716,
+    "wikidata": "Q276071"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4116,7 +4842,12 @@
    "slug": "90210_(New)_-_Full",
    "title": "90210 - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1225901",
+    "tmdb": 5917,
+    "tvdb": 82716,
+    "wikidata": "Q276071"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4131,7 +4862,12 @@
    "slug": "90210_-_Remix_-_THAT_NOISE",
    "title": "90210 - Remix - THAT NOISE",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1225901",
+    "tmdb": 5917,
+    "tvdb": 82716,
+    "wikidata": "Q276071"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4146,7 +4882,12 @@
    "slug": "90210_-_Season_2_-_New",
    "title": "90210 - Season 2 - New",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1225901",
+    "tmdb": 5917,
+    "tvdb": 82716,
+    "wikidata": "Q276071"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4161,7 +4902,12 @@
    "slug": "90210___New",
    "title": "90210 - New",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1225901",
+    "tmdb": 5917,
+    "tvdb": 82716,
+    "wikidata": "Q276071"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4221,7 +4967,12 @@
    "slug": "9_to_5",
    "title": "9 to 5 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083377",
+    "tmdb": 10117,
+    "tvdb": 72360,
+    "wikidata": "Q980393"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4236,7 +4987,12 @@
    "slug": "9_to_5_-_1982_-_Opening",
    "title": "9 to 5 - 1982 - Opening",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083377",
+    "tmdb": 10117,
+    "tvdb": 72360,
+    "wikidata": "Q980393"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4251,7 +5007,12 @@
    "slug": "_(The)Sooty_Show_-_Sooty_and_Sweep",
    "title": "The Sooty Show - Sooty and Sweep",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0264301",
+    "tmdb": 15495,
+    "tvdb": 74461,
+    "wikidata": "Q7765306"
+   },
    "sources": [
     {
      "provider": "televisiontunes",

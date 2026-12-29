@@ -6,7 +6,12 @@
    "slug": "J.J._Starbuck",
    "title": "J.J. Starbuck - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0092380",
+    "tmdb": 31534,
+    "tvdb": 77881,
+    "wikidata": "Q15072824"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -51,7 +56,12 @@
    "slug": "Jabberjaw",
    "title": "Jabberjaw - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0177447",
+    "tmdb": 2936,
+    "tvdb": 76930,
+    "wikidata": "Q2569415"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -96,7 +106,12 @@
    "slug": "Jack_and_Bobby",
    "title": "Jack & Bobby - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0410997",
+    "tmdb": 1859,
+    "tvdb": 73075,
+    "wikidata": "Q1676963"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -111,7 +126,12 @@
    "slug": "Jack_and_Bobby_-_Ending",
    "title": "Jack & Bobby - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0410997",
+    "tmdb": 1859,
+    "tvdb": 73075,
+    "wikidata": "Q1676963"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -141,7 +161,11 @@
    "slug": "Jack_Benny_Program_(The)",
    "title": "The Jack Benny Program - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0325639",
+    "tmdb": 10151,
+    "wikidata": "Q1565777"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -156,7 +180,11 @@
    "slug": "Jack_Benny_Program_-_Ending_-_1954_(The)",
    "title": "The Jack Benny Program - Ending - 1954",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0325639",
+    "tmdb": 10151,
+    "wikidata": "Q1565777"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -171,7 +199,11 @@
    "slug": "Jack_Benny_Program_-_Ending_-_1955_(The)",
    "title": "The Jack Benny Program - Ending - 1955",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0325639",
+    "tmdb": 10151,
+    "wikidata": "Q1565777"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -246,7 +278,12 @@
    "slug": "Jack_Hannas_Animal_Adventures",
    "title": "Jack Hanna's Animal Adventures - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0381731",
+    "tmdb": 30697,
+    "tvdb": 71631,
+    "wikidata": "Q6112914"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -276,7 +313,12 @@
    "slug": "Jack_Holborn",
    "title": "Jack Holborn - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0081879",
+    "tmdb": 6902,
+    "tvdb": 80152,
+    "wikidata": "Q466062"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -306,7 +348,12 @@
    "slug": "Jack_of_All_Trades",
    "title": "Jack of All Trades - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0220906",
+    "tmdb": 4162,
+    "tvdb": 79577,
+    "wikidata": "Q3046213"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -321,7 +368,12 @@
    "slug": "Jack_of_All_Trades___2000",
    "title": "Jack of All Trades - 2000",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0220906",
+    "tmdb": 4162,
+    "tvdb": 79577,
+    "wikidata": "Q3046213"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -336,7 +388,12 @@
    "slug": "Jack_of_All_Trades___2000___Ending",
    "title": "Jack of All Trades - 2000 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0220906",
+    "tmdb": 4162,
+    "tvdb": 79577,
+    "wikidata": "Q3046213"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -366,7 +423,12 @@
    "slug": "Jackass",
    "title": "Jackass - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0264263",
+    "tmdb": 1795,
+    "tvdb": 78111,
+    "wikidata": "Q465616"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -381,7 +443,12 @@
    "slug": "Jackie_Chan_Adventures",
    "title": "Jackie Chan Adventures - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0259141",
+    "tmdb": 240,
+    "tvdb": 76711,
+    "wikidata": "Q777464"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -396,7 +463,12 @@
    "slug": "Jackie_Chan_Adventures_-_Ending",
    "title": "Jackie Chan Adventures - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0259141",
+    "tmdb": 240,
+    "tvdb": 76711,
+    "wikidata": "Q777464"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -411,7 +483,12 @@
    "slug": "Jackie_Gleason_Show_(Remix)",
    "title": "The Jackie Gleason Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0044272",
+    "tmdb": 950,
+    "tvdb": 292166,
+    "wikidata": "Q7742861"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -426,7 +503,12 @@
    "slug": "Jackie_Gleason_Show_(The)",
    "title": "The Jackie Gleason Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0044272",
+    "tmdb": 950,
+    "tvdb": 292166,
+    "wikidata": "Q7742861"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -441,7 +523,12 @@
    "slug": "Jackie_Gleason_Show_-_Ending",
    "title": "The Jackie Gleason Show - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0044272",
+    "tmdb": 950,
+    "tvdb": 292166,
+    "wikidata": "Q7742861"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -456,7 +543,12 @@
    "slug": "Jackie_Thomas_Show_(The)",
    "title": "The Jackie Thomas Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0103450",
+    "tmdb": 30950,
+    "tvdb": 73030,
+    "wikidata": "Q7742862"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -516,7 +608,12 @@
    "slug": "Jacks_Big_Music_Show_-_Mel_the_Dog",
    "title": "Jack's Big Music Show - Mel the Dog",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0471488",
+    "tmdb": 1185,
+    "tvdb": 81921,
+    "wikidata": "Q5854095"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -561,7 +658,12 @@
    "slug": "Jacob_Two_Two",
    "title": "Jacob Two-Two - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0381771",
+    "tmdb": 13350,
+    "tvdb": 153741,
+    "wikidata": "Q1852022"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -576,7 +678,12 @@
    "slug": "Jacob_Two_Two___YTV",
    "title": "Jacob Two-Two - YTV",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0381771",
+    "tmdb": 13350,
+    "tvdb": 153741,
+    "wikidata": "Q1852022"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -591,7 +698,12 @@
    "slug": "Jacob_Two_Two___YTV____Ending",
    "title": "Jacob Two-Two - YTV. - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0381771",
+    "tmdb": 13350,
+    "tvdb": 153741,
+    "wikidata": "Q1852022"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -621,7 +733,12 @@
    "slug": "Jag_-_1997",
    "title": "JAG - 1997",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112022",
+    "tmdb": 4376,
+    "tvdb": 73710,
+    "wikidata": "Q754197"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -636,7 +753,12 @@
    "slug": "JAG_-_1998",
    "title": "JAG - 1998",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0112022",
+    "tmdb": 4376,
+    "tvdb": 73710,
+    "wikidata": "Q754197"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -651,7 +773,12 @@
    "slug": "Jail_-_Destination_Prison",
    "title": "Jail - Destination Prison",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1128727",
+    "tmdb": 12775,
+    "tvdb": 83051,
+    "wikidata": "Q6123566"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -666,7 +793,12 @@
    "slug": "Jake_2.0_-_Main_Title",
    "title": "Jake 2.0 - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0367344",
+    "tmdb": 4569,
+    "tvdb": 78898,
+    "wikidata": "Q1678815"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -696,7 +828,12 @@
    "slug": "Jake_And_The_Fatman",
    "title": "Jake and the Fatman - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0092381",
+    "tmdb": 4521,
+    "tvdb": 72235,
+    "wikidata": "Q1678853"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -726,7 +863,12 @@
    "slug": "Jake_in_Progress_-_2005",
    "title": "Jake in Progress - 2005",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0415456",
+    "tmdb": 3553,
+    "tvdb": 73774,
+    "wikidata": "Q6125105"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -741,7 +883,12 @@
    "slug": "Jake_in_Progress_-_2006",
    "title": "Jake in Progress - 2006",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0415456",
+    "tmdb": 3553,
+    "tvdb": 73774,
+    "wikidata": "Q6125105"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -771,7 +918,12 @@
    "slug": "Jakers_-_The_Adventures_of_Piggley_Winks",
    "title": "Jakers! The Adventures of Piggley Winks - The Adventures of Piggley Winks",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0381772",
+    "tmdb": 13605,
+    "tvdb": 82131,
+    "wikidata": "Q758385"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -786,7 +938,12 @@
    "slug": "Jakers_-_The_Adventures_of_Piggley_Winks_-_2",
    "title": "Jakers! The Adventures of Piggley Winks - The Adventures of Piggley Winks - 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0381772",
+    "tmdb": 13605,
+    "tvdb": 82131,
+    "wikidata": "Q758385"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -801,7 +958,12 @@
    "slug": "Jakers_-_The_Adventures_of_Piggley_Winks_-_Polish",
    "title": "Jakers! The Adventures of Piggley Winks - The Adventures of Piggley Winks - Polish",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0381772",
+    "tmdb": 13605,
+    "tvdb": 82131,
+    "wikidata": "Q758385"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -831,7 +993,12 @@
    "slug": "Jam_and_Jerusalem",
    "title": "Jam and Jerusalem - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0485840",
+    "tmdb": 621,
+    "tvdb": 79595,
+    "wikidata": "Q2395707"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -846,7 +1013,12 @@
    "slug": "Jambo",
    "title": "Rambo: The Force of Freedom - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0063915",
+    "tmdb": 25033,
+    "tvdb": 330304,
+    "wikidata": "Q39073965"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -861,7 +1033,12 @@
    "slug": "James_at_15",
    "title": "James at 15 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0075519",
+    "tmdb": 10138,
+    "tvdb": 78344,
+    "wikidata": "Q3806450"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1041,7 +1218,12 @@
    "slug": "James_Bond_Jr",
    "title": "James Bond Jr. - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0283744",
+    "tmdb": 42245,
+    "tvdb": 71681,
+    "wikidata": "Q2117860"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1161,7 +1343,12 @@
    "slug": "James_Mays_20th_Century",
    "title": "James May's 20th Century - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1076180",
+    "tmdb": 6713,
+    "tvdb": 80346,
+    "wikidata": "Q6139128"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1176,7 +1363,12 @@
    "slug": "James_Mays_Man_Lab",
    "title": "James May's Man Lab - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1750269",
+    "tmdb": 34362,
+    "tvdb": 202351,
+    "wikidata": "Q12032421"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1206,7 +1398,12 @@
    "slug": "James_the_Cat",
    "title": "Winter Olympics: Today at the Games - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0813723",
+    "tmdb": 13323,
+    "tvdb": 289531,
+    "wikidata": "Q8214396"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1221,7 +1418,12 @@
    "slug": "Jamie_And_The_Magic_Torch",
    "title": "Jamie and the Magic Torch - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0433298",
+    "tmdb": 11976,
+    "tvdb": 92671,
+    "wikidata": "Q1099587"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1236,7 +1438,12 @@
    "slug": "Jamie_and_the_Magic_Torch___1976",
    "title": "Jamie and the Magic Torch - 1976",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0433298",
+    "tmdb": 11976,
+    "tvdb": 92671,
+    "wikidata": "Q1099587"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1251,7 +1458,12 @@
    "slug": "Jamie_and_the_Magic_Torch___1976___Ending",
    "title": "Jamie and the Magic Torch - 1976 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0433298",
+    "tmdb": 11976,
+    "tvdb": 92671,
+    "wikidata": "Q1099587"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1266,7 +1478,12 @@
    "slug": "Jamie_Foxx_Show",
    "title": "The Jamie Foxx Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115221",
+    "tmdb": 2312,
+    "tvdb": 74084,
+    "wikidata": "Q1848615"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1281,7 +1498,12 @@
    "slug": "Jamie_Foxx_Show_-_Extended_(The)",
    "title": "The Jamie Foxx Show - Extended",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115221",
+    "tmdb": 2312,
+    "tvdb": 74084,
+    "wikidata": "Q1848615"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1296,7 +1518,12 @@
    "slug": "Jamie_Foxx_Show_-_New_(The)",
    "title": "The Jamie Foxx Show - New",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115221",
+    "tmdb": 2312,
+    "tvdb": 74084,
+    "wikidata": "Q1848615"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1311,7 +1538,12 @@
    "slug": "Jamie_Foxx_Show_-_Season_1-3_(The)",
    "title": "The Jamie Foxx Show - Season 1-3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115221",
+    "tmdb": 2312,
+    "tvdb": 74084,
+    "wikidata": "Q1848615"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1326,7 +1558,12 @@
    "slug": "Jana_Of_The_Jungle",
    "title": "Jana of the Jungle - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0190911",
+    "tmdb": 10434,
+    "tvdb": 270315,
+    "wikidata": "Q3041845"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1341,7 +1578,12 @@
    "slug": "Jana_Of_The_Jungle_-_Ending",
    "title": "Jana of the Jungle - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0190911",
+    "tmdb": 10434,
+    "tvdb": 270315,
+    "wikidata": "Q3041845"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1356,7 +1598,12 @@
    "slug": "Jane_and_the_Dragon",
    "title": "Jane and the Dragon - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0486069",
+    "tmdb": 1816,
+    "tvdb": 83297,
+    "wikidata": "Q3807020"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1371,7 +1618,12 @@
    "slug": "Jane_By_Design",
    "title": "Jane by Design - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1743904",
+    "tmdb": 39048,
+    "tvdb": 253086,
+    "wikidata": "Q1682635"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1386,7 +1638,12 @@
    "slug": "Jane_By_Design_-_Full_-_Rachel_Platten_-_Work_of_Art",
    "title": "Jane by Design - Full - Rachel Platten - Work of Art",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1743904",
+    "tmdb": 39048,
+    "tvdb": 253086,
+    "wikidata": "Q1682635"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1401,7 +1658,12 @@
    "slug": "Janice_Dickinson_Modeling_Agency_(The)",
    "title": "The Janice Dickinson Modeling Agency - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0492866",
+    "tmdb": 3669,
+    "tvdb": 80209,
+    "wikidata": "Q538778"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1416,7 +1678,12 @@
    "slug": "Jason_King",
    "title": "Jason King - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0066672",
+    "tmdb": 2853,
+    "tvdb": 75127,
+    "wikidata": "Q1506823"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1431,7 +1698,12 @@
    "slug": "Jason_of_Star_Command",
    "title": "Jason of Star Command - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078631",
+    "tmdb": 12142,
+    "tvdb": 77394,
+    "wikidata": "Q5227812"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1476,7 +1748,12 @@
    "slug": "Jay_Jay_the_Jet_Plane",
    "title": "Jay Jay the Jet Plane - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0362350",
+    "tmdb": 10107,
+    "tvdb": 192591,
+    "wikidata": "Q959639"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1491,7 +1768,12 @@
    "slug": "Jay_Leno_Show_-_2009_(The)",
    "title": "The Jay Leno Show - 2009",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1381004",
+    "tmdb": 8563,
+    "tvdb": 113921,
+    "wikidata": "Q3040985"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1506,7 +1788,12 @@
    "slug": "Jay_Leno_Show_-_Full_(The)",
    "title": "The Jay Leno Show - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1381004",
+    "tmdb": 8563,
+    "tvdb": 113921,
+    "wikidata": "Q3040985"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1521,7 +1808,12 @@
    "slug": "Jayce_And_The_Wheeled_Warriors",
    "title": "Jayce and the Wheeled Warriors - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0217941",
+    "tmdb": 592,
+    "tvdb": 73016,
+    "wikidata": "Q1684398"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1536,7 +1828,12 @@
    "slug": "Jayce_and_the_Wheeled_Warriors_-_Ending",
    "title": "Jayce and the Wheeled Warriors - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0217941",
+    "tmdb": 592,
+    "tvdb": 73016,
+    "wikidata": "Q1684398"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1551,7 +1848,12 @@
    "slug": "Jayce_and_the_Wheeled_Warriors_-_Extended",
    "title": "Jayce and the Wheeled Warriors - Extended",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0217941",
+    "tmdb": 592,
+    "tvdb": 73016,
+    "wikidata": "Q1684398"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1566,7 +1868,12 @@
    "slug": "Jayce_and_the_Wheeled_Warriors_-_Instrumental",
    "title": "Jayce and the Wheeled Warriors - Instrumental",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0217941",
+    "tmdb": 592,
+    "tvdb": 73016,
+    "wikidata": "Q1684398"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1596,7 +1903,11 @@
    "slug": "Jean_Arthur_Show_(The)",
    "title": "The Jean Arthur Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0059998",
+    "tmdb": 17474,
+    "wikidata": "Q16997659"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1611,7 +1922,11 @@
    "slug": "Jean_Arthur_Show_-_Ending_(The)",
    "title": "The Jean Arthur Show - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0059998",
+    "tmdb": 17474,
+    "wikidata": "Q16997659"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1626,7 +1941,11 @@
    "slug": "Jean_Arthur_Show_-_Transition_(The)",
    "title": "The Jean Arthur Show - Transition",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0059998",
+    "tmdb": 17474,
+    "wikidata": "Q16997659"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1656,7 +1975,12 @@
    "slug": "Jeeves_and_Wooster",
    "title": "Jeeves & Wooster - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098833",
+    "tmdb": 1060,
+    "tvdb": 76934,
+    "wikidata": "Q1462368"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1671,7 +1995,12 @@
    "slug": "Jeeves_and_Wooster_-_Ending",
    "title": "Jeeves & Wooster - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0098833",
+    "tmdb": 1060,
+    "tvdb": 76934,
+    "wikidata": "Q1462368"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1686,7 +2015,12 @@
    "slug": "Jeff_Dunham_Show",
    "title": "The Jeff Dunham Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1483024",
+    "tmdb": 31106,
+    "tvdb": 119761,
+    "wikidata": "Q2634211"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1701,7 +2035,12 @@
    "slug": "Jeffersons",
    "title": "The Jeffersons - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0072519",
+    "tmdb": 1964,
+    "tvdb": 77792,
+    "wikidata": "Q153227"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1716,7 +2055,12 @@
    "slug": "Jeffersons_-_1975-1985",
    "title": "The Jeffersons - 1975-1985",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0072519",
+    "tmdb": 1964,
+    "tvdb": 77792,
+    "wikidata": "Q153227"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1731,7 +2075,12 @@
    "slug": "Jeffersons_-_Ending",
    "title": "The Jeffersons - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0072519",
+    "tmdb": 1964,
+    "tvdb": 77792,
+    "wikidata": "Q153227"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1746,7 +2095,12 @@
    "slug": "Jeffersons_-_Remastered",
    "title": "The Jeffersons - Remastered",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0072519",
+    "tmdb": 1964,
+    "tvdb": 77792,
+    "wikidata": "Q153227"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1761,7 +2115,12 @@
    "slug": "Jeffersons_-_Remastered_(The)",
    "title": "The Jeffersons - Remastered",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0072519",
+    "tmdb": 1964,
+    "tvdb": 77792,
+    "wikidata": "Q153227"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1776,7 +2135,12 @@
    "slug": "Jeffersons_-_Remix_(The)",
    "title": "The Jeffersons - Remix",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0072519",
+    "tmdb": 1964,
+    "tvdb": 77792,
+    "wikidata": "Q153227"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1851,7 +2215,12 @@
    "slug": "Jekyll_and_Hyde",
    "title": "Jekyll and Hyde - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt4224588",
+    "tmdb": 47224,
+    "tvdb": 297135,
+    "wikidata": "Q21294951"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1896,7 +2265,12 @@
    "slug": "Jelly_Jamm_-_Instrumental",
    "title": "Jelly Jamm - Instrumental",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2092158",
+    "tmdb": 57431,
+    "tvdb": 254040,
+    "wikidata": "Q647681"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1911,7 +2285,12 @@
    "slug": "Jelly_Jamm_-_You_Better_Smile_-_Instrumental",
    "title": "Jelly Jamm - You Better Smile - Instrumental",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2092158",
+    "tmdb": 57431,
+    "tvdb": 254040,
+    "wikidata": "Q647681"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1926,7 +2305,12 @@
    "slug": "Jem",
    "title": "Jem - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090461",
+    "tmdb": 3127,
+    "tvdb": 78306,
+    "wikidata": "Q2468339"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1941,7 +2325,12 @@
    "slug": "Jem_-_Music_Is_Magic",
    "title": "Jem - Music Is Magic",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090461",
+    "tmdb": 3127,
+    "tvdb": 78306,
+    "wikidata": "Q2468339"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1956,7 +2345,12 @@
    "slug": "Jem_-_Only_The_Beginning",
    "title": "Jem - Only The Beginning",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090461",
+    "tmdb": 3127,
+    "tvdb": 78306,
+    "wikidata": "Q2468339"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1971,7 +2365,12 @@
    "slug": "Jem_-_Season_2",
    "title": "Jem - Season 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090461",
+    "tmdb": 3127,
+    "tvdb": 78306,
+    "wikidata": "Q2468339"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -1986,7 +2385,12 @@
    "slug": "Jem_-_This_is_Farewell",
    "title": "Jem - This is Farewell",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090461",
+    "tmdb": 3127,
+    "tvdb": 78306,
+    "wikidata": "Q2468339"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2001,7 +2405,12 @@
    "slug": "Jem_-_Twilight_In_Paris",
    "title": "Jem - Twilight In Paris",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0090461",
+    "tmdb": 3127,
+    "tvdb": 78306,
+    "wikidata": "Q2468339"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2256,7 +2665,12 @@
    "slug": "Jennifer_Falls",
    "title": "Jennifer Falls - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3106400",
+    "tmdb": 64884,
+    "tvdb": 277871,
+    "wikidata": "Q15664491"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2271,7 +2685,12 @@
    "slug": "Jennifer_Slept_Here",
    "title": "Jennifer Slept Here - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0085038",
+    "tmdb": 9755,
+    "tvdb": 72044,
+    "wikidata": "Q6178830"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2316,7 +2735,11 @@
    "slug": "Jeopardy_-_1964",
    "title": "Jeopardy - 1964",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 2912,
+    "tvdb": 77075,
+    "wikidata": "Q499767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2331,7 +2754,11 @@
    "slug": "Jeopardy_-_1978",
    "title": "Jeopardy - 1978",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 2912,
+    "tvdb": 77075,
+    "wikidata": "Q499767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2346,7 +2773,11 @@
    "slug": "Jeopardy_-_1978_-_Ending",
    "title": "Jeopardy - 1978 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 2912,
+    "tvdb": 77075,
+    "wikidata": "Q499767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2361,7 +2792,11 @@
    "slug": "Jeopardy_-_1984-1991",
    "title": "Jeopardy - 1984-1991",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 2912,
+    "tvdb": 77075,
+    "wikidata": "Q499767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2376,7 +2811,10 @@
    "slug": "Jeopardy_-_1992-1997",
    "title": "Jeopardy - 1992-1997",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0220241",
+    "wikidata": "Q123536872"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2391,7 +2829,11 @@
    "slug": "Jeopardy_-_1997-2001",
    "title": "Jeopardy - 1997-2001",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 2912,
+    "tvdb": 77075,
+    "wikidata": "Q499767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2406,7 +2848,11 @@
    "slug": "Jeopardy_-_1997_-_Think_Music",
    "title": "Jeopardy - 1997 - Think Music",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 2912,
+    "tvdb": 77075,
+    "wikidata": "Q499767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2421,7 +2867,11 @@
    "slug": "Jeopardy_-_2001_-_2008",
    "title": "Jeopardy - 2001 - 2008",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 2912,
+    "tvdb": 77075,
+    "wikidata": "Q499767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2436,7 +2886,11 @@
    "slug": "Jeopardy_-_2008-2015",
    "title": "Jeopardy - 2008-2015",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 2912,
+    "tvdb": 77075,
+    "wikidata": "Q499767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2451,7 +2905,11 @@
    "slug": "Jeopardy_-_2008_-_Think_Music",
    "title": "Jeopardy - 2008 - Think Music",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 2912,
+    "tvdb": 77075,
+    "wikidata": "Q499767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2466,7 +2924,11 @@
    "slug": "Jeopardy_-_Art_Fleming_Opening",
    "title": "Jeopardy - Art Fleming Opening",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 2912,
+    "tvdb": 77075,
+    "wikidata": "Q499767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2481,7 +2943,12 @@
    "slug": "Jeopardy_-_Australia",
    "title": "Jeopardy - Australia",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt30332991",
+    "tmdb": 252310,
+    "tvdb": 448792,
+    "wikidata": "Q129905338"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2496,7 +2963,12 @@
    "slug": "Jeopardy_-_Australia_-_Ending",
    "title": "Jeopardy - Australia - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt30332991",
+    "tmdb": 252310,
+    "tvdb": 448792,
+    "wikidata": "Q129905338"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2511,7 +2983,12 @@
    "slug": "Jeopardy_-_Australia_-_Think_Cue",
    "title": "Jeopardy - Australia - Think Cue",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt30332991",
+    "tmdb": 252310,
+    "tvdb": 448792,
+    "wikidata": "Q129905338"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2526,7 +3003,10 @@
    "slug": "Jeopardy_-_French_-_1987-1992",
    "title": "Jeopardy - French - 1987-1992",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0220241",
+    "wikidata": "Q123536872"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2616,7 +3096,12 @@
    "slug": "Jeopardy_-_UK",
    "title": "Jeopardy - UK",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt30588907",
+    "tmdb": 236977,
+    "tvdb": 438439,
+    "wikidata": "Q19572293"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2631,7 +3116,12 @@
    "slug": "Jeopardy_-_UK_-_Thinking_-_1987-_1993",
    "title": "Jeopardy - UK - Thinking - 1987- 1993",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt30588907",
+    "tmdb": 236977,
+    "tvdb": 438439,
+    "wikidata": "Q19572293"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2646,7 +3136,11 @@
    "slug": "Jeopardy___1984_Pilot",
    "title": "Jeopardy - 1984 Pilot",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 2912,
+    "tvdb": 77075,
+    "wikidata": "Q499767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2661,7 +3155,11 @@
    "slug": "Jeopardy___Beep_Boop",
    "title": "Jeopardy - Beep Boop",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 2912,
+    "tvdb": 77075,
+    "wikidata": "Q499767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2676,7 +3174,11 @@
    "slug": "Jeopardy___Board_Fill___2009_2016",
    "title": "Sports Jeopardy! - Board Fill - 2009-2016",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 2912,
+    "tvdb": 77075,
+    "wikidata": "Q499767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2691,7 +3193,11 @@
    "slug": "Jeopardy___Board_Fill_Sound___2016__Present",
    "title": "Sports Jeopardy! - Board Fill Sound - 2016- Present",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 2912,
+    "tvdb": 77075,
+    "wikidata": "Q499767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2706,7 +3212,11 @@
    "slug": "Jeopardy___College_Championship",
    "title": "Jeopardy - College Championship",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 2912,
+    "tvdb": 77075,
+    "wikidata": "Q499767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2721,7 +3231,11 @@
    "slug": "Jeopardy___College_Championship___2020",
    "title": "Jeopardy - College Championship - 2020",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 2912,
+    "tvdb": 77075,
+    "wikidata": "Q499767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2736,7 +3250,11 @@
    "slug": "Jeopardy___Daily_Double_Sound_Effect",
    "title": "Jeopardy - Daily Double Sound Effect",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 2912,
+    "tvdb": 77075,
+    "wikidata": "Q499767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2751,7 +3269,10 @@
    "slug": "Jeopardy___Ending___1992_1997",
    "title": "Jeopardy - Ending - 1992-1997",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0220241",
+    "wikidata": "Q123536872"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2796,7 +3317,11 @@
    "slug": "Jeopardy___Greatest_of_All_Time",
    "title": "Jeopardy - Greatest of All Time",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 2912,
+    "tvdb": 77075,
+    "wikidata": "Q499767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2811,7 +3336,11 @@
    "slug": "Jeopardy___Greatest_of_All_Time___Final_Jeopardy_Think_Music",
    "title": "Jeopardy - Greatest of All Time - Final Jeopardy Think Music",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 2912,
+    "tvdb": 77075,
+    "wikidata": "Q499767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2826,7 +3355,11 @@
    "slug": "Jeopardy___International_Championship",
    "title": "Jeopardy - International Championship",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 2912,
+    "tvdb": 77075,
+    "wikidata": "Q499767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2841,7 +3374,11 @@
    "slug": "Jeopardy___Open_the_Category",
    "title": "Jeopardy - Open the Category",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 2912,
+    "tvdb": 77075,
+    "wikidata": "Q499767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2856,7 +3393,11 @@
    "slug": "Jeopardy___Quebec_Canada",
    "title": "Jeopardy - Quebec Canada",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 2912,
+    "tvdb": 77075,
+    "wikidata": "Q499767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2871,7 +3412,11 @@
    "slug": "Jeopardy___Road_Show",
    "title": "Jeopardy - Road Show",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 2912,
+    "tvdb": 77075,
+    "wikidata": "Q499767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2886,7 +3431,11 @@
    "slug": "Jeopardy___Times_up",
    "title": "Jeopardy - Times up",
    "year": null,
-   "ids": {},
+   "ids": {
+    "tmdb": 2912,
+    "tvdb": 77075,
+    "wikidata": "Q499767"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2901,7 +3450,12 @@
    "slug": "Jeopardy___UK___1996",
    "title": "Jeopardy - UK - 1996",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt30588907",
+    "tmdb": 236977,
+    "tvdb": 438439,
+    "wikidata": "Q19572293"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2916,7 +3470,11 @@
    "slug": "Jep",
    "title": "Jep! - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0170959",
+    "tvdb": 395787,
+    "wikidata": "Q6180371"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2931,7 +3489,11 @@
    "slug": "Jep_-_Thinking_Music",
    "title": "Jep! - Thinking Music",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0170959",
+    "tvdb": 395787,
+    "wikidata": "Q6180371"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2946,7 +3508,12 @@
    "slug": "Jeremiah",
    "title": "Jeremiah - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290966",
+    "tmdb": 184,
+    "tvdb": 78820,
+    "wikidata": "Q751059"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -2961,7 +3528,12 @@
    "slug": "Jeremiah_-_Ending",
    "title": "Jeremiah - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0290966",
+    "tmdb": 184,
+    "tvdb": 78820,
+    "wikidata": "Q751059"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3036,7 +3608,12 @@
    "slug": "Jericho",
    "title": "Jericho - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0805663",
+    "tmdb": 365,
+    "tvdb": 79330,
+    "wikidata": "Q221237"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3051,7 +3628,12 @@
    "slug": "Jericho_-_1966",
    "title": "Jericho - 1966",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0059999",
+    "tmdb": 21773,
+    "tvdb": 77482,
+    "wikidata": "Q3682077"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3126,7 +3708,12 @@
    "slug": "Jerry_Springer_Show_(The)",
    "title": "The Jerry Springer Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0120974",
+    "tmdb": 4033,
+    "tvdb": 72548,
+    "wikidata": "Q890908"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3141,7 +3728,12 @@
    "slug": "Jerry_Springer_Show_-_1999_(The)",
    "title": "The Jerry Springer Show - 1999",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0120974",
+    "tmdb": 4033,
+    "tvdb": 72548,
+    "wikidata": "Q890908"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3156,7 +3748,12 @@
    "slug": "Jerry_Springer_Show_-_Dr_Talk_(The)",
    "title": "The Jerry Springer Show - Dr Talk",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0120974",
+    "tmdb": 4033,
+    "tvdb": 72548,
+    "wikidata": "Q890908"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3171,7 +3768,12 @@
    "slug": "Jersey_Shore",
    "title": "Jersey Shore - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1563069",
+    "tmdb": 31343,
+    "tvdb": 127351,
+    "wikidata": "Q1165712"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3201,7 +3803,12 @@
    "slug": "Jesse",
    "title": "Jesse - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0156196",
+    "tmdb": 4522,
+    "tvdb": 77888,
+    "wikidata": "Q1315058"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3216,7 +3823,12 @@
    "slug": "Jesse_Hawkes",
    "title": "Jesse Hawkes - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0096618",
+    "tmdb": 29910,
+    "tvdb": 323770,
+    "wikidata": "Q15072938"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3276,7 +3888,12 @@
    "slug": "Jessie",
    "title": "Jessie - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1865769",
+    "tmdb": 38974,
+    "tvdb": 252312,
+    "wikidata": "Q659653"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3291,7 +3908,12 @@
    "slug": "Jessie_-_Debby_Ryan_-_Those_Texas_Guys",
    "title": "Jessie - Debby Ryan - Those Texas Guys",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1865769",
+    "tmdb": 38974,
+    "tvdb": 252312,
+    "wikidata": "Q659653"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3306,7 +3928,12 @@
    "slug": "Jessie_-_Season_1",
    "title": "Jessie - Season 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1865769",
+    "tmdb": 38974,
+    "tvdb": 252312,
+    "wikidata": "Q659653"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3321,7 +3948,12 @@
    "slug": "Jessie___2011",
    "title": "Jessie - 2011",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1865769",
+    "tmdb": 38974,
+    "tvdb": 252312,
+    "wikidata": "Q659653"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3336,7 +3968,12 @@
    "slug": "Jessie___2011__Full___Hey_Jessie___Debby_Ryan",
    "title": "Jessie - 2011- Full - Hey Jessie - Debby Ryan",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1865769",
+    "tmdb": 38974,
+    "tvdb": 252312,
+    "wikidata": "Q659653"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3366,7 +4003,12 @@
    "slug": "Jesus_of_Nazareth",
    "title": "Jesus of Nazareth - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0075520",
+    "tmdb": 19649,
+    "tvdb": 84235,
+    "wikidata": "Q470572"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3381,7 +4023,12 @@
    "slug": "Jesus_Of_Nazareth_-_1977",
    "title": "Jesus of Nazareth - 1977",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0075520",
+    "tmdb": 19649,
+    "tvdb": 84235,
+    "wikidata": "Q470572"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3396,7 +4043,12 @@
    "slug": "Jesus_of_Nazareth___Official",
    "title": "Jesus of Nazareth - Official",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0075520",
+    "tmdb": 19649,
+    "tvdb": 84235,
+    "wikidata": "Q470572"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3411,7 +4063,12 @@
    "slug": "Jesus_Of_Nazareth___Soundtrack___Maurice_Jarre",
    "title": "Jesus of Nazareth - Soundtrack - Maurice Jarre",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0075520",
+    "tmdb": 19649,
+    "tvdb": 84235,
+    "wikidata": "Q470572"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3441,7 +4098,12 @@
    "slug": "Jetsons",
    "title": "The Jetsons - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0055683",
+    "tmdb": 2362,
+    "tvdb": 76204,
+    "wikidata": "Q457409"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3456,7 +4118,12 @@
    "slug": "Jetsons_(The)",
    "title": "The Jetsons - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0055683",
+    "tmdb": 2362,
+    "tvdb": 76204,
+    "wikidata": "Q457409"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3471,7 +4138,12 @@
    "slug": "Jetsons_-_-The_Movie",
    "title": "The Jetsons - -The Movie",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0055683",
+    "tmdb": 2362,
+    "tvdb": 76204,
+    "wikidata": "Q457409"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3486,7 +4158,12 @@
    "slug": "Jetsons_-_EEP_OOP_ORK_AH-AH_(The)",
    "title": "The Jetsons - EEP OOP ORK AH-AH",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0055683",
+    "tmdb": 2362,
+    "tvdb": 76204,
+    "wikidata": "Q457409"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3516,7 +4193,12 @@
    "slug": "Jetsons_-_Ending_-_1962",
    "title": "The Jetsons - Ending - 1962",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0055683",
+    "tmdb": 2362,
+    "tvdb": 76204,
+    "wikidata": "Q457409"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3531,7 +4213,12 @@
    "slug": "Jetsons_-_Remastered_(The)",
    "title": "The Jetsons - Remastered",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0055683",
+    "tmdb": 2362,
+    "tvdb": 76204,
+    "wikidata": "Q457409"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3546,7 +4233,12 @@
    "slug": "Jetsons_-_Remix_(The)",
    "title": "The Jetsons - Remix",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0055683",
+    "tmdb": 2362,
+    "tvdb": 76204,
+    "wikidata": "Q457409"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3561,7 +4253,12 @@
    "slug": "Jetsons_-_Swedish_Intro_(The)",
    "title": "The Jetsons - Swedish Opening",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0055683",
+    "tmdb": 2362,
+    "tvdb": 76204,
+    "wikidata": "Q457409"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3576,7 +4273,12 @@
    "slug": "Jetsons_-_Underscore_(The)",
    "title": "The Jetsons - Underscore",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0055683",
+    "tmdb": 2362,
+    "tvdb": 76204,
+    "wikidata": "Q457409"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3591,7 +4293,12 @@
    "slug": "Jeux_Sans_Frontieres",
    "title": "Jeux Sans Frontières - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0375356",
+    "tmdb": 86518,
+    "tvdb": 289841,
+    "wikidata": "Q767159"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3606,7 +4313,12 @@
    "slug": "Jewel_in_the_Crown",
    "title": "The Jewel in the Crown - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0086739",
+    "tmdb": 3591,
+    "tvdb": 71353,
+    "wikidata": "Q2915751"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -3936,7 +4648,12 @@
    "slug": "Jim_Button",
    "title": "Jim Button - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0251514",
+    "tmdb": 63820,
+    "tvdb": 137661,
+    "wikidata": "Q1689132"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4626,7 +5343,12 @@
    "slug": "Jimmy_Two-Shoes_-_Dizzy",
    "title": "Jimmy Two-Shoes - Dizzy",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1387904",
+    "tmdb": 17436,
+    "tvdb": 233051,
+    "wikidata": "Q918135"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4641,7 +5363,12 @@
    "slug": "Jimmy_Two-Shoes_-_Ending",
    "title": "Jimmy Two-Shoes - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1387904",
+    "tmdb": 17436,
+    "tvdb": 233051,
+    "wikidata": "Q918135"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4656,7 +5383,12 @@
    "slug": "Jimmy_Two-Shoes_-_French",
    "title": "Jimmy Two-Shoes - French",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1387904",
+    "tmdb": 17436,
+    "tvdb": 233051,
+    "wikidata": "Q918135"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4671,7 +5403,12 @@
    "slug": "Jimmy_Two-Shoes_-_Mon_Jimmy",
    "title": "Jimmy Two-Shoes - Mon Jimmy",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1387904",
+    "tmdb": 17436,
+    "tvdb": 233051,
+    "wikidata": "Q918135"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4686,7 +5423,12 @@
    "slug": "Jimmy_Two-Shoes_-_My_Jimmy",
    "title": "Jimmy Two-Shoes - My Jimmy",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1387904",
+    "tmdb": 17436,
+    "tvdb": 233051,
+    "wikidata": "Q918135"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4701,7 +5443,12 @@
    "slug": "Jimmy_Two-Shoes_-_Random_Acts_of_Jimmy",
    "title": "Jimmy Two-Shoes - Random Acts of Jimmy",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1387904",
+    "tmdb": 17436,
+    "tvdb": 233051,
+    "wikidata": "Q918135"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4716,7 +5463,12 @@
    "slug": "Jimmy_Two-Shoes_-_Sandwich_Revisite",
    "title": "Jimmy Two-Shoes - Sandwich Revisite",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1387904",
+    "tmdb": 17436,
+    "tvdb": 233051,
+    "wikidata": "Q918135"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4731,7 +5483,12 @@
    "slug": "Jimmy_Two-Shoes_-_You_Finish_My_Sandwiches",
    "title": "Jimmy Two-Shoes - You Finish My Sandwiches",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1387904",
+    "tmdb": 17436,
+    "tvdb": 233051,
+    "wikidata": "Q918135"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4746,7 +5503,12 @@
    "slug": "Jimmy_Two_Shoes",
    "title": "Jimmy Two-Shoes - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1387904",
+    "tmdb": 17436,
+    "tvdb": 233051,
+    "wikidata": "Q918135"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4761,7 +5523,12 @@
    "slug": "Jimmy_Two_Shoes_-_Season_2_-_Extended",
    "title": "Jimmy Two-Shoes - Season 2 - Extended",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1387904",
+    "tmdb": 17436,
+    "tvdb": 233051,
+    "wikidata": "Q918135"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4836,7 +5603,12 @@
    "slug": "Jinx_-_The_Life_and_Death_of_Robert_Durst_(The)",
    "title": "The Jinx: The Life and Deaths of Robert Durst - The Life and Death of Robert Durst",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt4299972",
+    "tmdb": 61929,
+    "tvdb": 289946,
+    "wikidata": "Q19602027"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4851,7 +5623,12 @@
    "slug": "Jinx_-_The_Life_and_Death_of_Robert_Durst_-_Ending_(The)",
    "title": "The Jinx: The Life and Deaths of Robert Durst - The Life and Death of Robert Durst - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt4299972",
+    "tmdb": 61929,
+    "tvdb": 289946,
+    "wikidata": "Q19602027"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4896,7 +5673,12 @@
    "slug": "Joan_Of_Arcadia",
    "title": "Joan of Arcadia - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0367345",
+    "tmdb": 1593,
+    "tvdb": 72277,
+    "wikidata": "Q260654"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4911,7 +5693,12 @@
    "slug": "Joanie_Loves_Chachi",
    "title": "Joanie Loves Chachi - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0083433",
+    "tmdb": 527,
+    "tvdb": 72048,
+    "wikidata": "Q3807921"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4971,7 +5758,12 @@
    "slug": "Joe_90",
    "title": "Joe 90 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0062573",
+    "tmdb": 3477,
+    "tvdb": 71086,
+    "wikidata": "Q2698481"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -4986,7 +5778,12 @@
    "slug": "Joe_90_-_Ending",
    "title": "Joe 90 - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0062573",
+    "tmdb": 3477,
+    "tvdb": 71086,
+    "wikidata": "Q2698481"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5001,7 +5798,12 @@
    "slug": "Joe_90_-_Original",
    "title": "Joe 90 - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0062573",
+    "tmdb": 3477,
+    "tvdb": 71086,
+    "wikidata": "Q2698481"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5016,7 +5818,12 @@
    "slug": "Joe_90_-_Power_Themes_90_Remix",
    "title": "Joe 90 - Power Themes 90 Remix",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0062573",
+    "tmdb": 3477,
+    "tvdb": 71086,
+    "wikidata": "Q2698481"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5031,7 +5838,12 @@
    "slug": "Joe_90_-_Remastered",
    "title": "Joe 90 - Remastered",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0062573",
+    "tmdb": 3477,
+    "tvdb": 71086,
+    "wikidata": "Q2698481"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5061,7 +5873,11 @@
    "slug": "Joe_Forrester",
    "title": "Joe Forrester - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0072522",
+    "tmdb": 27669,
+    "wikidata": "Q3808654"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5091,7 +5907,11 @@
    "slug": "Joes_World",
    "title": "Joe's World - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078632",
+    "tmdb": 28151,
+    "wikidata": "Q6208242"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5106,7 +5926,12 @@
    "slug": "Joey",
    "title": "Joey - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0375355",
+    "tmdb": 1466,
+    "tvdb": 72920,
+    "wikidata": "Q319817"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5121,7 +5946,12 @@
    "slug": "Joey_-_Ending",
    "title": "Joey - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0375355",
+    "tmdb": 1466,
+    "tvdb": 72920,
+    "wikidata": "Q319817"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5136,7 +5966,12 @@
    "slug": "Joey___Sunny_Hours___Long_Beach_Dub_Allstars",
    "title": "Joey - Sunny Hours - Long Beach Dub Allstars",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0375355",
+    "tmdb": 1466,
+    "tvdb": 72920,
+    "wikidata": "Q319817"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5181,7 +6016,12 @@
    "slug": "John_Adams",
    "title": "John Adams - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0472027",
+    "tmdb": 15114,
+    "tvdb": 81547,
+    "wikidata": "Q1516431"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5196,7 +6036,12 @@
    "slug": "John_Adams_-_The_Declaration_Of_Independence",
    "title": "John Adams - The Declaration Of Independence",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0472027",
+    "tmdb": 15114,
+    "tvdb": 81547,
+    "wikidata": "Q1516431"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5211,7 +6056,12 @@
    "slug": "John_Bishops_Britain",
    "title": "John Bishop's Britain - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1697790",
+    "tmdb": 40386,
+    "tvdb": 178481,
+    "wikidata": "Q6222001"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5226,7 +6076,12 @@
    "slug": "John_Doe",
    "title": "John Doe - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0320038",
+    "tmdb": 689,
+    "tvdb": 78839,
+    "wikidata": "Q967812"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5241,7 +6096,12 @@
    "slug": "John_Doe_-_Ending",
    "title": "John Doe - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0320038",
+    "tmdb": 689,
+    "tvdb": 78839,
+    "wikidata": "Q967812"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5256,7 +6116,12 @@
    "slug": "John_Doe_-_Intro",
    "title": "John Doe - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0320038",
+    "tmdb": 689,
+    "tvdb": 78839,
+    "wikidata": "Q967812"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5271,7 +6136,11 @@
    "slug": "John_Forsythe_Show",
    "title": "The John Forsythe Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0058818",
+    "tmdb": 16204,
+    "wikidata": "Q7743372"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5286,7 +6155,11 @@
    "slug": "John_Forsythe_Show_-_Ending",
    "title": "The John Forsythe Show - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0058818",
+    "tmdb": 16204,
+    "wikidata": "Q7743372"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5301,7 +6174,11 @@
    "slug": "John_Forsythe_Show_-_Ending_-_LP_Version",
    "title": "The John Forsythe Show - Ending - LP Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0058818",
+    "tmdb": 16204,
+    "wikidata": "Q7743372"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5316,7 +6193,12 @@
    "slug": "John_From_Cincinnati",
    "title": "John from Cincinnati - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0814164",
+    "tmdb": 1086,
+    "tvdb": 80215,
+    "wikidata": "Q1702252"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5331,7 +6213,12 @@
    "slug": "John_Larroquette_Show",
    "title": "The John Larroquette Show - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106039",
+    "tmdb": 867,
+    "tvdb": 76895,
+    "wikidata": "Q1767493"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5346,7 +6233,12 @@
    "slug": "John_Larroquette_Show_-_2",
    "title": "The John Larroquette Show - 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0106039",
+    "tmdb": 867,
+    "tvdb": 76895,
+    "wikidata": "Q1767493"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5361,7 +6253,12 @@
    "slug": "Johnny_and_the_Sprites",
    "title": "Johnny and the Sprites - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0491606",
+    "tmdb": 1774,
+    "tvdb": 259078,
+    "wikidata": "Q1702445"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5376,7 +6273,12 @@
    "slug": "Johnny_Bravo",
    "title": "Johnny Bravo - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0118360",
+    "tmdb": 2405,
+    "tvdb": 76201,
+    "wikidata": "Q216991"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5391,7 +6293,12 @@
    "slug": "Johnny_Bravo_-_Bravo_Dooby_Doo_-_Chase_Song",
    "title": "Johnny Bravo - Bravo Dooby Doo - Chase Song",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0118360",
+    "tmdb": 2405,
+    "tvdb": 76201,
+    "wikidata": "Q216991"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5421,7 +6328,11 @@
    "slug": "Johnny_Cypher_In_Dimension_Zero",
    "title": "Johnny Cypher In Dimension Zero - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0127379",
+    "tvdb": 371973,
+    "wikidata": "Q6266541"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5481,7 +6392,12 @@
    "slug": "Johnny_Ringo",
    "title": "Johnny Ringo - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0052478",
+    "tmdb": 14579,
+    "tvdb": 77693,
+    "wikidata": "Q6267583"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5511,7 +6427,12 @@
    "slug": "Johnny_Staccato",
    "title": "Johnny Staccato - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0052479",
+    "tmdb": 5983,
+    "tvdb": 77262,
+    "wikidata": "Q3182974"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5526,7 +6447,12 @@
    "slug": "Johnny_Test",
    "title": "Johnny Test - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0454349",
+    "tmdb": 1769,
+    "tvdb": 134991,
+    "wikidata": "Q834814"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5541,7 +6467,12 @@
    "slug": "Johnny_Test_-_Johnny_and_the_Ice_Pigs",
    "title": "Johnny Test - Johnny and the Ice Pigs",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0454349",
+    "tmdb": 1769,
+    "tvdb": 134991,
+    "wikidata": "Q834814"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5556,7 +6487,12 @@
    "slug": "Johnny_Test_-_Johnny_vs_Bling_Bling_Boy",
    "title": "Johnny Test - Johnny vs Bling Bling Boy",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0454349",
+    "tmdb": 1769,
+    "tvdb": 134991,
+    "wikidata": "Q834814"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5571,7 +6507,12 @@
    "slug": "Johnny_Test_-_Revenge_of_the_Porkness_Monster",
    "title": "Johnny Test - Revenge of the Porkness Monster",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0454349",
+    "tmdb": 1769,
+    "tvdb": 134991,
+    "wikidata": "Q834814"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5586,7 +6527,12 @@
    "slug": "Johnny_Test_-_Season_3",
    "title": "Johnny Test - Season 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0454349",
+    "tmdb": 1769,
+    "tvdb": 134991,
+    "wikidata": "Q834814"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5646,7 +6592,12 @@
    "slug": "Johnson_and_Friends",
    "title": "Johnson and Friends - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0433714",
+    "tmdb": 16846,
+    "tvdb": 153671,
+    "wikidata": "Q4356101"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5661,7 +6612,12 @@
    "slug": "Joia_Rara",
    "title": "Joia Rara - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3220864",
+    "tmdb": 64499,
+    "tvdb": 289349,
+    "wikidata": "Q15730186"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5676,7 +6632,12 @@
    "slug": "JoJos_Bizarre_Adventure_-_Opening_-_Extended",
    "title": "JoJo's Bizarre Adventure - Opening - Extended",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2359704",
+    "tmdb": 45790,
+    "tvdb": 262954,
+    "wikidata": "Q28930028"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5691,7 +6652,12 @@
    "slug": "JoJos_Bizarre_Adventure_-_Opening_Theme",
    "title": "JoJo's Bizarre Adventure - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt2359704",
+    "tmdb": 45790,
+    "tvdb": 262954,
+    "wikidata": "Q28930028"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5706,7 +6672,12 @@
    "slug": "Jojos_Circus",
    "title": "JoJo's Circus - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0397800",
+    "tmdb": 5164,
+    "tvdb": 79370,
+    "wikidata": "Q943755"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5736,7 +6707,12 @@
    "slug": "Jokers_Wild_-_1972_(The)",
    "title": "The Joker's Wild - 1972",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0175393",
+    "tmdb": 6428,
+    "tvdb": 402570,
+    "wikidata": "Q7743453"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5751,7 +6727,12 @@
    "slug": "Jokers_Wild_-_1974-1978_-_Ending_-_Jokers_Jive_(The)",
    "title": "The Joker's Wild - 1974-1978 - Ending - Jokers Jive",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0175393",
+    "tmdb": 6428,
+    "tvdb": 402570,
+    "wikidata": "Q7743453"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5766,7 +6747,12 @@
    "slug": "Jokers_Wild_-_1975_-_Closing_(The)",
    "title": "The Joker's Wild - 1975 - Closing",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0175393",
+    "tmdb": 6428,
+    "tvdb": 402570,
+    "wikidata": "Q7743453"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5796,7 +6782,12 @@
    "slug": "Jokers_Wild_-_1977-1986_-_Prize_Music_(The)",
    "title": "The Joker's Wild - 1977-1986 - Prize Music",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0175393",
+    "tmdb": 6428,
+    "tvdb": 402570,
+    "wikidata": "Q7743453"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5811,7 +6802,12 @@
    "slug": "Jokers_Wild_-_1977-78_-_Bongo_Prize_(The)",
    "title": "The Joker's Wild - 1977-78 - Bongo Prize",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0175393",
+    "tmdb": 6428,
+    "tvdb": 402570,
+    "wikidata": "Q7743453"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5826,7 +6822,12 @@
    "slug": "Jokers_Wild_-_1977-78_-_Bonus_Round_(The)",
    "title": "The Joker's Wild - 1977-78 - Bonus Round",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0175393",
+    "tmdb": 6428,
+    "tvdb": 402570,
+    "wikidata": "Q7743453"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5841,7 +6842,12 @@
    "slug": "Jokers_Wild_-_1977-78_-_Rock_Prize_1_(The)",
    "title": "The Joker's Wild - 1977-78 - Rock Prize 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0175393",
+    "tmdb": 6428,
+    "tvdb": 402570,
+    "wikidata": "Q7743453"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5856,7 +6862,12 @@
    "slug": "Jokers_Wild_-_1977-78_-_Rock_Prize_3_(The)",
    "title": "The Joker's Wild - 1977-78 - Rock Prize 3",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0175393",
+    "tmdb": 6428,
+    "tvdb": 402570,
+    "wikidata": "Q7743453"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5871,7 +6882,12 @@
    "slug": "Jokers_Wild_-_1977-78_-_Sunny_Beach_(The)",
    "title": "The Joker's Wild - 1977-78 - Sunny Beach",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0175393",
+    "tmdb": 6428,
+    "tvdb": 402570,
+    "wikidata": "Q7743453"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5886,7 +6902,12 @@
    "slug": "Jokers_Wild_-_1978-1986_-_Contestant_Intro_(The)",
    "title": "The Joker's Wild - 1978-1986 - Contestant Opening",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0175393",
+    "tmdb": 6428,
+    "tvdb": 402570,
+    "wikidata": "Q7743453"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5901,7 +6922,12 @@
    "slug": "Jokers_Wild_-_1978-1986_-_Cue_(The)",
    "title": "The Joker's Wild - 1978-1986 - Cue",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0175393",
+    "tmdb": 6428,
+    "tvdb": 402570,
+    "wikidata": "Q7743453"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5916,7 +6942,12 @@
    "slug": "Jokers_Wild_-_1978_(The)",
    "title": "The Joker's Wild - 1978",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0175393",
+    "tmdb": 6428,
+    "tvdb": 402570,
+    "wikidata": "Q7743453"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -5976,7 +7007,12 @@
    "slug": "Jokers_Wild_-_Full_(The)",
    "title": "The Joker's Wild - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0175393",
+    "tmdb": 6428,
+    "tvdb": 402570,
+    "wikidata": "Q7743453"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6051,7 +7087,12 @@
    "slug": "Jonah_from_Tonga",
    "title": "Jonah from Tonga - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3431720",
+    "tmdb": 61011,
+    "tvdb": 280957,
+    "wikidata": "Q16997874"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6066,7 +7107,12 @@
    "slug": "JONAS_-_Full",
    "title": "JONAS - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1044418",
+    "tmdb": 12712,
+    "tvdb": 97331,
+    "wikidata": "Q217276"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6081,7 +7127,12 @@
    "slug": "Jonas_-_Give_Love_a_Try",
    "title": "JONAS - Give Love a Try",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1044418",
+    "tmdb": 12712,
+    "tvdb": 97331,
+    "wikidata": "Q217276"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6096,7 +7147,12 @@
    "slug": "Jonas_-_Keeping_it_Real",
    "title": "JONAS - Keeping it Real",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1044418",
+    "tmdb": 12712,
+    "tvdb": 97331,
+    "wikidata": "Q217276"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6111,7 +7167,12 @@
    "slug": "Jonas_-_Pizza_Girl",
    "title": "JONAS - Pizza Girl",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1044418",
+    "tmdb": 12712,
+    "tvdb": 97331,
+    "wikidata": "Q217276"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6126,7 +7187,12 @@
    "slug": "Jonas_-_Tell_Me_Why",
    "title": "JONAS - Tell Me Why",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1044418",
+    "tmdb": 12712,
+    "tvdb": 97331,
+    "wikidata": "Q217276"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6141,7 +7207,12 @@
    "slug": "Jonas_-_Work_it_Out",
    "title": "JONAS - Work it Out",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1044418",
+    "tmdb": 12712,
+    "tvdb": 97331,
+    "wikidata": "Q217276"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6171,7 +7242,12 @@
    "slug": "Jonathan_Creek",
    "title": "Jonathan Creek - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0118363",
+    "tmdb": 1895,
+    "tvdb": 75033,
+    "wikidata": "Q282518"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6186,7 +7262,12 @@
    "slug": "Jonny_Quest",
    "title": "Jonny Quest - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0057730",
+    "tmdb": 962,
+    "tvdb": 76224,
+    "wikidata": "Q1664777"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6201,7 +7282,12 @@
    "slug": "Jonny_Quest_-_1965",
    "title": "Jonny Quest - 1965",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0057730",
+    "tmdb": 962,
+    "tvdb": 76224,
+    "wikidata": "Q1664777"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6216,7 +7302,12 @@
    "slug": "Jonny_Quest_-_1965_-_CD_Version",
    "title": "Jonny Quest - 1965 - CD Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0057730",
+    "tmdb": 962,
+    "tvdb": 76224,
+    "wikidata": "Q1664777"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6231,7 +7322,12 @@
    "slug": "Jonny_Quest_-_1965_-_Ending",
    "title": "Jonny Quest - 1965 - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0057730",
+    "tmdb": 962,
+    "tvdb": 76224,
+    "wikidata": "Q1664777"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6246,7 +7342,12 @@
    "slug": "Jonny_Quest_-_1965_-_Ending_-_CD_Version",
    "title": "Jonny Quest - 1965 - Ending - CD Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0057730",
+    "tmdb": 962,
+    "tvdb": 76224,
+    "wikidata": "Q1664777"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6261,7 +7362,12 @@
    "slug": "Jonny_Quest_-_1965_-_Version_2",
    "title": "Jonny Quest - 1965 - Version 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0057730",
+    "tmdb": 962,
+    "tvdb": 76224,
+    "wikidata": "Q1664777"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6276,7 +7382,12 @@
    "slug": "Jonny_Quest_-_1987",
    "title": "Jonny Quest - 1987",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0057730",
+    "tmdb": 962,
+    "tvdb": 76224,
+    "wikidata": "Q1664777"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6291,7 +7402,12 @@
    "slug": "Jonny_Quest_-_Golden_Quest",
    "title": "Jonny Quest - Golden Quest",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0057730",
+    "tmdb": 962,
+    "tvdb": 76224,
+    "wikidata": "Q1664777"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6306,7 +7422,12 @@
    "slug": "Jonny_Quest_-_Golden_Quest_-_Ending",
    "title": "Jonny Quest - Golden Quest - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0057730",
+    "tmdb": 962,
+    "tvdb": 76224,
+    "wikidata": "Q1664777"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6321,7 +7442,12 @@
    "slug": "Jonny_Quest_-_Original_Closing_Credits",
    "title": "Jonny Quest - Original Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0057730",
+    "tmdb": 962,
+    "tvdb": 76224,
+    "wikidata": "Q1664777"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6336,7 +7462,12 @@
    "slug": "Jonny_Quest_-_Real_Adventures",
    "title": "Jonny Quest - Real Adventures",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115226",
+    "tmdb": 1168,
+    "tvdb": 71786,
+    "wikidata": "Q2571211"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6351,7 +7482,12 @@
    "slug": "Jonny_Quest_-_Real_Adventures_-_Ending",
    "title": "Jonny Quest - Real Adventures - Ending",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115226",
+    "tmdb": 1168,
+    "tvdb": 71786,
+    "wikidata": "Q2571211"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6366,7 +7502,12 @@
    "slug": "Jonny_Quest_-_Real_Adventures_-_Ending_-_Version_2",
    "title": "Jonny Quest - Real Adventures - Ending - Version 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115226",
+    "tmdb": 1168,
+    "tvdb": 71786,
+    "wikidata": "Q2571211"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6486,7 +7627,12 @@
    "slug": "Joshua_Jones",
    "title": "Joshua Jones - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0354309",
+    "tmdb": 4007,
+    "tvdb": 73514,
+    "wikidata": "Q6289960"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6501,7 +7647,12 @@
    "slug": "Josie_and_The_Pussycats",
    "title": "Josie and the Pussycats - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6516,7 +7667,12 @@
    "slug": "Josie_And_The_Pussycats_-_A_Letter_To_Mama",
    "title": "Josie and the Pussycats - A Letter To Mama",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6531,7 +7687,12 @@
    "slug": "Josie_and_the_Pussycats_-_Ending",
    "title": "Josie and the Pussycats - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6546,7 +7707,12 @@
    "slug": "Josie_And_The_Pussycats_-_Every_Beat_Of_My_Heart",
    "title": "Josie and the Pussycats - Every Beat Of My Heart",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6561,7 +7727,12 @@
    "slug": "Josie_And_The_Pussycats_-_Every_Beat_Of_My_Heart_-_Single_Version",
    "title": "Josie and the Pussycats - Every Beat Of My Heart - Single Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6576,7 +7747,12 @@
    "slug": "Josie_And_The_Pussycats_-_I_Wanna_Make_You_Happy",
    "title": "Josie and the Pussycats - I Wanna Make You Happy",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6591,7 +7767,12 @@
    "slug": "Josie_And_The_Pussycats_-_If_That_Isnt_Love",
    "title": "Josie and the Pussycats - If That Isnt Love",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6606,7 +7787,12 @@
    "slug": "Josie_And_The_Pussycats_-_Ill_Be_There",
    "title": "Josie and the Pussycats - Ill Be There",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6621,7 +7807,12 @@
    "slug": "Josie_and_the_Pussycats_-_Inside_Outside_Up-Side_Down",
    "title": "Josie and the Pussycats - Inside Outside Up-Side Down",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6636,7 +7827,12 @@
    "slug": "Josie_And_The_Pussycats_-_Inside_Outside_Upside_Down",
    "title": "Josie and the Pussycats - Inside Outside Upside Down",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6651,7 +7847,12 @@
    "slug": "Josie_And_The_Pussycats_-_It_Dont_Matter_To_Me",
    "title": "Josie and the Pussycats - It Dont Matter To Me",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6666,7 +7867,12 @@
    "slug": "Josie_And_The_Pussycats_-_Its_Alright_With_Me",
    "title": "Josie and the Pussycats - Its Alright With Me",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6681,7 +7887,12 @@
    "slug": "Josie_And_The_Pussycats_-_Its_Gotta_Be_Him",
    "title": "Josie and the Pussycats - Its Gotta Be Him",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6696,7 +7907,12 @@
    "slug": "Josie_And_The_Pussycats_-_La_La_La_-_If_I_Had_You",
    "title": "Josie and the Pussycats - La La La - If I Had You",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6711,7 +7927,12 @@
    "slug": "Josie_And_The_Pussycats_-_Lie_Lie_Lie",
    "title": "Josie and the Pussycats - Lie Lie Lie",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6726,7 +7947,12 @@
    "slug": "Josie_And_The_Pussycats_-_Lie_Lie_Lie_-_Alternate_Mix",
    "title": "Josie and the Pussycats - Lie Lie Lie - Alternate Mix",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6741,7 +7967,12 @@
    "slug": "Josie_and_the_Pussycats_-_Musical_Evolution",
    "title": "Josie and the Pussycats - Musical Evolution",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6756,7 +7987,12 @@
    "slug": "Josie_and_the_Pussycats_-_Road_Runner",
    "title": "Josie and the Pussycats - Road Runner",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6771,7 +8007,12 @@
    "slug": "Josie_And_The_Pussycats_-_Roadrunner",
    "title": "Josie and the Pussycats - Roadrunner",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6786,7 +8027,12 @@
    "slug": "Josie_And_The_Pussycats_-_Stop_Look_And_Listen",
    "title": "Josie and the Pussycats - Stop Look And Listen",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6801,7 +8047,12 @@
    "slug": "Josie_And_The_Pussycats_-_Stop_Look_And_Listen_-_Single_Version",
    "title": "Josie and the Pussycats - Stop Look And Listen - Single Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6816,7 +8067,12 @@
    "slug": "Josie_And_The_Pussycats_-_The_Handclapping_Song",
    "title": "Josie and the Pussycats - The Handclapping Song",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6831,7 +8087,12 @@
    "slug": "Josie_And_The_Pussycats_-_They_Long_To_Be_Close_To_You",
    "title": "Josie and the Pussycats - They Long To Be Close To You",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6846,7 +8107,12 @@
    "slug": "Josie_And_The_Pussycats_-_Together",
    "title": "Josie and the Pussycats - Together",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6861,7 +8127,12 @@
    "slug": "Josie_and_the_Pussycats_-_Voodoo",
    "title": "Josie and the Pussycats - Voodoo",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6876,7 +8147,12 @@
    "slug": "Josie_And_The_Pussycats_-_With_Every_Beat_Of_My_Heart",
    "title": "Josie and the Pussycats - With Every Beat Of My Heart",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6891,7 +8167,12 @@
    "slug": "Josie_And_The_Pussycats_-_Youve_Come_A_Long_Way_Baby",
    "title": "Josie and the Pussycats - Youve Come A Long Way Baby",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6906,7 +8187,12 @@
    "slug": "Josie_And_The_Pussycats_-_Youve_Come_A_Long_Way_Baby_-_Alternate_Mix_1",
    "title": "Josie and the Pussycats - Youve Come A Long Way Baby - Alternate Mix 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6921,7 +8207,12 @@
    "slug": "Josie_And_The_Pussycats_-_Youve_Come_A_Long_Way_Baby_-_Alternate_Mix_2",
    "title": "Josie and the Pussycats - Youve Come A Long Way Baby - Alternate Mix 2",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6936,7 +8227,12 @@
    "slug": "Josie_And_The_Pussycats_-_Youve_Come_A_Long_Way_Baby_-_Single_Version",
    "title": "Josie and the Pussycats - Youve Come A Long Way Baby - Single Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0065307",
+    "tmdb": 4489,
+    "tvdb": 74883,
+    "wikidata": "Q1284299"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -6981,7 +8277,12 @@
    "slug": "Jossys_Giants",
    "title": "Jossy's Giants - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0281453",
+    "tmdb": 9370,
+    "tvdb": 74478,
+    "wikidata": "Q6291095"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7056,7 +8357,12 @@
    "slug": "Journey_To_The_Unknown",
    "title": "Journey to the Unknown - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0062574",
+    "tmdb": 11372,
+    "tvdb": 76472,
+    "wikidata": "Q2767233"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7071,7 +8377,12 @@
    "slug": "Journey_to_The_Unknown_-_1968",
    "title": "Journey to the Unknown - 1968",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0062574",
+    "tmdb": 11372,
+    "tvdb": 76472,
+    "wikidata": "Q2767233"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7086,7 +8397,12 @@
    "slug": "Journey_To_The_Unknown_-_Ending",
    "title": "Journey to the Unknown - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0062574",
+    "tmdb": 11372,
+    "tvdb": 76472,
+    "wikidata": "Q2767233"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7146,7 +8462,12 @@
    "slug": "Journeyman_-_Full",
    "title": "Journeyman - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0948538",
+    "tmdb": 3184,
+    "tvdb": 80494,
+    "wikidata": "Q251904"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7161,7 +8482,12 @@
    "slug": "Journeyman_-_Season_1",
    "title": "Journeyman - Season 1",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0948538",
+    "tmdb": 3184,
+    "tvdb": 80494,
+    "wikidata": "Q251904"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7176,7 +8502,12 @@
    "slug": "Joy_of_Painting",
    "title": "The Joy of Painting - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0383795",
+    "tmdb": 10382,
+    "tvdb": 79167,
+    "wikidata": "Q1406643"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7206,7 +8537,12 @@
    "slug": "Judd_for_the_Defense",
    "title": "Judd for the Defense - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0061271",
+    "tmdb": 11812,
+    "tvdb": 77481,
+    "wikidata": "Q1252662"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7221,7 +8557,11 @@
    "slug": "Judge_Jeanine_Pirro",
    "title": "Judge Jeanine Pirro - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1482616",
+    "tmdb": 17948,
+    "wikidata": "Q6302565"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7236,7 +8576,12 @@
    "slug": "Judge_Judy",
    "title": "Judge Judy - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115227",
+    "tmdb": 3940,
+    "tvdb": 71221,
+    "wikidata": "Q2367409"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7251,7 +8596,10 @@
    "slug": "Judge_Karen",
    "title": "Supreme Justice with Judge Karen - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1175272",
+    "wikidata": "Q6302582"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7266,7 +8614,12 @@
    "slug": "Judge_Mathis",
    "title": "Judge Mathis - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0346307",
+    "tmdb": 5222,
+    "tvdb": 265539,
+    "wikidata": "Q6302595"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7281,7 +8634,12 @@
    "slug": "Judge_Rinder",
    "title": "Judge Rinder - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3953642",
+    "tmdb": 103175,
+    "tvdb": 284754,
+    "wikidata": "Q18160407"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7296,7 +8654,12 @@
    "slug": "Judge_Roy_Bean",
    "title": "Judge Roy Bean - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048879",
+    "tmdb": 17645,
+    "tvdb": 76684,
+    "wikidata": "Q6302636"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7311,7 +8674,12 @@
    "slug": "Judge_Roy_Bean_-_Ending",
    "title": "Judge Roy Bean - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0048879",
+    "tmdb": 17645,
+    "tvdb": 76684,
+    "wikidata": "Q6302636"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7326,7 +8694,12 @@
    "slug": "Judging_Amy",
    "title": "Judging Amy - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0209069",
+    "tmdb": 2026,
+    "tvdb": 71909,
+    "wikidata": "Q1247192"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7341,7 +8714,12 @@
    "slug": "Judging_Amy_-_Ending",
    "title": "Judging Amy - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0209069",
+    "tmdb": 2026,
+    "tvdb": 71909,
+    "wikidata": "Q1247192"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7356,7 +8734,12 @@
    "slug": "Jujutsu_Kaisen_-_Opening_Theme",
    "title": "Jujutsu Kaisen - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt12343534",
+    "tmdb": 95479,
+    "tvdb": 377543,
+    "wikidata": "Q98836216"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7371,7 +8754,12 @@
    "slug": "Juke_Box_Jury",
    "title": "Juke Box Jury - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0197164",
+    "tmdb": 11221,
+    "tvdb": 376101,
+    "wikidata": "Q6305414"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7386,7 +8774,12 @@
    "slug": "Juke_Box_Jury_(Hit_and_Miss)",
    "title": "Juke Box Jury - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0197164",
+    "tmdb": 11221,
+    "tvdb": 376101,
+    "wikidata": "Q6305414"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7401,7 +8794,12 @@
    "slug": "Juke_Box_Jury_-_Hit_and_Miss",
    "title": "Juke Box Jury - Hit and Miss",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0197164",
+    "tmdb": 11221,
+    "tvdb": 376101,
+    "wikidata": "Q6305414"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7416,7 +8814,12 @@
    "slug": "Juke_Box_Jury_-_Hit_and_Miss_-_John_Barry_Seven",
    "title": "Juke Box Jury - Hit and Miss - John Barry Seven",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0197164",
+    "tmdb": 11221,
+    "tvdb": 376101,
+    "wikidata": "Q6305414"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7431,7 +8834,12 @@
    "slug": "Juke_Box_Jury_-_TV_of_the_50s_Version",
    "title": "Juke Box Jury - TV of the 50s Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0197164",
+    "tmdb": 11221,
+    "tvdb": 376101,
+    "wikidata": "Q6305414"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7446,7 +8854,12 @@
    "slug": "Juken_Sentai_Gekiranger",
    "title": "Super Sentai - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1151113",
+    "tmdb": 3238,
+    "tvdb": 264266,
+    "wikidata": "Q1141930"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7461,7 +8874,12 @@
    "slug": "Juken_Sentai_Gekiranger_-_Full",
    "title": "Super Sentai - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1151113",
+    "tmdb": 3238,
+    "tvdb": 264266,
+    "wikidata": "Q1141930"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7476,7 +8894,12 @@
    "slug": "Juken_Sentai_Gekiranger___Ending",
    "title": "Super Sentai - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1151113",
+    "tmdb": 3238,
+    "tvdb": 264266,
+    "wikidata": "Q1141930"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7521,7 +8944,12 @@
    "slug": "Juliet_Bravo",
    "title": "Juliet Bravo - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0080234",
+    "tmdb": 133,
+    "tvdb": 77717,
+    "wikidata": "Q3374435"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7536,7 +8964,12 @@
    "slug": "Julius_Jr",
    "title": "Julius Jr. - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3216154",
+    "tmdb": 66135,
+    "tvdb": 280362,
+    "wikidata": "Q16158561"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7551,7 +8984,12 @@
    "slug": "Julius_Jr.",
    "title": "Julius Jr. - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3216154",
+    "tmdb": 66135,
+    "tvdb": 280362,
+    "wikidata": "Q16158561"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7566,7 +9004,12 @@
    "slug": "Julius_Jr___Ending",
    "title": "Julius Jr. - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt3216154",
+    "tmdb": 66135,
+    "tvdb": 280362,
+    "wikidata": "Q16158561"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -7596,7 +9039,12 @@
    "slug": "Jumanji",
    "title": "Jumanji - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0115228",
+    "tmdb": 2118,
+    "tvdb": 76272,
+    "wikidata": "Q2734251"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8136,7 +9584,12 @@
    "slug": "Jungle_Cubs",
    "title": "Jungle Cubs - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0124949",
+    "tmdb": 10103,
+    "tvdb": 73717,
+    "wikidata": "Q768933"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8151,7 +9604,12 @@
    "slug": "Jungle_Jim",
    "title": "Jungle Jim - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0047747",
+    "tmdb": 31938,
+    "tvdb": 71239,
+    "wikidata": "Q3811277"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8166,7 +9624,12 @@
    "slug": "Jungle_Jim_-_Ending",
    "title": "Jungle Jim - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0047747",
+    "tmdb": 31938,
+    "tvdb": 71239,
+    "wikidata": "Q3811277"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8181,7 +9644,12 @@
    "slug": "Jungle_Junction",
    "title": "Jungle Junction - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1443631",
+    "tmdb": 30905,
+    "tvdb": 136141,
+    "wikidata": "Q525094"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8196,7 +9664,12 @@
    "slug": "Jungle_Junction_-_Gotta_Zip",
    "title": "Jungle Junction - Gotta Zip",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1443631",
+    "tmdb": 30905,
+    "tvdb": 136141,
+    "wikidata": "Q525094"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8211,7 +9684,12 @@
    "slug": "Jungle_Junction_-_We_Can_Do_It",
    "title": "Jungle Junction - We Can Do It",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1443631",
+    "tmdb": 30905,
+    "tvdb": 136141,
+    "wikidata": "Q525094"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8241,7 +9719,12 @@
    "slug": "Jungle_Run",
    "title": "Jungle Run - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0488264",
+    "tmdb": 3715,
+    "tvdb": 308132,
+    "wikidata": "Q6312896"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8271,7 +9754,12 @@
    "slug": "Juniper_Jungle",
    "title": "Juniper Jungle - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0395873",
+    "tmdb": 20860,
+    "tvdb": 391866,
+    "wikidata": "Q6313616"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8436,7 +9924,12 @@
    "slug": "Just_Friends",
    "title": "Just Friends - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078693",
+    "tmdb": 27401,
+    "tvdb": 319054,
+    "wikidata": "Q7617936"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8451,7 +9944,12 @@
    "slug": "Just_Friends_-_Ending",
    "title": "Just Friends - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0078693",
+    "tmdb": 27401,
+    "tvdb": 319054,
+    "wikidata": "Q7617936"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8466,7 +9964,12 @@
    "slug": "Just_Good_Friends",
    "title": "Just Good Friends - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0085040",
+    "tmdb": 5654,
+    "tvdb": 76645,
+    "wikidata": "Q6316030"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8481,7 +9984,12 @@
    "slug": "Just_Jordan",
    "title": "Just Jordan - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0486935",
+    "tmdb": 898,
+    "tvdb": 276769,
+    "wikidata": "Q1714110"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8511,7 +10019,12 @@
    "slug": "Just_Our_Luck",
    "title": "Just Our Luck - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0085041",
+    "tmdb": 33216,
+    "tvdb": 77518,
+    "wikidata": "Q4004089"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8526,7 +10039,11 @@
    "slug": "Just_Say_Julie",
    "title": "Just Say Julie - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0096623",
+    "tmdb": 10008,
+    "wikidata": "Q937382"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8541,7 +10058,11 @@
    "slug": "Just_Say_Julie_-_Ending",
    "title": "Just Say Julie - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0096623",
+    "tmdb": 10008,
+    "wikidata": "Q937382"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8556,7 +10077,12 @@
    "slug": "Just_Shoot_Me",
    "title": "Just Shoot Me! - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0118364",
+    "tmdb": 4576,
+    "tvdb": 71936,
+    "wikidata": "Q1419644"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8571,7 +10097,12 @@
    "slug": "Just_Shoot_Me_-_Ending",
    "title": "Just Shoot Me! - Ending Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0118364",
+    "tmdb": 4576,
+    "tvdb": 71936,
+    "wikidata": "Q1419644"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8586,7 +10117,12 @@
    "slug": "Just_Shoot_Me_-_Extended",
    "title": "Just Shoot Me! - Extended",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0118364",
+    "tmdb": 4576,
+    "tvdb": 71936,
+    "wikidata": "Q1419644"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8631,7 +10167,12 @@
    "slug": "Just_the_Ten_of_Us",
    "title": "Just the Ten of Us - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0094490",
+    "tmdb": 2174,
+    "tvdb": 76855,
+    "wikidata": "Q1470068"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8661,7 +10202,11 @@
    "slug": "Justice League Unlimited",
    "title": "Justice League Unlimited - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt6025022",
+    "tmdb": 84200,
+    "wikidata": "Q6669712"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8691,7 +10236,12 @@
    "slug": "Justice_League",
    "title": "Justice League - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0275137",
+    "tmdb": 1618,
+    "tvdb": 76320,
+    "wikidata": "Q250036"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8706,7 +10256,12 @@
    "slug": "Justice_League_-_Doom_-_2012)",
    "title": "Justice League Action - Doom - 2012)",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt0275137",
+    "tmdb": 1618,
+    "tvdb": 76320,
+    "wikidata": "Q250036"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8736,7 +10291,11 @@
    "slug": "Justice_League_Unlimited_-_Faster",
    "title": "Justice League Unlimited - Faster",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt6025022",
+    "tmdb": 84200,
+    "wikidata": "Q6669712"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8766,7 +10325,12 @@
    "slug": "Justified",
    "title": "Justified - Main Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1489428",
+    "tmdb": 1436,
+    "tvdb": 134241,
+    "wikidata": "Q1535208"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8781,7 +10345,12 @@
    "slug": "Justified_-_Full",
    "title": "Justified - Full",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1489428",
+    "tmdb": 1436,
+    "tvdb": 134241,
+    "wikidata": "Q1535208"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8796,7 +10365,12 @@
    "slug": "Justified_-_Full_Version",
    "title": "Justified - Full Version",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1489428",
+    "tmdb": 1436,
+    "tvdb": 134241,
+    "wikidata": "Q1535208"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8811,7 +10385,12 @@
    "slug": "Justified_-_Promo",
    "title": "Justified - Promo",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt1489428",
+    "tmdb": 1436,
+    "tvdb": 134241,
+    "wikidata": "Q1535208"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
@@ -8826,7 +10405,12 @@
    "slug": "Justified_City_Primeval_-_Opening_Theme",
    "title": "Justified: City Primeval - Opening Theme",
    "year": null,
-   "ids": {},
+   "ids": {
+    "imdb": "tt14263564",
+    "tmdb": 201304,
+    "tvdb": 414677,
+    "wikidata": "Q114243582"
+   },
    "sources": [
     {
      "provider": "televisiontunes",
